@@ -1,9 +1,11 @@
 {
-  "anchor": "2026-12-02",
+  "anchor": "2026-12-03",
   "weekStart": "2026-12-06",
   "weekEnd": "2026-12-12",
   "weekLabel": "2026年12月6日〜12日",
-  "generatedAt": "2026-12-01T19:13:34.464Z",
+  "generatedAt": "2026-12-02T17:11:41.492Z",
+  "variant": "A",
+  "trial": true,
   "cap": 10,
   "videos": [
     {
@@ -14,7 +16,9 @@
       "publicPath": "/promo/videos/week-lt.mp4",
       "matched": 44,
       "shown": 10,
-      "seconds": 24.8
+      "seconds": 24.8,
+      "variant": "A",
+      "trial": true
     },
     {
       "id": "lt",
@@ -24,7 +28,9 @@
       "publicPath": "/promo/videos/week-lt-landscape.mp4",
       "matched": 44,
       "shown": 10,
-      "seconds": 24.8
+      "seconds": 24.8,
+      "variant": "A",
+      "trial": true
     },
     {
       "id": "mokumoku",
@@ -34,7 +40,9 @@
       "publicPath": "/promo/videos/week-mokumoku.mp4",
       "matched": 16,
       "shown": 10,
-      "seconds": 24.8
+      "seconds": 24.8,
+      "variant": "A",
+      "trial": true
     },
     {
       "id": "mokumoku",
@@ -44,7 +52,9 @@
       "publicPath": "/promo/videos/week-mokumoku-landscape.mp4",
       "matched": 16,
       "shown": 10,
-      "seconds": 24.8
+      "seconds": 24.8,
+      "variant": "A",
+      "trial": true
     }
   ]
 }
