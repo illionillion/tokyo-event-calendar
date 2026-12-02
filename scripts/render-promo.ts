@@ -16,8 +16,10 @@ import { formatDayHeading, parseDateKey, todayKey } from "../lib/dates";
 import { omitEventsEndedBeyondRetention } from "../lib/event-retention";
 import { materializeEvents } from "../lib/events";
 import {
-  PROMO_EVENT_CAP,
   PROMO_VARIANTS,
+  promoAbTrial,
+  promoAbVariant,
+  promoEventCap,
   promoDurationSeconds,
   promoPlaceLabel,
   promoTimeLabel,
@@ -164,6 +166,9 @@ async function main(): Promise<void> {
 
   const week = saturdayPostWeek(anchor);
   const weekLabel = formatWeekRange(week);
+  // LT ともくもくは同じ週なので同じ variant。投稿週の weekStart（日曜）で決める。
+  const abVariant = promoAbVariant(week[0] ?? "");
+  const trial = promoAbTrial(week[0] ?? "");
   const snapshot = JSON.parse(
     await readFile(path.join(rootDir, "data", "events.json"), "utf8")
   ) as EventSnapshot;
@@ -184,7 +189,7 @@ async function main(): Promise<void> {
 
   const manifestVideos = [];
   for (const variant of variants) {
-    const { matched, shown } = takePromoEvents(events, week, variant.keyword);
+    const { matched, shown } = takePromoEvents(events, week, variant.keyword, abVariant);
     const cards: PromoCard[] = [];
     let thumbs = 0;
     for (const [offset, event] of shown.entries()) {
@@ -204,7 +209,7 @@ async function main(): Promise<void> {
     const propsPath = path.join(propsDir, `${variant.id}.json`);
     await writeFile(propsPath, `${JSON.stringify(props, null, 2)}\n`);
     console.log(
-      `${variant.keyword}: ${matched.length} 件中 ${shown.length} 件、サムネ ${thumbs} 枚、${promoDurationSeconds(shown.length).toFixed(1)} 秒`
+      `${variant.keyword}（${abVariant}）: ${matched.length} 件中 ${shown.length} 件、サムネ ${thumbs} 枚、${promoDurationSeconds(shown.length).toFixed(1)} 秒`
     );
 
     const seconds = Math.round(promoDurationSeconds(shown.length) * 10) / 10;
@@ -222,6 +227,8 @@ async function main(): Promise<void> {
         matched: matched.length,
         shown: shown.length,
         seconds,
+        variant: abVariant,
+        trial,
       });
     }
   }
@@ -243,7 +250,9 @@ async function main(): Promise<void> {
     weekEnd: week.at(-1),
     weekLabel,
     generatedAt: new Date().toISOString(),
-    cap: PROMO_EVENT_CAP,
+    variant: abVariant,
+    trial,
+    cap: promoEventCap(abVariant),
     videos: manifestVideos,
   };
   await writeFile(path.join(outputDir, "manifest.json"), `${JSON.stringify(manifest, null, 2)}\n`);
