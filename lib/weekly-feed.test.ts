@@ -7,6 +7,7 @@ import {
   buildWeeklyFeedItems,
   collectPublishedWeekStarts,
   formatFeedWeekRange,
+  isWeeklyFeedWeekDroppedByRetention,
   isWeeklyFeedWeekPublished,
   renderWeeklyRss20,
   weeklyFeedPublishInstant,
@@ -142,7 +143,48 @@ describe("週次 RSS", () => {
     expect(withCurrent.at(-1)).toBe("2026-12-13");
     expect(withCurrent[0]! < withCurrent.at(-1)!);
 
-    const items = buildWeeklyFeedItems([], "lt", "2026-12-13", published);
+    const items = buildWeeklyFeedItems(
+      [
+        event({ date: "2026-11-01", startedAt: "2026-11-01T19:00:00+09:00" }),
+        event({ date: "2026-12-13", startedAt: "2026-12-13T19:00:00+09:00" }),
+      ],
+      "lt",
+      "2026-12-13",
+      published
+    );
+    expect(items.length).toBeGreaterThanOrEqual(2);
     expect(items[0]!.weekStart < items.at(-1)!.weekStart);
+  });
+
+  it("該当0件の週はフィード項目にしない", () => {
+    const published = new Date("2026-12-13T09:00:00+09:00");
+    const week = weekDates("2026-12-13");
+    const events = [event({ id: "m", title: "もくもく会", tags: ["もくもく"] })];
+
+    const ltItems = buildWeeklyFeedItems(events, "lt", "2026-12-13", published);
+    expect(ltItems.every((item) => item.weekStart !== week[0])).toBe(true);
+
+    const mokuItems = buildWeeklyFeedItems(events, "mokumoku", "2026-12-13", published);
+    expect(mokuItems.some((item) => item.weekStart === week[0])).toBe(true);
+  });
+
+  it("保存期間の境界より前の weekStart は週ごと落とす", () => {
+    const now = new Date("2026-11-11T12:00:00+09:00");
+    expect(isWeeklyFeedWeekDroppedByRetention("2026-08-10", now)).toBe(true);
+    expect(isWeeklyFeedWeekDroppedByRetention("2026-08-17", now)).toBe(false);
+  });
+
+  it("保存期間内で公開済み・該当ありの週は載せる", () => {
+    const now = new Date("2026-11-11T12:00:00+09:00");
+    const events = [
+      event({
+        date: "2026-11-08",
+        startedAt: "2026-11-08T19:00:00+09:00",
+        endedAt: "2026-11-08T21:00:00+09:00",
+        title: "Nov LT",
+      }),
+    ];
+    const items = buildWeeklyFeedItems(events, "lt", "2026-11-11", now);
+    expect(items.some((item) => item.weekStart === "2026-11-08")).toBe(true);
   });
 });
