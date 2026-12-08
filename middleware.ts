@@ -1,5 +1,14 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { CRAWLER_PATH, isCrawler } from "@/lib/bots";
+import {
+  clearOwnerCookieOptions,
+  OWNER_CLEAR_QUERY_VALUE,
+  OWNER_CLIENT_COOKIE_NAME,
+  OWNER_COOKIE_NAME,
+  OWNER_COOKIE_VALUE,
+  ownerCookieOptions,
+  resolveOwnerTokenMatch,
+} from "@/lib/analytics-owner";
 
 /**
  * クローラーには `/` の静的ページ（イベントはブラウザが読む）の代わりに、
@@ -9,6 +18,9 @@ import { CRAWLER_PATH, isCrawler } from "@/lib/bots";
  * Edge ランタイムで動く従来の middleware.ts を使う。
  */
 export function middleware(request: NextRequest): NextResponse {
+  const ownerRedirect = handleOwnerQuery(request);
+  if (ownerRedirect) return distinguishUserAgent(ownerRedirect);
+
   if (!isCrawler(request.headers.get("user-agent"))) {
     // 静的な `/` は共有キャッシュに乗る。UA を Vary に入れ、クローラーへその応答を返さない。
     return distinguishUserAgent(NextResponse.next());
@@ -20,6 +32,42 @@ export function middleware(request: NextRequest): NextResponse {
   // 同じ URL で中身が変わるので、共有キャッシュに入れない
   response.headers.set("Cache-Control", "private, no-store");
   return distinguishUserAgent(response);
+}
+
+function handleOwnerQuery(request: NextRequest): NextResponse | null {
+  const ownerParam = request.nextUrl.searchParams.get("owner");
+  if (ownerParam === null) return null;
+
+  const redirectUrl = request.nextUrl.clone();
+  redirectUrl.searchParams.delete("owner");
+  const response = NextResponse.redirect(redirectUrl);
+  const secure = request.nextUrl.protocol === "https:";
+
+  if (ownerParam === OWNER_CLEAR_QUERY_VALUE) {
+    clearOwnerCookies(response, secure);
+    return response;
+  }
+
+  if (resolveOwnerTokenMatch(ownerParam, process.env.OWNER_TOKEN)) {
+    setOwnerCookies(response, secure);
+  }
+
+  return response;
+}
+
+function setOwnerCookies(response: NextResponse, secure: boolean): void {
+  const options = ownerCookieOptions(secure);
+  response.cookies.set(OWNER_COOKIE_NAME, OWNER_COOKIE_VALUE, { ...options, httpOnly: true });
+  response.cookies.set(OWNER_CLIENT_COOKIE_NAME, OWNER_COOKIE_VALUE, {
+    ...options,
+    httpOnly: false,
+  });
+}
+
+function clearOwnerCookies(response: NextResponse, secure: boolean): void {
+  const options = clearOwnerCookieOptions(secure);
+  response.cookies.set(OWNER_COOKIE_NAME, "", { ...options, httpOnly: true });
+  response.cookies.set(OWNER_CLIENT_COOKIE_NAME, "", { ...options, httpOnly: false });
 }
 
 /**

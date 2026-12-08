@@ -92,6 +92,37 @@ LT ともくもく会の動画を、Remotion で `data/events.json` から書き
 
 Remotion は [Remotion Free License](https://www.remotion.dev/docs/license) で使っています。個人、および従業員 3 人までの組織は無償です。
 
+## 本番デプロイ（Cloudflare Workers）
+
+アプリは [@opennextjs/cloudflare](https://opennext.js.org/cloudflare) でビルドした Worker（`tokyo-event-calendar`）として公開しています。リポジトリには `wrangler.toml` を置き、本番 Worker の名前・互換日・バインディングと揃えます。
+
+- **CI（`.github/workflows/ci.yml`）**: `pnpm lint` / `type-check` / `test` / `next build` のみ。Worker へのデプロイは含みません。
+- **本番反映**: Cloudflare ダッシュボードからの Worker バージョンアップロード（OpenNext ビルド成果物）で行っています。マージ後は手元で `pnpm build:worker`（下記）のあと、いつも通りデプロイしてください。`wrangler.toml` に定義したバインディングが Worker に未反映のときは、ダッシュボードの **Settings → Bindings** で同名の設定を追加してから再デプロイします。
+
+### Workers Analytics Engine（自前計測）
+
+| 項目 | 値 |
+| --- | --- |
+| データセット名 | `tokyo_event_calendar`（`wrangler.toml` の `dataset`） |
+| バインディング名 | `ANALYTICS` |
+| オーナー合言葉シークレット名 | `OWNER_TOKEN` |
+
+オーナー合言葉（値はダッシュボード / Wrangler だけに置く）:
+
+```bash
+npx wrangler secret put OWNER_TOKEN --name tokyo-event-calendar
+```
+
+- **オーナー Cookie を付ける**: `https://tokyo-event-calendar.illionillion.workers.dev/?owner=<合言葉>` を開く（`OWNER_TOKEN` 未設定時は誰もオーナーになりません）
+- **解除**: `https://tokyo-event-calendar.illionillion.workers.dev/?owner=clear`
+
+ローカルで Worker 経由を試す場合:
+
+```bash
+pnpm build:worker
+OWNER_TOKEN=<合言葉> pnpm wrangler dev
+```
+
 ## Development tooling
 
 - **Lint / Format**: ESLint + Prettier

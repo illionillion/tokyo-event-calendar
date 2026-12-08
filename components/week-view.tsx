@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { CANCELLED_THUMBNAIL_CLASS, CancelledBadge, EventThumbnail } from "@/components/event-card";
+import { ConnpassLink } from "@/components/connpass-link";
 import { ActiveFilterChips } from "@/components/event-list";
 import { cn } from "@/lib/cn";
 import { addDays, dayNumber, formatDayHeading, hasEnded, weekdayLabel } from "@/lib/dates";
@@ -344,8 +345,9 @@ export function CompactEventCard({ event, now }: { event: Event; now: string }) 
   const muted = cancelled || ended;
 
   return (
-    <a
-      href={event.url}
+    <ConnpassLink
+      eventId={event.id}
+      eventUrl={event.url}
       target="_blank"
       rel="noopener noreferrer"
       data-cancelled={cancelled ? "true" : undefined}
@@ -393,6 +395,6 @@ export function CompactEventCard({ event, now }: { event: Event; now: string }) 
           {formatPlace(event)}
         </span>
       </span>
-    </a>
+    </ConnpassLink>
   );
 }

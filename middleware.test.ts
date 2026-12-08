@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it } from "vitest";
 import { middleware } from "./middleware";
 
 function request(ua: string | null, path = "/", search = ""): NextRequest {
@@ -9,6 +9,41 @@ function request(ua: string | null, path = "/", search = ""): NextRequest {
 }
 
 describe("middleware", () => {
+  const originalOwnerToken = process.env.OWNER_TOKEN;
+
+  afterEach(() => {
+    if (originalOwnerToken === undefined) delete process.env.OWNER_TOKEN;
+    else process.env.OWNER_TOKEN = originalOwnerToken;
+  });
+
+  it("owner=clear で Cookie を消してリダイレクトする", () => {
+    const response = middleware(request("Mozilla/5.0 Chrome/120.0.0.0", "/", "?owner=clear"));
+    expect(response.status).toBe(307);
+    const setCookie = response.headers.get("set-cookie") ?? "";
+    expect(setCookie).toContain("tec_owner=");
+    expect(setCookie).toContain("Max-Age=0");
+  });
+
+  it("合言葉が一致するときだけオーナー Cookie を付ける", () => {
+    process.env.OWNER_TOKEN = "test-passphrase";
+    const response = middleware(
+      request("Mozilla/5.0 Chrome/120.0.0.0", "/", "?owner=test-passphrase&date=2026-10-20")
+    );
+    expect(response.status).toBe(307);
+    expect(response.headers.get("location")).toBe("http://localhost:3000/?date=2026-10-20");
+    const setCookie = response.headers.get("set-cookie") ?? "";
+    expect(setCookie).toContain("tec_owner=1");
+    expect(setCookie).toContain("HttpOnly");
+    expect(setCookie).toContain("tec_owner_client=1");
+  });
+
+  it("シークレット未設定や不一致のときはオーナー Cookie を付けない", () => {
+    delete process.env.OWNER_TOKEN;
+    const response = middleware(request("Mozilla/5.0 Chrome/120.0.0.0", "/", "?owner=guess"));
+    const setCookie = response.headers.get("set-cookie");
+    expect(setCookie).toBeNull();
+  });
+
   it("通常のブラウザはそのまま通し、共有キャッシュは UA で分ける", () => {
     const response = middleware(request("Mozilla/5.0 Chrome/120.0.0.0"));
     expect(response.headers.get("x-middleware-rewrite")).toBeNull();

@@ -68,9 +68,8 @@ describe("loadLegalDocument", () => {
     expect(doc.title).toBe("プライバシーポリシー");
     expect(doc.canonicalPath).toBe("privacy");
     expect(doc.content).toContain("アカウント");
-    expect(doc.content).toContain(
-      "Cookieを使わないアクセス解析（Cloudflare Web Analytics）を利用しています。"
-    );
+    expect(doc.content).toContain("Cloudflare Web Analytics");
+    expect(doc.content).toContain("Workers Analytics Engine");
     expect(doc.content).toContain("終了から 3 か月を超えて経過したイベント");
   });
 

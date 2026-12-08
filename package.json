@@ -20,6 +20,8 @@
   "scripts": {
     "dev": "pnpm build:data && next dev",
     "build": "pnpm build:data && next build --webpack",
+    "build:worker": "pnpm build && opennextjs-cloudflare build",
+    "wrangler": "wrangler",
     "build:data": "tsx scripts/build-event-data.ts",
     "start": "next start",
     "lint": "eslint",
@@ -41,6 +43,7 @@
     "prepare": "lefthook install"
   },
   "dependencies": {
+    "@opennextjs/cloudflare": "^1.20.20",
     "entities": "^8.1.0",
     "next": "16.4.5",
     "react": "19.2.8",
@@ -48,6 +51,7 @@
     "react-markdown": "^10.1.0"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261207.1",
     "@commitlint/cli": "^20.5.0",
     "@commitlint/config-conventional": "^20.5.0",
     "@tailwindcss/postcss": "^4",
@@ -70,6 +74,7 @@
     "tsx": "^4.23.15",
     "typescript": "^5",
     "vite": "^8.3.3",
-    "vitest": "^4.1.12"
+    "vitest": "^4.1.12",
+    "wrangler": "^4.171.1"
   }
 }

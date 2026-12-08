@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { ConnpassLink } from "@/components/connpass-link";
 import { cn } from "@/lib/cn";
 import { hasEnded } from "@/lib/dates";
 import { formatCapacity, formatPlace } from "@/lib/filters";
@@ -139,8 +140,9 @@ export function EventCard({ event, now }: EventCardProps) {
   const muted = cancelled || ended;
 
   return (
-    <a
-      href={event.url}
+    <ConnpassLink
+      eventId={event.id}
+      eventUrl={event.url}
       target="_blank"
       rel="noopener noreferrer"
       data-cancelled={cancelled ? "true" : undefined}
@@ -214,6 +216,6 @@ export function EventCard({ event, now }: EventCardProps) {
           </span>
         ) : null}
       </span>
-    </a>
+    </ConnpassLink>
   );
 }

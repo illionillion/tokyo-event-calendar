@@ -3,7 +3,7 @@ title: プライバシーポリシー
 pageTitle: プライバシーポリシー | 東京イベントカレンダー
 description: 東京イベントカレンダーのプライバシーポリシー。検索条件の扱い、イベント情報の出典、問い合わせ方法について説明します。
 canonicalPath: privacy
-lastUpdated: 2026年11月25日
+lastUpdated: 2026年12月8日
 ---
 
 本ポリシーは、東京イベントカレンダー（以下「本サービス」）の利用にあたり、利用者の情報がどのように扱われるかを説明するものです。本サービスはオープンソースとして公開されており、ソースコードは [GitHub リポジトリ](https://github.com/illionillion/tokyo-event-calendar) で確認できます。
@@ -30,7 +30,13 @@ lastUpdated: 2026年11月25日
 
 ## 4. アクセス解析・広告
 
-Cookieを使わないアクセス解析（Cloudflare Web Analytics）を利用しています。広告タグは設置していません。
+一般利用者向けに、Cookie を使わないアクセス解析（Cloudflare Web Analytics）を利用しています。
+
+SNS などからの着地（UTM パラメータ）と、イベントカードから connpass へのリンククリックは、Cloudflare Workers Analytics Engine に記録します。保存するのは UTM の各項目、ページのパス、イベント ID（または connpass の URL パス）、記録日時です。IP アドレスや User-Agent 全文、Cookie の値など、個人を特定できる情報は保存しません。
+
+サービス運営者が比較用の計測から除外するため、専用 URL を開いたブラウザには 1 年程度の first-party Cookie を付けます。この Cookie がある間は、上記の自前計測と Cloudflare Web Analytics の読み込みを行いません。Cookie の値は合言葉そのものではなく、除外用のフラグのみです。
+
+広告タグは設置していません。
 
 ## 5. お問い合わせ
 

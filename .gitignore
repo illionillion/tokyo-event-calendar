@@ -34,6 +34,12 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 !.env.example
+.dev.vars
+.dev.vars.*
+
+# OpenNext / Wrangler build output
+.open-next/
+.wrangler/
 
 # vercel
 .vercel
