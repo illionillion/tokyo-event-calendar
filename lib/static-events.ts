@@ -1,55 +1,50 @@
-import { readFile } from "node:fs/promises";
 import path from "node:path";
-import { EVENT_INDEX_PATH, dayDataPath, type EventIndex } from "@/lib/event-data";
+import { readAssetJson } from "@/lib/asset-json";
+import { dayDataPath } from "@/lib/event-data";
+import { collectPublishedWeekStarts } from "@/lib/weekly-feed";
 import type { Event } from "@/lib/types";
+import { weekDates } from "@/lib/week";
 
-/** ASSETS はパスだけ見る。リクエストの Host は使わない。 */
-const ASSET_ORIGIN = "https://assets.local";
-const INDEX_FILE = path.join(process.cwd(), "public", EVENT_INDEX_PATH.slice(1));
 const dayFile = (date: string) => path.join(process.cwd(), "public", dayDataPath(date).slice(1));
 
-type AssetsBinding = { fetch: (input: Request | string) => Promise<Response> };
+/**
+ * Workers Free の 1 リクエストあたりサブリクエスト上限（50）に余裕を残す。
+ * 日別 JSON 1 回 = サブリクエスト 1 回（index は読まない）。
+ */
+export const FEED_ASSET_SUBREQUEST_BUDGET = 42;
 
-function assetsBinding(): AssetsBinding | null {
-  const context = (globalThis as Record<symbol, unknown>)[Symbol.for("__cloudflare-context__")] as
-    { env?: { ASSETS?: AssetsBinding } } | undefined;
-  return context?.env?.ASSETS ?? null;
+/** フィードに載せる週の日付（日曜〜土曜）を重複なく並べる。 */
+export function feedWeekDates(weekStarts: readonly string[]): string[] {
+  const dates = new Set<string>();
+  for (const weekStart of weekStarts) {
+    for (const day of weekDates(weekStart)) dates.add(day);
+  }
+  return [...dates].sort();
 }
 
-async function readAssetJson<T>(assetPath: string, localPath: string): Promise<T> {
-  const assets = assetsBinding();
-  if (!assets) {
-    try {
-      return JSON.parse(await readFile(localPath, "utf8")) as T;
-    } catch (error) {
-      const code =
-        error && typeof error === "object" && "code" in error ? String(error.code) : "read";
-      throw new Error(`イベントデータを読み込めませんでした（${code}）`);
-    }
+async function loadEventsForDatesSequential(dates: readonly string[]): Promise<Event[]> {
+  if (dates.length > FEED_ASSET_SUBREQUEST_BUDGET) {
+    throw new Error(
+      `フィード用の日別 JSON が多すぎます（${dates.length} 日、上限 ${FEED_ASSET_SUBREQUEST_BUDGET}）`
+    );
   }
 
-  const response = await assets.fetch(new URL(assetPath, ASSET_ORIGIN).toString());
-  if (!response.ok) {
-    throw new Error(`イベントデータを読み込めませんでした（${response.status}）`);
+  const events: Event[] = [];
+  for (const date of dates) {
+    const dayEvents = await readAssetJson<Event[]>(dayDataPath(date), dayFile(date));
+    events.push(...dayEvents);
   }
-  return (await response.json()) as T;
+  return events;
 }
 
-export async function loadEventIndex(): Promise<EventIndex> {
-  return readAssetJson<EventIndex>(EVENT_INDEX_PATH, INDEX_FILE);
+/** 公開済みの週に必要な日だけ、順に ASSETS から読む（並列にしない）。 */
+export async function loadFeedEvents(today: string, now: Date): Promise<Event[]> {
+  const weekStarts = collectPublishedWeekStarts(today, now);
+  return loadEventsForDatesSequential(feedWeekDates(weekStarts));
 }
 
-export async function loadEventsForDates(dates: readonly string[]): Promise<Event[]> {
-  if (dates.length === 0) return [];
-  const lists = await Promise.all(
-    dates.map((date) => readAssetJson<Event[]>(dayDataPath(date), dayFile(date)))
-  );
-  return lists.flat();
-}
-
-/** 索引に載っている全日分のイベントを、開始日順で返す。 */
-export async function loadAllEvents(): Promise<Event[]> {
-  const index = await loadEventIndex();
-  const dates = Object.keys(index.dates).sort();
-  return loadEventsForDates(dates);
+/** テスト用: この週範囲なら ASSETS.fetch を何回呼ぶか。 */
+export function countFeedAssetFetches(today: string, now: Date): number {
+  const weekStarts = collectPublishedWeekStarts(today, now);
+  return feedWeekDates(weekStarts).length;
 }
