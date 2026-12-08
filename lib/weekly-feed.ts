@@ -10,16 +10,24 @@ import { siteTitle, siteUrl } from "@/lib/site-metadata";
 import type { Event } from "@/lib/types";
 import { weekDates } from "@/lib/week";
 
-/** remotion/README.md の「日曜朝の投稿（例: 2026-12-13 8:00）」に合わせた日本時間。 */
-export const WEEKLY_FEED_POST_JST = { hour: 8, minute: 0 } as const;
+/**
+ * 週次 X 投稿に合わせたフィード公開時刻（JST）。
+ * 通常は土曜投稿（README / remotion/README）。日曜 8:00 は 2026-12-13 など試験回のみで、
+ * 既定は案内週の weekStart（日曜）の 1 日前・8:00。
+ */
+export const WEEKLY_FEED_PUBLISH_AT = {
+  daysBeforeWeekStart: 1,
+  hourJst: 8,
+  minuteJst: 0,
+} as const;
 
-/** 公開週の日曜より前の土曜 8:00（JST）。週次 X 投稿と同じ週の案内が始まる目安。 */
+/** 案内週 weekStart から `WEEKLY_FEED_PUBLISH_AT` だけずらした公開日時（ISO、JST）。 */
 export function weeklyFeedPublishInstant(weekStart: string): string {
-  const saturday = addDays(weekStart, -1);
-  const { hour, minute } = WEEKLY_FEED_POST_JST;
+  const publishDay = addDays(weekStart, -WEEKLY_FEED_PUBLISH_AT.daysBeforeWeekStart);
+  const { hourJst, minuteJst } = WEEKLY_FEED_PUBLISH_AT;
   return toTokyoIso(
-    saturday,
-    `${String(hour).padStart(2, "0")}:${String(minute).padStart(2, "0")}`
+    publishDay,
+    `${String(hourJst).padStart(2, "0")}:${String(minuteJst).padStart(2, "0")}`
   );
 }
 
@@ -67,6 +75,14 @@ function tecWeekUrl(weekStart: string, variantId: PromoVariantId, keyword: strin
 
 function formatRfc822(iso: string): string {
   return new Date(iso).toUTCString();
+}
+
+function siteHomeUrl(): string {
+  return siteUrl.endsWith("/") ? siteUrl : `${siteUrl}/`;
+}
+
+function weeklyFeedUrl(variantId: PromoVariantId): string {
+  return new URL(`feed/weekly-${variantId}.xml`, siteHomeUrl()).href;
 }
 
 function eventListHtml(events: readonly Event[]): string {
@@ -137,10 +153,10 @@ export function renderWeeklyRss20(
   items: readonly WeeklyFeedItem[]
 ): string {
   const variant = promoVariant(variantId);
-  const feedPath = `/feed/weekly-${variantId}.xml`;
-  const feedUrl = new URL(feedPath, siteUrl.endsWith("/") ? siteUrl : `${siteUrl}/`).href;
   const channelTitle = `${siteTitle}：今週の${variant.headline}`;
   const channelDescription = `東京近郊 connpass の${variant.headline}イベントを、週単位でまとめます。`;
+  const homeUrl = siteHomeUrl();
+  const selfUrl = weeklyFeedUrl(variantId);
 
   const itemXml = items
     .map((item) => {
@@ -149,16 +165,17 @@ export function renderWeeklyRss20(
       <link>${encodeXML(item.link)}</link>
       <guid isPermaLink="false">${encodeXML(item.guid)}</guid>
       <pubDate>${encodeXML(item.pubDate)}</pubDate>
-      <description><![CDATA[${item.descriptionHtml}]]></description>
+      <description>${encodeXML(item.descriptionHtml)}</description>
     </item>`;
     })
     .join("\n");
 
   return `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>${encodeXML(channelTitle)}</title>
-    <link>${encodeXML(feedUrl)}</link>
+    <link>${encodeXML(homeUrl)}</link>
+    <atom:link href="${encodeXML(selfUrl)}" rel="self" type="application/rss+xml" />
     <description>${encodeXML(channelDescription)}</description>
     <language>ja</language>
     <lastBuildDate>${encodeXML(formatRfc822(new Date().toISOString()))}</lastBuildDate>

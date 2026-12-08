@@ -5,7 +5,7 @@ import Script from "next/script";
 import { BackToTop } from "@/components/back-to-top";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
-import { baseMetadata, siteTitle } from "@/lib/site-metadata";
+import { baseMetadata, weeklyFeedMetadataAlternates } from "@/lib/site-metadata";
 import "./globals.css";
 
 const notoSansJp = Noto_Sans_JP({
@@ -20,7 +20,10 @@ const notoSansJp = Noto_Sans_JP({
  * `/` を静的に書き出すため、ここではリクエストのヘッダーを読まない。
  * OGP や canonical などホストに依存するメタデータは、リクエストごとに描くページで付ける（lib/site-metadata.ts）。
  */
-export const metadata: Metadata = baseMetadata;
+export const metadata: Metadata = {
+  ...baseMetadata,
+  alternates: weeklyFeedMetadataAlternates,
+};
 
 export default function RootLayout({
   children,
@@ -29,20 +32,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ja" className={`${notoSansJp.variable} min-h-dvh`}>
-      <head>
-        <link
-          rel="alternate"
-          type="application/rss+xml"
-          title={`${siteTitle}：今週のLT`}
-          href="/feed/weekly-lt.xml"
-        />
-        <link
-          rel="alternate"
-          type="application/rss+xml"
-          title={`${siteTitle}：今週のもくもく`}
-          href="/feed/weekly-mokumoku.xml"
-        />
-      </head>
       <body className="flex min-h-dvh min-w-0 flex-col bg-background font-sans text-foreground antialiased">
         <Header />
         <div className="flex min-w-0 flex-1 flex-col pb-8">{children}</div>

@@ -8,6 +8,16 @@ export const siteDescription =
 export const siteUrl = "https://tokyo-event-calendar.illionillion.workers.dev";
 
 /** 全ページ共通。絶対 URL を使わないので、静的なページでもそのまま使える。 */
+/** 週次まとめ RSS の自動検出（`<head>` の alternate）。 */
+export const weeklyFeedMetadataAlternates: NonNullable<Metadata["alternates"]> = {
+  types: {
+    "application/rss+xml": [
+      { url: "/feed/weekly-lt.xml", title: `${siteTitle}：今週のLT` },
+      { url: "/feed/weekly-mokumoku.xml", title: `${siteTitle}：今週のもくもく` },
+    ],
+  },
+};
+
 export const baseMetadata: Metadata = {
   title: siteTitle,
   description: siteDescription,

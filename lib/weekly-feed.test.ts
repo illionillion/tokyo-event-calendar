@@ -38,7 +38,7 @@ function event(overrides: Partial<Event> = {}): Event {
 }
 
 describe("週次 RSS", () => {
-  it("公開時刻は案内週の日曜の前日・土曜 8:00（JST）", () => {
+  it("公開時刻は WEEKLY_FEED_PUBLISH_AT（既定: weekStart の 1 日前 8:00 JST）", () => {
     expect(weeklyFeedPublishInstant("2026-12-13")).toBe("2026-12-12T08:00:00+09:00");
   });
 
@@ -101,8 +101,34 @@ describe("週次 RSS", () => {
       "lt"
     );
     const xml = renderWeeklyRss20("lt", [item]);
-    expect(xml).toContain("A &amp; B &lt;LT&gt;");
-    expect(xml).not.toContain("A & B <LT>");
+    expect(xml).toContain("A &amp;amp; B &amp;lt;LT&amp;gt;");
+    expect(xml).not.toMatch(/<description>[^<]*A & B <LT>/);
+    expect(xml).not.toContain("<![CDATA[");
+  });
+
+  it("description の ]]> を CDATA ではなくエスケープで壊さない", () => {
+    const item = buildWeeklyFeedItem(
+      weekDates("2026-12-13"),
+      [event({ title: "LT試験 ]]> 会", url: "https://connpass.com/event/9/" })],
+      "lt"
+    );
+    const xml = renderWeeklyRss20("lt", [item]);
+    expect(xml).not.toContain("<![CDATA[");
+    expect(xml).not.toContain("]]></description>");
+    expect(xml).toMatch(/]]&amp;gt;/);
+    expect(xml).toContain("&lt;ul&gt;");
+  });
+
+  it("channel の link はサイト、atom:self はフィード URL", () => {
+    const xml = renderWeeklyRss20("lt", []);
+    expect(xml).toContain('xmlns:atom="http://www.w3.org/2005/Atom"');
+    expect(xml).toContain("<link>https://tokyo-event-calendar.illionillion.workers.dev/</link>");
+    expect(xml).toContain(
+      '<atom:link href="https://tokyo-event-calendar.illionillion.workers.dev/feed/weekly-lt.xml" rel="self" type="application/rss+xml" />'
+    );
+    expect(xml).not.toContain(
+      "<link>https://tokyo-event-calendar.illionillion.workers.dev/feed/weekly-lt.xml</link>"
+    );
   });
 
   it("未公開の今週は含めず、過去週は古い順に並べる", () => {
