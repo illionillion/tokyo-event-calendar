@@ -87,6 +87,10 @@ jobs:
             pnpm promo:render
           fi
 
+      - name: Build weekly RSS feeds
+        continue-on-error: true
+        run: pnpm build:feeds
+
       - name: Upload videos
         uses: actions/upload-artifact@v4
         with:
@@ -99,6 +103,8 @@ jobs:
             public/promo/videos/week-mokumoku.mp4
             public/promo/videos/week-mokumoku-landscape.mp4
             public/promo/videos/manifest.json
+            public/feed/weekly-lt.xml
+            public/feed/weekly-mokumoku.xml
 
       - name: Commit videos on main
         if: github.ref == 'refs/heads/main'
@@ -110,7 +116,9 @@ jobs:
             public/promo/videos/week-lt-landscape.mp4 \
             public/promo/videos/week-mokumoku.mp4 \
             public/promo/videos/week-mokumoku-landscape.mp4 \
-            public/promo/videos/manifest.json
+            public/promo/videos/manifest.json \
+            public/feed/weekly-lt.xml \
+            public/feed/weekly-mokumoku.xml
           if git diff --cached --quiet; then
             echo "動画に変化はありません"
             exit 0

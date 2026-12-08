@@ -44,6 +44,17 @@ async function main(): Promise<void> {
   ]);
 
   console.log(`イベントデータを書き出しました: ${events.length} 件 / ${days.size} 日分`);
+
+  try {
+    const { writeWeeklyFeedFiles } = await import("../lib/weekly-feed-build");
+    await writeWeeklyFeedFiles(publicDir, events, now);
+    console.log("週次 RSS を書き出しました: public/feed/weekly-{lt,mokumoku}.xml");
+  } catch (error) {
+    console.error(
+      "週次 RSS の書き出しに失敗しました:",
+      error instanceof Error ? error.message : error
+    );
+  }
 }
 
 main().catch((error: unknown) => {

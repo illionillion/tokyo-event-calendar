@@ -45,8 +45,7 @@ export function formatFeedWeekRange(week: readonly string[]): string {
   return `${head}〜${last.month}/${last.day}`;
 }
 
-/** Workers Free のサブリクエスト上限のため、6 週×7 日＝最大 42 回の ASSETS.fetch に抑える。 */
-const FEED_WEEK_HISTORY = 6;
+const FEED_WEEK_HISTORY = 12;
 
 export type WeeklyFeedItem = {
   weekStart: string;
@@ -186,4 +185,3 @@ ${itemXml}
 `;
 }
 
-export const WEEKLY_FEED_CACHE_CONTROL = "public, max-age=300, s-maxage=300";
