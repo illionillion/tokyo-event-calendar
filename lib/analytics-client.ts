@@ -6,12 +6,10 @@ const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content"] as 
 
 function readClientOwnerFlag(): boolean {
   if (typeof document === "undefined") return false;
-  return document.cookie
-    .split(";")
-    .some((part) => {
-      const [name, ...rest] = part.trim().split("=");
-      return name === OWNER_CLIENT_COOKIE_NAME && rest.join("=").trim() === OWNER_COOKIE_VALUE;
-    });
+  return document.cookie.split(";").some((part) => {
+    const [name, ...rest] = part.trim().split("=");
+    return name === OWNER_CLIENT_COOKIE_NAME && rest.join("=").trim() === OWNER_COOKIE_VALUE;
+  });
 }
 
 function sendJsonBeacon(path: string, body: Record<string, string>): void {

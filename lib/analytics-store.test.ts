@@ -58,12 +58,7 @@ describe("writeConnpassClick", () => {
     });
 
     expect(writeDataPoint).toHaveBeenCalledWith({
-      blobs: [
-        ANALYTICS_KIND_CLICK,
-        "390004",
-        "/",
-        "connpass.com/event/390004/",
-      ],
+      blobs: [ANALYTICS_KIND_CLICK, "390004", "/", "connpass.com/event/390004/"],
       doubles: [],
       indexes: ["390004"],
     });

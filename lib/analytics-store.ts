@@ -23,16 +23,16 @@ export type ConnpassClickPayload = {
 export function sanitizeAnalyticsField(value: string, maxLength = MAX_FIELD_LENGTH): string {
   const trimmed = value.trim();
   if (!trimmed) return "";
-  return trimmed
-    .replace(/[\u0000-\u001F\u007F]/g, "")
-    .slice(0, maxLength);
+  return trimmed.replace(/[\u0000-\u001F\u007F]/g, "").slice(0, maxLength);
 }
 
 export function normalizePagePath(path: string): string {
   const trimmed = path.trim();
   if (!trimmed || trimmed === "/") return "/";
   try {
-    const url = trimmed.startsWith("http") ? new URL(trimmed) : new URL(trimmed, "https://example.local");
+    const url = trimmed.startsWith("http")
+      ? new URL(trimmed)
+      : new URL(trimmed, "https://example.local");
     return url.pathname || "/";
   } catch {
     return sanitizeAnalyticsField(trimmed.startsWith("/") ? trimmed : `/${trimmed}`);
@@ -49,10 +49,7 @@ export function connpassUrlLabel(eventUrl: string): string {
   }
 }
 
-export function writeUtmLanding(
-  dataset: AnalyticsEngineDataset,
-  payload: UtmLandingPayload
-): void {
+export function writeUtmLanding(dataset: AnalyticsEngineDataset, payload: UtmLandingPayload): void {
   dataset.writeDataPoint({
     blobs: [
       ANALYTICS_KIND_UTM,
@@ -73,12 +70,7 @@ export function writeConnpassClick(
 ): void {
   const eventRef = connpassUrlLabel(payload.eventUrl) || payload.eventId;
   dataset.writeDataPoint({
-    blobs: [
-      ANALYTICS_KIND_CLICK,
-      payload.eventId,
-      payload.pagePath,
-      eventRef,
-    ],
+    blobs: [ANALYTICS_KIND_CLICK, payload.eventId, payload.pagePath, eventRef],
     doubles: [],
     indexes: [payload.eventId],
   });

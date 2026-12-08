@@ -101,11 +101,11 @@ Remotion は [Remotion Free License](https://www.remotion.dev/docs/license) で�
 
 ### Workers Analytics Engine（自前計測）
 
-| 項目 | 値 |
-| --- | --- |
-| データセット名 | `tokyo_event_calendar`（`wrangler.toml` の `dataset`） |
-| バインディング名 | `ANALYTICS` |
-| オーナー合言葉シークレット名 | `OWNER_TOKEN` |
+| 項目                         | 値                                                     |
+| ---------------------------- | ------------------------------------------------------ |
+| データセット名               | `tokyo_event_calendar`（`wrangler.toml` の `dataset`） |
+| バインディング名             | `ANALYTICS`                                            |
+| オーナー合言葉シークレット名 | `OWNER_TOKEN`                                          |
 
 オーナー合言葉（値はダッシュボード / Wrangler だけに置く）:
 
