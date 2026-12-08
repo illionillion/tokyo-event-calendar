@@ -13,8 +13,7 @@ type CloudflareContext = { env?: { ASSETS?: AssetsBinding } };
  */
 export function getAssetsBinding(): AssetsBinding | null {
   const context = (globalThis as Record<symbol, unknown>)[Symbol.for("__cloudflare-context__")] as
-    | CloudflareContext
-    | undefined;
+    CloudflareContext | undefined;
   return context?.env?.ASSETS ?? null;
 }
 

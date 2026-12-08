@@ -24,8 +24,9 @@ afterEach(() => {
 
 describe("feedWeekDates", () => {
   it("6 週分でもサブリクエスト予算内", () => {
-    const starts = Array.from({ length: 6 }, (_, index) =>
-      weekDates(addDays("2026-12-07", -7 * index))[0]!
+    const starts = Array.from(
+      { length: 6 },
+      (_, index) => weekDates(addDays("2026-12-07", -7 * index))[0]!
     );
     expect(feedWeekDates(starts)).toHaveLength(42);
     expect(feedWeekDates(starts).length).toBeLessThanOrEqual(FEED_ASSET_SUBREQUEST_BUDGET);
