@@ -1,0 +1,32 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // OpenNext が生成する Worker。Workers Builds の Deploy（`npx wrangler deploy`）の前に
+  // `opennextjs-cloudflare build` が必要（package.json の deploy スクリプト参照）。
+  "main": ".open-next/worker.js",
+  "name": "tokyo-event-calendar",
+  "compatibility_date": "2026-12-03",
+  // 本番 Worker と揃える（@opennextjs/cloudflare のテンプレ既定の nodejs_compat は付けない）
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  "observability": {
+    "enabled": true,
+  },
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "tokyo-event-calendar",
+    },
+  ],
+  "images": {
+    "binding": "IMAGES",
+  },
+  "analytics_engine_datasets": [
+    {
+      "binding": "ANALYTICS",
+      "dataset": "tokyo_event_calendar",
+    },
+  ],
+}

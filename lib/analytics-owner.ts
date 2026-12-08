@@ -3,8 +3,10 @@ export const OWNER_COOKIE_NAME = "tec_owner";
 /** クライアントが Web Analytics / 計測を止めるためのフラグ（値は `1` のみ）。 */
 export const OWNER_CLIENT_COOKIE_NAME = "tec_owner_client";
 export const OWNER_COOKIE_VALUE = "1";
-/** 解除用クエリ `?owner=clear` の値。 */
-export const OWNER_CLEAR_QUERY_VALUE = "clear";
+/** 解除用クエリ `?owner_clear=1` のパラメータ名。 */
+export const OWNER_CLEAR_QUERY_PARAM = "owner_clear";
+/** 解除用クエリの値（合言葉 "clear" との衝突を避ける）。 */
+export const OWNER_CLEAR_QUERY_VALUE = "1";
 
 const ONE_YEAR_SECONDS = 60 * 60 * 24 * 365;
 

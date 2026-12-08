@@ -36,6 +36,6 @@ describe("readOwnerFromCookieHeader", () => {
 
 describe("OWNER_CLEAR_QUERY_VALUE", () => {
   it("解除用の固定値", () => {
-    expect(OWNER_CLEAR_QUERY_VALUE).toBe("clear");
+    expect(OWNER_CLEAR_QUERY_VALUE).toBe("1");
   });
 });

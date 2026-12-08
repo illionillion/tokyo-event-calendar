@@ -2,6 +2,7 @@ import { type NextRequest, NextResponse } from "next/server";
 import { CRAWLER_PATH, isCrawler } from "@/lib/bots";
 import {
   clearOwnerCookieOptions,
+  OWNER_CLEAR_QUERY_PARAM,
   OWNER_CLEAR_QUERY_VALUE,
   OWNER_CLIENT_COOKIE_NAME,
   OWNER_COOKIE_NAME,
@@ -35,20 +36,22 @@ export function middleware(request: NextRequest): NextResponse {
 }
 
 function handleOwnerQuery(request: NextRequest): NextResponse | null {
+  const ownerClear = request.nextUrl.searchParams.get(OWNER_CLEAR_QUERY_PARAM);
   const ownerParam = request.nextUrl.searchParams.get("owner");
-  if (ownerParam === null) return null;
+  if (ownerClear === null && ownerParam === null) return null;
 
   const redirectUrl = request.nextUrl.clone();
+  redirectUrl.searchParams.delete(OWNER_CLEAR_QUERY_PARAM);
   redirectUrl.searchParams.delete("owner");
   const response = NextResponse.redirect(redirectUrl);
   const secure = request.nextUrl.protocol === "https:";
 
-  if (ownerParam === OWNER_CLEAR_QUERY_VALUE) {
+  if (ownerClear === OWNER_CLEAR_QUERY_VALUE) {
     clearOwnerCookies(response, secure);
     return response;
   }
 
-  if (resolveOwnerTokenMatch(ownerParam, process.env.OWNER_TOKEN)) {
+  if (ownerParam !== null && resolveOwnerTokenMatch(ownerParam, process.env.OWNER_TOKEN)) {
     setOwnerCookies(response, secure);
   }
 

@@ -16,8 +16,8 @@ describe("middleware", () => {
     else process.env.OWNER_TOKEN = originalOwnerToken;
   });
 
-  it("owner=clear で Cookie を消してリダイレクトする", () => {
-    const response = middleware(request("Mozilla/5.0 Chrome/120.0.0.0", "/", "?owner=clear"));
+  it("owner_clear=1 で Cookie を消してリダイレクトする", () => {
+    const response = middleware(request("Mozilla/5.0 Chrome/120.0.0.0", "/", "?owner_clear=1"));
     expect(response.status).toBe(307);
     const setCookie = response.headers.get("set-cookie") ?? "";
     expect(setCookie).toContain("tec_owner=");

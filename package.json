@@ -20,7 +20,8 @@
   "scripts": {
     "dev": "pnpm build:data && next dev",
     "build": "pnpm build:data && next build --webpack",
-    "build:worker": "pnpm build && opennextjs-cloudflare build",
+    "build:worker": "opennextjs-cloudflare build",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "wrangler": "wrangler",
     "build:data": "tsx scripts/build-event-data.ts",
     "start": "next start",

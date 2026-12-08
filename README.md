@@ -94,33 +94,40 @@ Remotion は [Remotion Free License](https://www.remotion.dev/docs/license) で�
 
 ## 本番デプロイ（Cloudflare Workers）
 
-アプリは [@opennextjs/cloudflare](https://opennext.js.org/cloudflare) でビルドした Worker（`tokyo-event-calendar`）として公開しています。リポジトリには `wrangler.toml` を置き、本番 Worker の名前・互換日・バインディングと揃えます。
+アプリは [@opennextjs/cloudflare](https://opennext.js.org/cloudflare) でビルドした Worker（`tokyo-event-calendar`）として公開しています。本番は **Cloudflare Workers Builds**（Git 連携）が `main` への push ごとに `npx wrangler deploy` を実行して自動デプロイします（PR ブランチでは Workers Builds は走りません）。
 
-- **CI（`.github/workflows/ci.yml`）**: `pnpm lint` / `type-check` / `test` / `next build` のみ。Worker へのデプロイは含みません。
-- **本番反映**: Cloudflare ダッシュボードからの Worker バージョンアップロード（OpenNext ビルド成果物）で行っています。マージ後は手元で `pnpm build:worker`（下記）のあと、いつも通りデプロイしてください。`wrangler.toml` に定義したバインディングが Worker に未反映のときは、ダッシュボードの **Settings → Bindings** で同名の設定を追加してから再デプロイします。
+リポジトリには **OpenNext が期待する形の `wrangler.jsonc`**（`main` / `assets` / `services` / `images` に加え **Analytics Engine** の `ANALYTICS`）を置きます。`main` ブランチに `wrangler.jsonc` が無いうちは、Deploy 時の [Wrangler autoconfig](https://developers.cloudflare.com/changelog/post/2025-12-16-wrangler-autoconfig/) が Next.js を検出し、ビルドから設定生成までまとめて行う想定でした。
+
+| 段階                                 | 内容                                                                                                  |
+| ------------------------------------ | ----------------------------------------------------------------------------------------------------- |
+| **CI（`.github/workflows/ci.yml`）** | `pnpm lint` / `type-check` / `test` / `next build` のみ（Workers デプロイなし）                       |
+| **Workers Builds（Build）**          | **`pnpm run build:worker`**（= `opennextjs-cloudflare build`。`.open-next/` を生成）                  |
+| **Workers Builds（Deploy）**         | 従来どおり **`npx wrangler deploy`**（`wrangler.jsonc` を読み、上記バインディング付きでアップロード） |
+
+マージ後は Build が空のままだと `.open-next/worker.js` が無く Deploy が失敗するため、Workers Builds の **Build command** を `pnpm run build:worker` に設定してください（Deploy command は変更不要）。代替として Deploy を **`pnpm run deploy`**（build + deploy 一体）にしても構いません。
+
+`nodejs_compat` は本番 Worker と揃えて **付けていません**（OpenNext 付属テンプレートの既定には含まれますが、現在の本番は `global_fetch_strictly_public` のみ）。
 
 ### Workers Analytics Engine（自前計測）
 
-| 項目                         | 値                                                     |
-| ---------------------------- | ------------------------------------------------------ |
-| データセット名               | `tokyo_event_calendar`（`wrangler.toml` の `dataset`） |
-| バインディング名             | `ANALYTICS`                                            |
-| オーナー合言葉シークレット名 | `OWNER_TOKEN`                                          |
-
-オーナー合言葉（値はダッシュボード / Wrangler だけに置く）:
+| 項目                         | 値                                                      |
+| ---------------------------- | ------------------------------------------------------- |
+| データセット名               | `tokyo_event_calendar`（`wrangler.jsonc` の `dataset`） |
+| バインディング名             | `ANALYTICS`                                             |
+| オーナー合言葉シークレット名 | `OWNER_TOKEN`                                           |
 
 ```bash
 npx wrangler secret put OWNER_TOKEN --name tokyo-event-calendar
 ```
 
-- **オーナー Cookie を付ける**: `https://tokyo-event-calendar.illionillion.workers.dev/?owner=<合言葉>` を開く（`OWNER_TOKEN` 未設定時は誰もオーナーになりません）
-- **解除**: `https://tokyo-event-calendar.illionillion.workers.dev/?owner=clear`
+- **オーナー Cookie を付ける**: `https://tokyo-event-calendar.illionillion.workers.dev/?owner=<合言葉>`
+- **解除**: `https://tokyo-event-calendar.illionillion.workers.dev/?owner_clear=1`（合言葉 `clear` との衝突を避けるため）
 
-ローカルで Worker 経由を試す場合:
+ローカル（`.dev.vars` は gitignore、値だけ手元に置く）:
 
 ```bash
-pnpm build:worker
-OWNER_TOKEN=<合言葉> pnpm wrangler dev
+pnpm run build:worker
+pnpm wrangler dev
 ```
 
 ## Development tooling
