@@ -17,7 +17,10 @@ export const WEEKLY_FEED_POST_JST = { hour: 8, minute: 0 } as const;
 export function weeklyFeedPublishInstant(weekStart: string): string {
   const saturday = addDays(weekStart, -1);
   const { hour, minute } = WEEKLY_FEED_POST_JST;
-  return toTokyoIso(saturday, `${String(hour).padStart(2, "0")}:${String(minute).padStart(2, "0")}`);
+  return toTokyoIso(
+    saturday,
+    `${String(hour).padStart(2, "0")}:${String(minute).padStart(2, "0")}`
+  );
 }
 
 export function isWeeklyFeedWeekPublished(weekStart: string, now: Date): boolean {

@@ -6,15 +6,13 @@ import type { Event } from "@/lib/types";
 /** ASSETS はパスだけ見る。リクエストの Host は使わない。 */
 const ASSET_ORIGIN = "https://assets.local";
 const INDEX_FILE = path.join(process.cwd(), "public", EVENT_INDEX_PATH.slice(1));
-const dayFile = (date: string) =>
-  path.join(process.cwd(), "public", dayDataPath(date).slice(1));
+const dayFile = (date: string) => path.join(process.cwd(), "public", dayDataPath(date).slice(1));
 
 type AssetsBinding = { fetch: (input: Request | string) => Promise<Response> };
 
 function assetsBinding(): AssetsBinding | null {
   const context = (globalThis as Record<symbol, unknown>)[Symbol.for("__cloudflare-context__")] as
-    | { env?: { ASSETS?: AssetsBinding } }
-    | undefined;
+    { env?: { ASSETS?: AssetsBinding } } | undefined;
   return context?.env?.ASSETS ?? null;
 }
 

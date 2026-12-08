@@ -78,7 +78,11 @@ describe("週次 RSS", () => {
     expect(item.link).toContain("keyword=LT");
     expect(item.link).toContain("date=2026-12-13");
 
-    const moku = buildWeeklyFeedItem(weekDates("2026-12-13"), [event({ title: "もくもく会" })], "mokumoku");
+    const moku = buildWeeklyFeedItem(
+      weekDates("2026-12-13"),
+      [event({ title: "もくもく会" })],
+      "mokumoku"
+    );
     expect(moku.link).toContain("utm_content=mokumoku");
     expect(moku.link).toContain("keyword=%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F");
   });
