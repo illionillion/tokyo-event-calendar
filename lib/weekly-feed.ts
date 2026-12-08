@@ -184,5 +184,3 @@ ${itemXml}
 </rss>
 `;
 }
-
-export const WEEKLY_FEED_CACHE_CONTROL = "public, max-age=300, s-maxage=300";

@@ -1,0 +1,60 @@
+name: Weekly RSS feeds (Saturday)
+
+# 案内週の公開は土曜 8:00 JST（WEEKLY_FEED_PUBLISH_AT）。毎日 3:00 / 4:00 JST のジョブだけだと
+# 土曜公開分が翌日 3:00 まで載らないため、土曜 9:00 JST に追補で再生成する（既存ジョブは変更しない）。
+on:
+  schedule:
+    # UTC 土曜 0:00 = 日本時間 土曜 9:00
+    - cron: "0 0 * * 6"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weekly-feeds-saturday
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Regenerate weekly RSS on Saturday
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          run_install: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build weekly RSS feeds
+        run: pnpm build:feeds
+
+      - name: Commit feeds on main
+        env:
+          LEFTHOOK: "0"
+        run: |
+          git add public/feed/weekly-lt.xml public/feed/weekly-mokumoku.xml
+          if git diff --cached --quiet; then
+            echo "週次 RSS に変更はありません"
+            exit 0
+          fi
+          git config user.name "Yuto Ichinose"
+          git config user.email "60034520+illionillion@users.noreply.github.com"
+          git commit -m "chore: 土曜の週次 RSS を更新する"
+          git push origin HEAD:main
