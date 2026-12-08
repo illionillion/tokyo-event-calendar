@@ -5,7 +5,7 @@ import Script from "next/script";
 import { BackToTop } from "@/components/back-to-top";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
-import { baseMetadata } from "@/lib/site-metadata";
+import { baseMetadata, weeklyFeedMetadataAlternates } from "@/lib/site-metadata";
 import "./globals.css";
 
 const notoSansJp = Noto_Sans_JP({
@@ -20,7 +20,10 @@ const notoSansJp = Noto_Sans_JP({
  * `/` を静的に書き出すため、ここではリクエストのヘッダーを読まない。
  * OGP や canonical などホストに依存するメタデータは、リクエストごとに描くページで付ける（lib/site-metadata.ts）。
  */
-export const metadata: Metadata = baseMetadata;
+export const metadata: Metadata = {
+  ...baseMetadata,
+  alternates: weeklyFeedMetadataAlternates,
+};
 
 export default function RootLayout({
   children,
