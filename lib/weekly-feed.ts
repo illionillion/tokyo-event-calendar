@@ -1,5 +1,6 @@
 import { encodeXML } from "entities";
 import { addDays, formatDayHeading, parseDateKey, toTokyoIso } from "@/lib/dates";
+import { isPastEndedRetention } from "@/lib/event-retention";
 import {
   PROMO_VARIANTS,
   saturdayPostWeek,
@@ -46,6 +47,20 @@ export function formatFeedWeekRange(week: readonly string[]): string {
 }
 
 const FEED_WEEK_HISTORY = 12;
+
+/**
+ * 案内週の日曜（weekStart）の終了を、その日 23:59 JST とみなした仮想イベントに保持判定を当てる。
+ * 日曜分が保持対象外なら、同じ週の後半だけ残って件数が縮むのを避けるため、その週は載せない。
+ */
+export function isWeeklyFeedWeekDroppedByRetention(weekStart: string, now: Date): boolean {
+  return isPastEndedRetention(
+    {
+      ended_at: toTokyoIso(weekStart, "23:59"),
+      started_at: toTokyoIso(weekStart, "12:00"),
+    },
+    now
+  );
+}
 
 export type WeeklyFeedItem = {
   weekStart: string;
@@ -143,9 +158,13 @@ export function buildWeeklyFeedItems(
   today: string,
   now: Date
 ): WeeklyFeedItem[] {
-  return collectPublishedWeekStarts(today, now).map((weekStart) =>
-    buildWeeklyFeedItem(weekDates(weekStart), events, variantId)
-  );
+  const variant = promoVariant(variantId);
+  return collectPublishedWeekStarts(today, now)
+    .filter((weekStart) => !isWeeklyFeedWeekDroppedByRetention(weekStart, now))
+    .filter(
+      (weekStart) => selectPromoEvents(events, weekDates(weekStart), variant.keyword).length > 0
+    )
+    .map((weekStart) => buildWeeklyFeedItem(weekDates(weekStart), events, variantId));
 }
 
 export function renderWeeklyRss20(
