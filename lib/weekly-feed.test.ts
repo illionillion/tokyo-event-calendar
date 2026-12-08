@@ -143,10 +143,17 @@ describe("週次 RSS", () => {
     expect(withCurrent.at(-1)).toBe("2026-12-13");
     expect(withCurrent[0]! < withCurrent.at(-1)!);
 
-    const items = buildWeeklyFeedItems([], "lt", "2026-12-13", published);
-    if (items.length >= 2) {
-      expect(items[0]!.weekStart < items.at(-1)!.weekStart);
-    }
+    const items = buildWeeklyFeedItems(
+      [
+        event({ date: "2026-11-01", startedAt: "2026-11-01T19:00:00+09:00" }),
+        event({ date: "2026-12-13", startedAt: "2026-12-13T19:00:00+09:00" }),
+      ],
+      "lt",
+      "2026-12-13",
+      published
+    );
+    expect(items.length).toBeGreaterThanOrEqual(2);
+    expect(items[0]!.weekStart < items.at(-1)!.weekStart);
   });
 
   it("該当0件の週はフィード項目にしない", () => {
