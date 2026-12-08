@@ -5,7 +5,7 @@ import Script from "next/script";
 import { BackToTop } from "@/components/back-to-top";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
-import { baseMetadata } from "@/lib/site-metadata";
+import { baseMetadata, siteTitle } from "@/lib/site-metadata";
 import "./globals.css";
 
 const notoSansJp = Noto_Sans_JP({
@@ -29,6 +29,20 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ja" className={`${notoSansJp.variable} min-h-dvh`}>
+      <head>
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title={`${siteTitle}：今週のLT`}
+          href="/feed/weekly-lt.xml"
+        />
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title={`${siteTitle}：今週のもくもく`}
+          href="/feed/weekly-mokumoku.xml"
+        />
+      </head>
       <body className="flex min-h-dvh min-w-0 flex-col bg-background font-sans text-foreground antialiased">
         <Header />
         <div className="flex min-w-0 flex-1 flex-col pb-8">{children}</div>
