@@ -1,9 +1,9 @@
 {
-  "anchor": "2026-12-12",
+  "anchor": "2026-12-13",
   "weekStart": "2026-12-13",
   "weekEnd": "2026-12-19",
   "weekLabel": "2026年12月13日〜19日",
-  "generatedAt": "2026-12-11T19:17:05.598Z",
+  "generatedAt": "2026-12-12T19:16:28.817Z",
   "variant": "B",
   "trial": true,
   "cap": 67,
@@ -38,9 +38,9 @@
       "keyword": "もくもく",
       "file": "week-mokumoku.mp4",
       "publicPath": "/promo/videos/week-mokumoku.mp4",
-      "matched": 24,
-      "shown": 24,
-      "seconds": 52.8,
+      "matched": 26,
+      "shown": 26,
+      "seconds": 56.8,
       "variant": "B",
       "trial": true
     },
@@ -50,9 +50,9 @@
       "keyword": "もくもく",
       "file": "week-mokumoku-landscape.mp4",
       "publicPath": "/promo/videos/week-mokumoku-landscape.mp4",
-      "matched": 24,
-      "shown": 24,
-      "seconds": 52.8,
+      "matched": 26,
+      "shown": 26,
+      "seconds": 56.8,
       "variant": "B",
       "trial": true
     }
