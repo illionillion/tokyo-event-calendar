@@ -1,12 +1,12 @@
 {
-  "anchor": "2026-12-13",
-  "weekStart": "2026-12-13",
-  "weekEnd": "2026-12-19",
-  "weekLabel": "2026年12月13日〜19日",
-  "generatedAt": "2026-12-12T19:16:28.817Z",
-  "variant": "B",
-  "trial": true,
-  "cap": 67,
+  "anchor": "2026-12-14",
+  "weekStart": "2026-12-20",
+  "weekEnd": "2026-12-26",
+  "weekLabel": "2026年12月20日〜26日",
+  "generatedAt": "2026-12-13T19:11:41.546Z",
+  "variant": "A",
+  "trial": false,
+  "cap": 10,
   "videos": [
     {
       "id": "lt",
@@ -14,11 +14,11 @@
       "keyword": "LT",
       "file": "week-lt.mp4",
       "publicPath": "/promo/videos/week-lt.mp4",
-      "matched": 60,
-      "shown": 60,
-      "seconds": 124.8,
-      "variant": "B",
-      "trial": true
+      "matched": 28,
+      "shown": 10,
+      "seconds": 24.8,
+      "variant": "A",
+      "trial": false
     },
     {
       "id": "lt",
@@ -26,11 +26,11 @@
       "keyword": "LT",
       "file": "week-lt-landscape.mp4",
       "publicPath": "/promo/videos/week-lt-landscape.mp4",
-      "matched": 60,
-      "shown": 60,
-      "seconds": 124.8,
-      "variant": "B",
-      "trial": true
+      "matched": 28,
+      "shown": 10,
+      "seconds": 24.8,
+      "variant": "A",
+      "trial": false
     },
     {
       "id": "mokumoku",
@@ -38,11 +38,11 @@
       "keyword": "もくもく",
       "file": "week-mokumoku.mp4",
       "publicPath": "/promo/videos/week-mokumoku.mp4",
-      "matched": 26,
-      "shown": 26,
-      "seconds": 56.8,
-      "variant": "B",
-      "trial": true
+      "matched": 16,
+      "shown": 10,
+      "seconds": 24.8,
+      "variant": "A",
+      "trial": false
     },
     {
       "id": "mokumoku",
@@ -50,11 +50,11 @@
       "keyword": "もくもく",
       "file": "week-mokumoku-landscape.mp4",
       "publicPath": "/promo/videos/week-mokumoku-landscape.mp4",
-      "matched": 26,
-      "shown": 26,
-      "seconds": 56.8,
-      "variant": "B",
-      "trial": true
+      "matched": 16,
+      "shown": 10,
+      "seconds": 24.8,
+      "variant": "A",
+      "trial": false
     }
   ]
 }
