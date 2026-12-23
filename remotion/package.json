@@ -19,7 +19,8 @@
     "overrides": {
       "cross-spawn": ">=7.1.0 <8",
       "terser": ">=5.51.3 <6",
-      "ws": ">=8.23.0 <9"
+      "ws": ">=8.23.0 <9",
+      "postcss-selector-parser": ">=7.1.8 <8"
     }
   },
   "devDependencies": {
