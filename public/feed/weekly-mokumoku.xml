@@ -6,7 +6,7 @@
     <atom:link href="https://tokyo-event-calendar.illionillion.workers.dev/feed/weekly-mokumoku.xml" rel="self" type="application/rss+xml" />
     <description>&#x6771;&#x4eac;&#x8fd1;&#x90ca; connpass &#x306e;&#x3082;&#x304f;&#x3082;&#x304f;&#x30a4;&#x30d9;&#x30f3;&#x30c8;&#x3092;&#x3001;&#x9031;&#x5358;&#x4f4d;&#x3067;&#x307e;&#x3068;&#x3081;&#x307e;&#x3059;&#x3002;</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:20:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:08:45 GMT</lastBuildDate>
     <item>
       <title>&#x4eca;&#x9031;&#x306e;&#x3082;&#x304f;&#x3082;&#x304f;&#xff08;11/1&#x301c;7&#xff09;18&#x4ef6;</title>
       <link>https://tokyo-event-calendar.illionillion.workers.dev/?view=week&amp;keyword=%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F&amp;date=2026-11-01&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_content=mokumoku</link>
@@ -246,11 +246,12 @@
 &lt;p&gt;&lt;a href=&quot;https://tokyo-event-calendar.illionillion.workers.dev/?view=week&amp;amp;keyword=%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F&amp;amp;date=2026-12-20&amp;amp;utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_content=mokumoku&quot;&gt;&#x5168;&#x4ef6;&#x306f;&#x3053;&#x3061;&#x3089;&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>&#x4eca;&#x9031;&#x306e;&#x3082;&#x304f;&#x3082;&#x304f;&#xff08;12/27&#x301c;1/2&#xff09;3&#x4ef6;</title>
+      <title>&#x4eca;&#x9031;&#x306e;&#x3082;&#x304f;&#x3082;&#x304f;&#xff08;12/27&#x301c;1/2&#xff09;4&#x4ef6;</title>
       <link>https://tokyo-event-calendar.illionillion.workers.dev/?view=week&amp;keyword=%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F&amp;date=2026-12-27&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_content=mokumoku</link>
       <guid isPermaLink="false">https://tokyo-event-calendar.illionillion.workers.dev/feed/weekly-mokumoku.xml#2026-12-27</guid>
       <pubDate>Fri, 25 Dec 2026 23:00:00 GMT</pubDate>
       <description>&lt;ul&gt;
+&lt;li&gt;12&amp;#x6708;27&amp;#x65e5;&amp;#xff08;&amp;#x65e5;&amp;#xff09; &lt;a href=&quot;https://devmorning.connpass.com/event/417404/&quot;&gt;600th Dev Morning&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;12&amp;#x6708;27&amp;#x65e5;&amp;#xff08;&amp;#x65e5;&amp;#xff09; &lt;a href=&quot;https://datamoku.connpass.com/event/417102/&quot;&gt;&amp;#x3010;&amp;#x30c7;&amp;#x30fc;&amp;#x30bf;&amp;#x30b5;&amp;#x30a4;&amp;#x30a8;&amp;#x30f3;&amp;#x30b9;only&amp;#x3011;&amp;#x3082;&amp;#x304f;&amp;#x3082;&amp;#x304f;&amp;#x4f1a;&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;12&amp;#x6708;28&amp;#x65e5;&amp;#xff08;&amp;#x6708;&amp;#xff09; &lt;a href=&quot;https://bitcoinbase.connpass.com/event/415498/&quot;&gt;&amp;#x3082;&amp;#x304f;&amp;#x3082;&amp;#x304f;&amp;#x4f1a; @ &amp;#x56db;&amp;#x8c37;&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;12&amp;#x6708;31&amp;#x65e5;&amp;#xff08;&amp;#x6728;&amp;#xff09; &lt;a href=&quot;https://megurovim.connpass.com/event/416421/&quot;&gt;Meguro.vim 2026 &amp;#x5e74;&amp;#x672b;&amp;#x7279;&amp;#x5225;&amp;#x56de;&lt;/a&gt;&lt;/li&gt;
