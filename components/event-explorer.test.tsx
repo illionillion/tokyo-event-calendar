@@ -242,7 +242,7 @@ describe("EventExplorer", () => {
 
     // 日付バーから別の日を選ぶと先頭へ戻す
     await user.click(screen.getByRole("button", { name: "9月28日（月）" }));
-    expect(scrollTo).toHaveBeenCalledWith({ top: 0, behavior: "auto" });
+    expect(scrollTo).toHaveBeenCalledWith({ top: 0, behavior: "smooth" });
 
     scrollTo.mockClear();
     // すでに先頭にいるときは不要なスクロールを呼ばない
@@ -255,6 +255,30 @@ describe("EventExplorer", () => {
     await user.click(screen.getByRole("button", { name: "カレンダーから日付を選ぶ" }));
     const calendar = screen.getByRole("region", { name: "ミニカレンダー" });
     await user.click(within(calendar).getByRole("button", { name: /^2026-09-27 / }));
+    expect(scrollTo).toHaveBeenCalledWith({ top: 0, behavior: "smooth" });
+  });
+
+  it("視差効果を減らす設定のときは日付切替の先頭スクロールをアニメーションなしにする", async () => {
+    const user = userEvent.setup();
+    const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    const matchMedia = vi.spyOn(window, "matchMedia").mockImplementation(
+      (query: string) =>
+        ({
+          matches: query === "(prefers-reduced-motion: reduce)",
+          media: query,
+          onchange: null,
+          addListener: () => {},
+          removeListener: () => {},
+          addEventListener: () => {},
+          removeEventListener: () => {},
+          dispatchEvent: () => false,
+        }) as MediaQueryList
+    );
+    Object.defineProperty(window, "scrollY", { value: 640, writable: true, configurable: true });
+
+    renderExplorer();
+    await user.click(screen.getByRole("button", { name: "9月28日（月）" }));
+    expect(matchMedia).toHaveBeenCalledWith("(prefers-reduced-motion: reduce)");
     expect(scrollTo).toHaveBeenCalledWith({ top: 0, behavior: "auto" });
   });
 });

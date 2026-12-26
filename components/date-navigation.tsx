@@ -50,16 +50,16 @@ export function DateNavigation({
   const options = monthOptions(today, selectedDate);
   const scrollerRef = useRef<HTMLDivElement>(null);
   const activeButtonRef = useRef<HTMLButtonElement>(null);
-  const previousMonthRef = useRef<string | null>(null);
+  const lastScrolledDateRef = useRef<string | null>(null);
 
   useEffect(() => {
     const scroller = scrollerRef.current;
     const activeButton = activeButtonRef.current;
-    const currentMonth = monthValue(selectedDate);
-    const previousMonth = previousMonthRef.current;
-    previousMonthRef.current = currentMonth;
-
     if (!scroller || !activeButton) return;
+    // 同じ選択日での再実行（開発時の Strict Mode の二重実行など）は初回表示のまま扱う
+    const isInitial =
+      lastScrolledDateRef.current === null || lastScrolledDateRef.current === selectedDate;
+    lastScrolledDateRef.current = selectedDate;
 
     const scrollerRect = scroller.getBoundingClientRect();
     const buttonRect = activeButton.getBoundingClientRect();
@@ -70,11 +70,12 @@ export function DateNavigation({
     const maxScrollLeft = Math.max(0, scroller.scrollWidth - scroller.clientWidth);
     const clampedLeft = Math.min(Math.max(0, targetLeft), maxScrollLeft);
 
-    const isInitialOrMonthChange = previousMonth === null || previousMonth !== currentMonth;
+    // 初回表示は動かさずに合わせ、以降の日付・月の切替はスムーズに追従する
     const reduceMotion =
       typeof window !== "undefined" &&
+      typeof window.matchMedia === "function" &&
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const behavior: ScrollBehavior = isInitialOrMonthChange || reduceMotion ? "auto" : "smooth";
+    const behavior: ScrollBehavior = isInitial || reduceMotion ? "auto" : "smooth";
 
     if (typeof scroller.scrollTo === "function") {
       scroller.scrollTo({ left: clampedLeft, behavior });

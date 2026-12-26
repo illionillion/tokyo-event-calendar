@@ -1,6 +1,6 @@
 import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { DateNavigation } from "@/components/date-navigation";
 
 describe("DateNavigation", () => {
@@ -126,5 +126,76 @@ describe("DateNavigation", () => {
 
     // targetLeft = 0 + (952 - 40) - (260 - 44) / 2 = 912 - 108 = 804
     expect(scrollTo).toHaveBeenCalledWith({ left: 804, behavior: "smooth" });
+  });
+
+  describe("横スクロールの追従の動き", () => {
+    const proto = HTMLElement.prototype as unknown as { scrollTo?: unknown };
+    let scrollTo: ReturnType<typeof vi.fn>;
+
+    function mockReducedMotion(reduce: boolean) {
+      vi.spyOn(window, "matchMedia").mockImplementation(
+        (query: string) =>
+          ({
+            matches: reduce && query === "(prefers-reduced-motion: reduce)",
+            media: query,
+            onchange: null,
+            addListener: () => {},
+            removeListener: () => {},
+            addEventListener: () => {},
+            removeEventListener: () => {},
+            dispatchEvent: () => false,
+          }) as MediaQueryList
+      );
+    }
+
+    beforeEach(() => {
+      scrollTo = vi.fn();
+      proto.scrollTo = scrollTo;
+    });
+
+    afterEach(() => {
+      delete proto.scrollTo;
+      vi.restoreAllMocks();
+    });
+
+    it("初回表示はアニメーションなしで選択中の日付に合わせる", () => {
+      render(
+        <DateNavigation selectedDate="2026-12-26" today="2026-12-26" onSelectDate={vi.fn()} />
+      );
+      expect(scrollTo).toHaveBeenCalled();
+      for (const [options] of scrollTo.mock.calls) {
+        expect(options).toMatchObject({ behavior: "auto" });
+      }
+    });
+
+    it("初回表示より後の月の切替はスムーズに追従する", () => {
+      const { rerender } = render(
+        <DateNavigation selectedDate="2026-12-26" today="2026-12-26" onSelectDate={vi.fn()} />
+      );
+      scrollTo.mockClear();
+      rerender(
+        <DateNavigation selectedDate="2027-01-26" today="2026-12-26" onSelectDate={vi.fn()} />
+      );
+      expect(scrollTo).toHaveBeenCalled();
+      expect(scrollTo.mock.calls.at(-1)?.[0]).toMatchObject({ behavior: "smooth" });
+    });
+
+    it("視差効果を減らす設定のときは日付・月の切替もアニメーションなしにする", () => {
+      mockReducedMotion(true);
+      const { rerender } = render(
+        <DateNavigation selectedDate="2026-12-26" today="2026-12-26" onSelectDate={vi.fn()} />
+      );
+      scrollTo.mockClear();
+      rerender(
+        <DateNavigation selectedDate="2026-12-27" today="2026-12-26" onSelectDate={vi.fn()} />
+      );
+      rerender(
+        <DateNavigation selectedDate="2027-01-27" today="2026-12-26" onSelectDate={vi.fn()} />
+      );
+      expect(scrollTo).toHaveBeenCalledTimes(2);
+      for (const [options] of scrollTo.mock.calls) {
+        expect(options).toMatchObject({ behavior: "auto" });
+      }
+    });
   });
 });

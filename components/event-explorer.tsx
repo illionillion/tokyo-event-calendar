@@ -109,7 +109,10 @@ export function EventExplorer({
     setClientNow(new Date().toISOString());
     syncFilterUrl(next, mode);
     if (dateChanged && typeof window !== "undefined" && window.scrollY > 0) {
-      window.scrollTo({ top: 0, behavior: "auto" });
+      const reduceMotion =
+        typeof window.matchMedia === "function" &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
     }
   }
 
