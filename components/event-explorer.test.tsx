@@ -226,4 +226,59 @@ describe("EventExplorer", () => {
       .map((link) => link.getAttribute("href"));
     expect(titles).toEqual(["https://connpass.com/event/2/", "https://connpass.com/event/1/"]);
   });
+
+  it("日付を切り替えたときだけページ先頭へスクロールして戻す", async () => {
+    const user = userEvent.setup();
+    const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    Object.defineProperty(window, "scrollY", { value: 640, writable: true, configurable: true });
+
+    renderExplorer();
+    // 初回表示ではスクロールしない
+    expect(scrollTo).not.toHaveBeenCalled();
+
+    // 絞り込み変更ではスクロールしない
+    await user.click(screen.getByRole("radio", { name: "オンライン" }));
+    expect(scrollTo).not.toHaveBeenCalled();
+
+    // 日付バーから別の日を選ぶと先頭へ戻す
+    await user.click(screen.getByRole("button", { name: "9月28日（月）" }));
+    expect(scrollTo).toHaveBeenCalledWith({ top: 0, behavior: "smooth" });
+
+    scrollTo.mockClear();
+    // すでに先頭にいるときは不要なスクロールを呼ばない
+    Object.defineProperty(window, "scrollY", { value: 0, writable: true, configurable: true });
+    await user.click(screen.getByRole("button", { name: "次の日" }));
+    expect(scrollTo).not.toHaveBeenCalled();
+
+    // ミニカレンダーから日付を選んだときも先頭へ戻す
+    Object.defineProperty(window, "scrollY", { value: 420, writable: true, configurable: true });
+    await user.click(screen.getByRole("button", { name: "カレンダーから日付を選ぶ" }));
+    const calendar = screen.getByRole("region", { name: "ミニカレンダー" });
+    await user.click(within(calendar).getByRole("button", { name: /^2026-09-27 / }));
+    expect(scrollTo).toHaveBeenCalledWith({ top: 0, behavior: "smooth" });
+  });
+
+  it("視差効果を減らす設定のときは日付切替の先頭スクロールをアニメーションなしにする", async () => {
+    const user = userEvent.setup();
+    const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    const matchMedia = vi.spyOn(window, "matchMedia").mockImplementation(
+      (query: string) =>
+        ({
+          matches: query === "(prefers-reduced-motion: reduce)",
+          media: query,
+          onchange: null,
+          addListener: () => {},
+          removeListener: () => {},
+          addEventListener: () => {},
+          removeEventListener: () => {},
+          dispatchEvent: () => false,
+        }) as MediaQueryList
+    );
+    Object.defineProperty(window, "scrollY", { value: 640, writable: true, configurable: true });
+
+    renderExplorer();
+    await user.click(screen.getByRole("button", { name: "9月28日（月）" }));
+    expect(matchMedia).toHaveBeenCalledWith("(prefers-reduced-motion: reduce)");
+    expect(scrollTo).toHaveBeenCalledWith({ top: 0, behavior: "auto" });
+  });
 });

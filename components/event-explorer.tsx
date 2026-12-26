@@ -105,8 +105,15 @@ export function EventExplorer({
   const groups = useMemo(() => groupAreas(summaries, filters.areas), [summaries, filters.areas]);
 
   function navigate(next: Filters, mode: "push" | "replace") {
+    const dateChanged = next.date !== filters.date;
     setClientNow(new Date().toISOString());
     syncFilterUrl(next, mode);
+    if (dateChanged && typeof window !== "undefined" && window.scrollY > 0) {
+      const reduceMotion =
+        typeof window.matchMedia === "function" &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+    }
   }
 
   function update(partial: Partial<Filters>, mode: "push" | "replace" = "push") {
@@ -160,6 +167,7 @@ export function EventExplorer({
               <DateNavigation
                 selectedDate={filters.date}
                 today={today}
+                markedDates={markedDates}
                 onSelectDate={(date) => {
                   if (date !== filters.date) update({ date });
                 }}
