@@ -1,10 +1,13 @@
+"use client";
+
+import { useEffect, useRef } from "react";
 import { cn } from "@/lib/cn";
 import {
   addDays,
   dateInMonth,
-  dateWindow,
   dayNumber,
   formatDayHeading,
+  monthDates,
   monthOptions,
   monthValue,
   weekdayLabel,
@@ -33,12 +36,52 @@ function DayChevron({ direction }: { direction: "previous" | "next" }) {
 type DateNavigationProps = {
   selectedDate: string;
   today: string;
+  markedDates?: Set<string>;
   onSelectDate: (date: string) => void;
 };
 
-export function DateNavigation({ selectedDate, today, onSelectDate }: DateNavigationProps) {
-  const days = dateWindow(selectedDate);
+export function DateNavigation({
+  selectedDate,
+  today,
+  markedDates,
+  onSelectDate,
+}: DateNavigationProps) {
+  const days = monthDates(selectedDate);
   const options = monthOptions(today, selectedDate);
+  const scrollerRef = useRef<HTMLDivElement>(null);
+  const activeButtonRef = useRef<HTMLButtonElement>(null);
+  const previousMonthRef = useRef<string | null>(null);
+
+  useEffect(() => {
+    const scroller = scrollerRef.current;
+    const activeButton = activeButtonRef.current;
+    const currentMonth = monthValue(selectedDate);
+    const previousMonth = previousMonthRef.current;
+    previousMonthRef.current = currentMonth;
+
+    if (!scroller || !activeButton) return;
+
+    const scrollerRect = scroller.getBoundingClientRect();
+    const buttonRect = activeButton.getBoundingClientRect();
+    const targetLeft =
+      scroller.scrollLeft +
+      (buttonRect.left - scrollerRect.left) -
+      (scroller.clientWidth - activeButton.offsetWidth) / 2;
+    const maxScrollLeft = Math.max(0, scroller.scrollWidth - scroller.clientWidth);
+    const clampedLeft = Math.min(Math.max(0, targetLeft), maxScrollLeft);
+
+    const isInitialOrMonthChange = previousMonth === null || previousMonth !== currentMonth;
+    const reduceMotion =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const behavior: ScrollBehavior = isInitialOrMonthChange || reduceMotion ? "auto" : "smooth";
+
+    if (typeof scroller.scrollTo === "function") {
+      scroller.scrollTo({ left: clampedLeft, behavior });
+    } else {
+      scroller.scrollLeft = clampedLeft;
+    }
+  }, [selectedDate]);
 
   return (
     <nav
@@ -80,17 +123,23 @@ export function DateNavigation({ selectedDate, today, onSelectDate }: DateNaviga
           >
             <DayChevron direction="previous" />
           </button>
-          <div className="grid min-w-0 flex-1 grid-cols-[repeat(7,minmax(0,1fr))] gap-1 lg:flex-none">
+          <div
+            ref={scrollerRef}
+            data-testid="date-strip"
+            className="no-scrollbar flex min-w-0 flex-1 items-center gap-1 overflow-x-auto overscroll-x-contain lg:w-[360px] lg:flex-none"
+          >
             {days.map((date) => {
               const selected = date === selectedDate;
               const isToday = date === today;
               const isPast = date < today;
+              const hasEvent = markedDates?.has(date) ?? false;
               const holiday = holidayName(date);
               const kindClass = dayKindTextClass(dayKind(date));
 
               return (
                 <button
                   key={date}
+                  ref={selected ? activeButtonRef : undefined}
                   type="button"
                   aria-pressed={selected}
                   aria-current={isToday ? "date" : undefined}
@@ -98,7 +147,7 @@ export function DateNavigation({ selectedDate, today, onSelectDate }: DateNaviga
                   title={holiday ?? undefined}
                   onClick={() => onSelectDate(date)}
                   className={cn(
-                    "mx-auto flex h-[52px] w-full min-w-0 flex-col items-center justify-center rounded-md px-0.5 lg:w-12",
+                    "flex h-[52px] w-11 shrink-0 flex-col items-center justify-center rounded-md px-0.5 lg:w-12",
                     selected && "bg-primary text-white",
                     !selected && isToday && "text-primary",
                     // 選択中・今日・過去の日は、それぞれの見た目を優先して土日祝の色を付けない。
@@ -111,7 +160,16 @@ export function DateNavigation({ selectedDate, today, onSelectDate }: DateNaviga
                   <span className="mt-1 text-sm leading-none font-semibold tabular-nums">
                     {dayNumber(date)}
                   </span>
-                  <span className="mt-1 h-3 text-[10px] leading-none">{isToday ? "今日" : ""}</span>
+                  <span className="mt-1 flex h-3 items-center justify-center text-[10px] leading-none">
+                    {isToday ? (
+                      "今日"
+                    ) : hasEvent ? (
+                      <span
+                        aria-hidden="true"
+                        className={cn("size-1 rounded-full", selected ? "bg-white" : "bg-primary")}
+                      />
+                    ) : null}
+                  </span>
                 </button>
               );
             })}

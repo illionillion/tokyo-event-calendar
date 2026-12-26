@@ -135,6 +135,19 @@ export function formatDayHeading(dateKey: string): string {
   return `${formatMonthDay(dateKey)}（${weekdayLabel(dateKey)}）`;
 }
 
+/** 指定した日付が属する月の全日（1日〜末日、28〜31日分）を返す。 */
+export function monthDates(dateKey: string): string[] {
+  const parts = parseDateKey(dateKey);
+  if (!parts) {
+    throw new Error(`不正な日付です: ${dateKey}`);
+  }
+
+  const total = daysInMonth(parts.year, parts.month);
+  return Array.from({ length: total }, (_, index) =>
+    formatDateParts(parts.year, parts.month, index + 1)
+  );
+}
+
 export function dateWindow(center: string, radius = 3): string[] {
   return Array.from({ length: radius * 2 + 1 }, (_, index) => addDays(center, index - radius));
 }

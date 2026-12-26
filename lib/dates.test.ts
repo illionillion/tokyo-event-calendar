@@ -4,6 +4,7 @@ import {
   dateInMonth,
   dateWindow,
   formatDayHeading,
+  monthDates,
   monthGrid,
   monthOptions,
   parseDateKey,
@@ -47,6 +48,28 @@ describe("dates", () => {
     ]);
     expect(weekdayLabel("2026-09-24")).toBe("木");
     expect(formatDayHeading("2026-09-24")).toBe("9月24日（木）");
+  });
+
+  it("対象月の全日（28〜31日分）を返す", () => {
+    const dec = monthDates("2026-12-26");
+    expect(dec).toHaveLength(31);
+    expect(dec[0]).toBe("2026-12-01");
+    expect(dec.at(-1)).toBe("2026-12-31");
+
+    const sep = monthDates("2026-09-24");
+    expect(sep).toHaveLength(30);
+    expect(sep[0]).toBe("2026-09-01");
+    expect(sep.at(-1)).toBe("2026-09-30");
+
+    const feb = monthDates("2026-02-15");
+    expect(feb).toHaveLength(28);
+    expect(feb.at(-1)).toBe("2026-02-28");
+
+    const leapFeb = monthDates("2028-02-15");
+    expect(leapFeb).toHaveLength(29);
+    expect(leapFeb.at(-1)).toBe("2028-02-29");
+
+    expect(() => monthDates("2026-02-30")).toThrow("不正な日付です");
   });
 
   it("日曜始まりの月グリッドを返す", () => {

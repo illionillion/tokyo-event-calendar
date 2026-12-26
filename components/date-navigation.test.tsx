@@ -1,16 +1,19 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import { DateNavigation } from "@/components/date-navigation";
 
 describe("DateNavigation", () => {
-  it("近い日付と月を選べる", async () => {
+  it("対象月の全日から日付と月を選べる", async () => {
     const user = userEvent.setup();
     const onSelectDate = vi.fn();
 
     render(
       <DateNavigation selectedDate="2026-09-24" today="2026-09-24" onSelectDate={onSelectDate} />
     );
+
+    const strip = screen.getByTestId("date-strip");
+    expect(within(strip).getAllByRole("button")).toHaveLength(30);
 
     expect(screen.getByRole("button", { name: "9月24日（木） 今日" })).toHaveAttribute(
       "aria-pressed",
@@ -23,8 +26,31 @@ describe("DateNavigation", () => {
     await user.click(screen.getByRole("button", { name: "9月21日（月） 敬老の日" }));
     expect(onSelectDate).toHaveBeenCalledWith("2026-09-21");
 
+    await user.click(screen.getByRole("button", { name: "9月1日（火）" }));
+    expect(onSelectDate).toHaveBeenCalledWith("2026-09-01");
+
+    await user.click(screen.getByRole("button", { name: "9月30日（水）" }));
+    expect(onSelectDate).toHaveBeenCalledWith("2026-09-30");
+
     await user.selectOptions(screen.getByRole("combobox", { name: "月を選択" }), "2026-10");
     expect(onSelectDate).toHaveBeenCalledWith("2026-10-24");
+  });
+
+  it("月の日数に応じて 28日・29日・31日分を描画する", () => {
+    const { rerender } = render(
+      <DateNavigation selectedDate="2026-12-26" today="2026-12-26" onSelectDate={vi.fn()} />
+    );
+    expect(within(screen.getByTestId("date-strip")).getAllByRole("button")).toHaveLength(31);
+
+    rerender(
+      <DateNavigation selectedDate="2026-02-15" today="2026-02-15" onSelectDate={vi.fn()} />
+    );
+    expect(within(screen.getByTestId("date-strip")).getAllByRole("button")).toHaveLength(28);
+
+    rerender(
+      <DateNavigation selectedDate="2028-02-15" today="2028-02-15" onSelectDate={vi.fn()} />
+    );
+    expect(within(screen.getByTestId("date-strip")).getAllByRole("button")).toHaveLength(29);
   });
 
   it("土曜は青、日曜・祝日は赤にし、選択中・今日・過去の日は色を付けない", () => {
@@ -52,7 +78,53 @@ describe("DateNavigation", () => {
     expect(today).toHaveClass("text-primary");
     expect(today).not.toHaveClass("text-saturday");
     expect(today).not.toHaveClass("text-foreground");
-    // 今日より前の日曜（10/4）は表示範囲外。今日より後の日曜は赤
+    // 今日より前の日曜（10/4）は過去色、今日より後の日曜（10/11）は赤
+    expect(screen.getByRole("button", { name: "10月4日（日）" })).toHaveClass("text-muted");
     expect(screen.getByRole("button", { name: "10月11日（日）" })).toHaveClass("text-holiday");
+  });
+
+  it("初回表示と日付切替で選択中の日付が横スクロールの中央へ追従する", () => {
+    const { rerender } = render(
+      <DateNavigation selectedDate="2026-12-15" today="2026-12-26" onSelectDate={vi.fn()} />
+    );
+
+    const strip = screen.getByTestId("date-strip");
+    const scrollTo = vi.fn();
+    Object.defineProperty(strip, "scrollTo", { value: scrollTo, configurable: true });
+    Object.defineProperty(strip, "clientWidth", { value: 260, configurable: true });
+    Object.defineProperty(strip, "scrollWidth", { value: 1500, configurable: true });
+    Object.defineProperty(strip, "scrollLeft", { value: 0, writable: true, configurable: true });
+    vi.spyOn(strip, "getBoundingClientRect").mockReturnValue({
+      left: 40,
+      right: 300,
+      top: 0,
+      bottom: 52,
+      width: 260,
+      height: 52,
+      x: 40,
+      y: 0,
+      toJSON: () => {},
+    });
+
+    const target = screen.getByRole("button", { name: "12月20日（日）" });
+    Object.defineProperty(target, "offsetWidth", { value: 44, configurable: true });
+    vi.spyOn(target, "getBoundingClientRect").mockReturnValue({
+      left: 952,
+      right: 996,
+      top: 0,
+      bottom: 52,
+      width: 44,
+      height: 52,
+      x: 952,
+      y: 0,
+      toJSON: () => {},
+    });
+
+    rerender(
+      <DateNavigation selectedDate="2026-12-20" today="2026-12-26" onSelectDate={vi.fn()} />
+    );
+
+    // targetLeft = 0 + (952 - 40) - (260 - 44) / 2 = 912 - 108 = 804
+    expect(scrollTo).toHaveBeenCalledWith({ left: 804, behavior: "smooth" });
   });
 });
