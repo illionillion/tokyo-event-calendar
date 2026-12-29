@@ -1,6 +1,6 @@
 {
-  "results_returned": 1195,
-  "results_available": 1195,
+  "results_returned": 1200,
+  "results_available": 1200,
   "results_start": 1,
   "events": [
     {
@@ -444,7 +444,7 @@
       "lon": "139.794500800000",
       "accepted": 0,
       "waiting": 0,
-      "updated_at": "2026-12-28T14:15:28+09:00"
+      "updated_at": "2026-12-29T18:00:23+09:00"
     },
     {
       "id": 416257,
@@ -475,6 +475,34 @@
       "updated_at": "2026-12-17T18:03:48+09:00"
     },
     {
+      "id": 414883,
+      "title": "オープンソースカンファレンス2027 Tokyo/Spring",
+      "catch": "〜OSSの文化祭 in 駒澤大学 2Days！〜",
+      "description": "<h1>オープンソースカンファレンス2027 Tokyo/Spring開催のご案内</h1>\n<p>オープンソースソフトウェア（OSS）は、世界中の人たちと一緒に作品をつくるようなコンピュータプログラムです。ソースコード（中身）がすべて公開されていて、誰でも自由に使え、自分のアイデアを入れてアップグレードすることもできます。 OSSに関わるのに、特別な資格や経験は必要ありません。国境を越えて仲間ができたり、自分のつくったものが世界のユーザーに届いたり、将来のキャリアにつながるスキルが身に付いたりします。たとえば、ゲームクリエイター、アプリ開発者、Webデザイナー、エンジニアなど、IT分野の多くの仕事でOSSが使われています。</p>\n<p>普段使っている 地図アプリ、動画配信サービス、SNS、スマホゲーム の裏側にもOSSが活躍しています。オープンソースカンファレンス(OSC)は、そんなOSSの世界を「見て・話して・参加できる」イベントです。好きなことから始めて、世界レベルのプロジェクトに参加できる、そんなチャンスがOSSには広がっています。</p>\n<p>皆さんのご参加をお待ちしております。</p>\n<h2>イベント参加登録について</h2>\n<p>ご来場予定の方は、参加登録をお願いします。<br>\nシステム上、当イベントの参加登録ができない場合（他のイベントにも参加申し込み済みなど）、<br>\n登録なしでご来場ください。（当イベントは重複参加を許可で設定しています）</p>\n\n\n<h2>出展者(団体)募集中です！（1/8締切）</h2>\n<p>セミナー発表、展示ブース出展希望者は、公式サイトの「お問い合わせフォーム」にてご連絡ください。<br>\n申込ファイルをお送りいたします。<br>\n<a href=\"https://event.ospn.jp/osc2027-spring/\" rel=\"nofollow\">https://event.ospn.jp/osc2027-spring/</a></p>\n<p>1）団体(企業)名<br>\n2）団体(企業)URL<br>\n※企業出展の場合は協賛をお願いしております<br></p>\n<h2>開催概要</h2>\n<p><b>日時</b><br>\n2月19日(金) 10:00-18:00（展示は11:00-17:30）<br>\n2月20日(土) 10:00-17:30（展示は10:00-16:00）<br></p>\n<p><b>会場</b><br>\n駒澤大学 駒沢キャンパス 種月館(3号館) [2F]<br>\n<a href=\"https://www.komazawa-u.ac.jp/access/\" rel=\"nofollow\">https://www.komazawa-u.ac.jp/access/</a> <br>\n(駒沢大学駅から徒歩10分)<br>\n※北門は閉まっていますので、正門からお越しください</p>\n<p><b>OSC2027 Tokyo/Spring公式サイト</b><br>\n<a href=\"https://event.ospn.jp/osc2027-spring/\" rel=\"nofollow\">https://event.ospn.jp/osc2027-spring/</a>　</p>\n<p><b>開催形式</b><br>\nリアル会場でのセミナー、展示ブース</p>\n<h1>セミナータイムテーブル</h1>\n<p>1日目(2/19-金) <br>\n準備中</p>\n<p>2日目(2/20-土)<br>\n順位中</p>\n<h1>展示ブース</h1>\n<ul>\n<li><a href=\"https://event.ospn.jp/osc2027-spring/exhibit\" rel=\"nofollow\">展示ブースの一覧と展示内容</a><br>\n<br></li>\n<li>展示ブースの配置図(PDF) <br>\n準備中</li>\n</ul>\n\n\n<h1>懇親会のご案内</h1>\n<p>2日目終了後に大学内で懇親会を行います。ぜひご参加ください。<br>\n申し込みページ準備中</p>\n<h1>属性アンケートご協力のお願い</h1>\n<p>connpassご登録時に、年代、職種、お住まいの地域、OSC参加歴、参加目的、参加コメントなど簡単なアンケートへのご入力をお願いしています。集計結果はイベント開催後にスポンサー、出展者にし提供するとともに、イベントの運営に役立てています。</p>",
+      "url": "https://ospn.connpass.com/event/414883/",
+      "image_url": "https://media.connpass.com/thumbs/6a/df/6adf677e3ccae1e30f64bde90ef2f8c5.png",
+      "hash_tag": "osc27tk",
+      "started_at": "2027-02-19T10:00:00+09:00",
+      "ended_at": "2027-02-20T17:30:00+09:00",
+      "published_at": "2026-12-04T11:59:29+09:00",
+      "limit": null,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 2186,
+        "subdomain": "ospn",
+        "title": "OSPN(Open Source People Network)",
+        "url": "https://ospn.connpass.com/"
+      },
+      "address": "〒154-8525 東京都世田谷区駒沢１丁目２３−１（駒沢キャンパス 種月館）",
+      "place": "駒澤大学 駒沢キャンパス 種月館 2F",
+      "lat": "35.629151100000",
+      "lon": "139.658891400000",
+      "accepted": 73,
+      "waiting": 0,
+      "updated_at": "2026-12-04T14:11:30+09:00"
+    },
+    {
       "id": 415504,
       "title": "TLUG @ OSPN OSC Spring 2027 (Friday)",
       "catch": "TLUG Booth / Linux Installation Assistance @ OSC",
@@ -501,34 +529,6 @@
       "accepted": 1,
       "waiting": 0,
       "updated_at": "2026-12-07T15:32:56+09:00"
-    },
-    {
-      "id": 414883,
-      "title": "オープンソースカンファレンス2027 Tokyo/Spring",
-      "catch": "〜OSSの文化祭 in 駒澤大学 2Days！〜",
-      "description": "<h1>オープンソースカンファレンス2027 Tokyo/Spring開催のご案内</h1>\n<p>オープンソースソフトウェア（OSS）は、世界中の人たちと一緒に作品をつくるようなコンピュータプログラムです。ソースコード（中身）がすべて公開されていて、誰でも自由に使え、自分のアイデアを入れてアップグレードすることもできます。 OSSに関わるのに、特別な資格や経験は必要ありません。国境を越えて仲間ができたり、自分のつくったものが世界のユーザーに届いたり、将来のキャリアにつながるスキルが身に付いたりします。たとえば、ゲームクリエイター、アプリ開発者、Webデザイナー、エンジニアなど、IT分野の多くの仕事でOSSが使われています。</p>\n<p>普段使っている 地図アプリ、動画配信サービス、SNS、スマホゲーム の裏側にもOSSが活躍しています。オープンソースカンファレンス(OSC)は、そんなOSSの世界を「見て・話して・参加できる」イベントです。好きなことから始めて、世界レベルのプロジェクトに参加できる、そんなチャンスがOSSには広がっています。</p>\n<p>皆さんのご参加をお待ちしております。</p>\n<h2>イベント参加登録について</h2>\n<p>ご来場予定の方は、参加登録をお願いします。<br>\nシステム上、当イベントの参加登録ができない場合（他のイベントにも参加申し込み済みなど）、<br>\n登録なしでご来場ください。（当イベントは重複参加を許可で設定しています）</p>\n\n\n<h2>出展者(団体)募集中です！（1/8締切）</h2>\n<p>セミナー発表、展示ブース出展希望者は、公式サイトの「お問い合わせフォーム」にてご連絡ください。<br>\n申込ファイルをお送りいたします。<br>\n<a href=\"https://event.ospn.jp/osc2027-spring/\" rel=\"nofollow\">https://event.ospn.jp/osc2027-spring/</a></p>\n<p>1）団体(企業)名<br>\n2）団体(企業)URL<br>\n※企業出展の場合は協賛をお願いしております<br></p>\n<h2>開催概要</h2>\n<p><b>日時</b><br>\n2月19日(金) 10:00-18:00（展示は11:00-17:30）<br>\n2月20日(土) 10:00-17:30（展示は10:00-16:00）<br></p>\n<p><b>会場</b><br>\n駒澤大学 駒沢キャンパス 種月館(3号館) [2F]<br>\n<a href=\"https://www.komazawa-u.ac.jp/access/\" rel=\"nofollow\">https://www.komazawa-u.ac.jp/access/</a> <br>\n(駒沢大学駅から徒歩10分)<br>\n※北門は閉まっていますので、正門からお越しください</p>\n<p><b>OSC2027 Tokyo/Spring公式サイト</b><br>\n<a href=\"https://event.ospn.jp/osc2027-spring/\" rel=\"nofollow\">https://event.ospn.jp/osc2027-spring/</a>　</p>\n<p><b>開催形式</b><br>\nリアル会場でのセミナー、展示ブース</p>\n<h1>セミナータイムテーブル</h1>\n<p>1日目(2/19-金) <br>\n準備中</p>\n<p>2日目(2/20-土)<br>\n順位中</p>\n<h1>展示ブース</h1>\n<ul>\n<li><a href=\"https://event.ospn.jp/osc2027-spring/exhibit\" rel=\"nofollow\">展示ブースの一覧と展示内容</a><br>\n<br></li>\n<li>展示ブースの配置図(PDF) <br>\n準備中</li>\n</ul>\n\n\n<h1>懇親会のご案内</h1>\n<p>2日目終了後に大学内で懇親会を行います。ぜひご参加ください。<br>\n申し込みページ準備中</p>\n<h1>属性アンケートご協力のお願い</h1>\n<p>connpassご登録時に、年代、職種、お住まいの地域、OSC参加歴、参加目的、参加コメントなど簡単なアンケートへのご入力をお願いしています。集計結果はイベント開催後にスポンサー、出展者にし提供するとともに、イベントの運営に役立てています。</p>",
-      "url": "https://ospn.connpass.com/event/414883/",
-      "image_url": "https://media.connpass.com/thumbs/6a/df/6adf677e3ccae1e30f64bde90ef2f8c5.png",
-      "hash_tag": "osc27tk",
-      "started_at": "2027-02-19T10:00:00+09:00",
-      "ended_at": "2027-02-20T17:30:00+09:00",
-      "published_at": "2026-12-04T11:59:29+09:00",
-      "limit": null,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 2186,
-        "subdomain": "ospn",
-        "title": "OSPN(Open Source People Network)",
-        "url": "https://ospn.connpass.com/"
-      },
-      "address": "〒154-8525 東京都世田谷区駒沢１丁目２３−１（駒沢キャンパス 種月館）",
-      "place": "駒澤大学 駒沢キャンパス 種月館 2F",
-      "lat": "35.629151100000",
-      "lon": "139.658891400000",
-      "accepted": 72,
-      "waiting": 0,
-      "updated_at": "2026-12-04T14:11:30+09:00"
     },
     {
       "id": 408252,
@@ -666,7 +666,7 @@
       "place": "弁護士ドットコム株式会社",
       "lat": "35.665499600000",
       "lon": "139.735978800000",
-      "accepted": 24,
+      "accepted": 26,
       "waiting": 0,
       "updated_at": "2026-12-24T15:40:20+09:00"
     },
@@ -867,6 +867,34 @@
       "updated_at": "2026-12-20T17:08:55+09:00"
     },
     {
+      "id": 417647,
+      "title": "クリエイター作業交流会@高円寺",
+      "catch": "クリエイティブな仲間に出会えるもくもく会",
+      "description": "<p>クリエイター作業交流会では、イラスト、漫画、小説等の執筆、作曲、動画編集、ゲームやアプリ開発、手芸、アクセサリー制作など、ジャンルを問わずクリエイター同士が同じ場所で作業しながら、ゆるく交流できる会です。<br><br></p>\n<p>作業の合間に情報交換したり、雑談したり、進捗をシェアしたり。ひとりではなかなか進まない制作も、仲間と一緒なら捗るかも。<br><br></p>\n<p>【開催日時】<br>\n・2026年1月13日(土)　13:00〜18:00<br>\n※途中参加、途中退室は可能ですが会費は変わりません<br><br></p>\n<p>【会費】<br>\n1,000円（税込）<br>\n決済方法：現金、PayPay(いずれも当日受付にて)<br><br></p>\n<p>【開催場所】<br>\n東京都杉並区高円寺南2丁目40番24号<br>\nコミュニティふらっと高円寺南 第2集会室<br><br></p>\n<p>【定員】18名<br></p>\n<p>【持ち物】<br>\n作業に必要なもの（油絵は不可）<br><br></p>\n<p>【当日の流れ】<br>\n13:00 開場<br>\n14:00 簡単な自己紹介、今日やることを共有<br>\n17:50 会場の清掃、退室準備<br>\n18:00 閉会<br></p>\n<p>【注意事項】<br>\n・会場内での飲食は可能ですが、臭いや音にはご配慮ください。<br>\n・本会は創作の場となりますので資格試験の勉強等、直接創作と関係のない作業はご遠慮ください。<br>\n・他の参加者の作業の妨げになる作業(大きな音や臭いなど)はご遠慮ください。<br>\n・他の参加者のご迷惑になる勧誘行為等はお控えください。場合によっては途中退出して頂きます。その際返金は致しませんのでご了承ください。<br>\n・キャンセルの場合は必ず前日までにご連絡お願いします。無断キャンセルにつきましては、今後参加をお断りさせて頂きますのでご了承ください。</p>",
+      "url": "https://creatorscafe.connpass.com/event/417647/",
+      "image_url": "https://media.connpass.com/thumbs/5a/e6/5ae60f48c953642213edb31d3be023aa.png",
+      "hash_tag": "",
+      "started_at": "2027-02-13T13:00:00+09:00",
+      "ended_at": "2027-02-13T18:00:00+09:00",
+      "published_at": "2026-12-29T21:31:55+09:00",
+      "limit": 4,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 16803,
+        "subdomain": "creatorscafe",
+        "title": "クリエイターカフェ・もくもく会",
+        "url": "https://creatorscafe.connpass.com/"
+      },
+      "address": "東京都杉並区高円寺南2丁目40番24号",
+      "place": "コミュニティふらっと高円寺南",
+      "lat": "35.701375300000",
+      "lon": "139.650968200000",
+      "accepted": 0,
+      "waiting": 0,
+      "updated_at": "2026-12-29T21:31:55+09:00"
+    },
+    {
       "id": 409077,
       "title": "PyLadies Tokyo × クラウド女子会コラボ合宿 2027",
       "catch": "初のコラボ合宿！！",
@@ -1030,7 +1058,7 @@
       "place": "パレット柏",
       "lat": "35.860655700000",
       "lon": "139.972226100000",
-      "accepted": 10,
+      "accepted": 9,
       "waiting": 0,
       "updated_at": "2026-12-27T22:26:09+09:00"
     },
@@ -1114,7 +1142,7 @@
       "place": "株式会社QUICK",
       "lat": "35.681116200000",
       "lon": "139.778200800000",
-      "accepted": 34,
+      "accepted": 35,
       "waiting": 0,
       "updated_at": "2026-12-22T10:01:31+09:00"
     },
@@ -1148,11 +1176,11 @@
     },
     {
       "id": 417159,
-      "title": "「作らない」をどう通した？実際に起きた課題のリアルな話【pmconf 2026 参加企業限定】",
+      "title": "「作らない」をどう通した？実際に起きた課題のリアルな話",
       "catch": "",
-      "description": "<h2>概要</h2>\n<p>現場の壁、経営との交渉、開発スピード。</p>\n<p>pmconf 2026の登壇「『何を作らないか』を現場で決める」では話しきれなかった過程を、10名程度のクローズドな場でお話しします。講演のあとに、オフレコのQAセッションと交流会も用意しています。</p>\n<h2>話すこと</h2>\n<ul>\n<li><strong>現場の壁：</strong> 開発メンバーが現場に出られるようになるまで</li>\n<li><strong>経営との交渉：</strong> 注力するプロダクトを絞るまで</li>\n<li><strong>開発スピード：</strong> 訪問を増やして、開発は遅くなったのか</li>\n<li><strong>残る課題：</strong> いまも解けていないこと</li>\n</ul>\n<h2>こんな方に</h2>\n<ul>\n<li>現場を知る大切さは分かっているが、実行に移すところで悩んでいる方</li>\n<li>要望への対応と優先順位づけに悩んでいる方</li>\n<li>「作らない」判断を、社内でどう通すか知りたい方</li>\n</ul>\n<h2>タイムテーブル</h2>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:15〜18:30</td>\n<td>受付</td>\n</tr>\n<tr>\n<td>18:30〜18:35</td>\n<td>オープニング</td>\n</tr>\n<tr>\n<td>18:35〜19:10</td>\n<td>講演「『作らない』をどう通したか」</td>\n</tr>\n<tr>\n<td>19:15〜19:55</td>\n<td>QAオフレコセッション</td>\n</tr>\n<tr>\n<td>20:00〜20:30</td>\n<td>交流会</td>\n</tr>\n</tbody>\n</table>\n<p>※内容と時間は変更になる場合があります。</p>\n<h2>開催概要</h2>\n<ul>\n<li>日時：2027年2月10日（水）18:30〜20:30（受付18:15〜）</li>\n<li>会場：X Mile株式会社 本社（東京都新宿区新宿6-27-30 新宿イーストサイドスクエア 7F）</li>\n<li>定員：10名程度（抽選）</li>\n<li>参加費：無料</li>\n<li>対象：pmconf 2026に参加された企業の方</li>\n</ul>\n<h2>登壇者</h2>\n<h3>藤村 駿（メインスピーカー）</h3>\n<p><img src=\"https://drive.google.com/thumbnail?id=1ir3E_yGotDeYnj7J5qsEYy6Pml0BNfDT&amp;sz=w1000\" width=\"240\"></p>\n<p>X Mile株式会社 プロダクトマネージャー</p>\n<p>法政大学法学部を卒業後、大手IT企業にて法人営業を担当。ブランド保護やフィッシング詐欺・模倣品対策など、企業の知財・リスク対策支援に従事。その後、運送会社を営む家業を通じて物流業界を身近に見てきた経験から、業界課題の解決に携わりたいと考え、2024年にX Mileに参画。入社後は、中小運送会社の経営・業務改善から大手物流企業のDX推進まで、物流企業の課題解決を幅広く支援。現在は、運送会社向けSaaS「ロジポケ」のプロダクトマネージャーを担当。</p>\n<ul>\n<li>X：<a href=\"https://x.com/shunfuji_neko\" rel=\"nofollow\">@shunfuji_neko</a></li>\n<li>インタビュー：<a href=\"https://note.com/xmile_inc/n/ne81e92312eb1\" rel=\"nofollow\">実家の運送会社で見た「ファックスと手書きの書類現場」</a></li>\n</ul>\n<h3>諏訪 尚杜（モデレーター）</h3>\n<p><img src=\"https://drive.google.com/thumbnail?id=1nZC1vuqGbFfuEL1mWq1CjphW9PD6TGTM&amp;sz=w1000\" width=\"240\"></p>\n<p>X Mile株式会社 プロダクト企画本部 部長</p>\n<p>東京理科大学を卒業後、Retty株式会社に新卒入社。法人営業、アライアンス、採用責任者、事業責任者などを経験し、IPO前後の事業推進に携わる。その後、株式会社LayerXにてAIネイティブな業務支援プロダクト「バクラク」のプロダクトマネージャーを担当したのち、事業開発部長としてバクラクシリーズのPMF、GTM戦略をリードする組織を統括。2026年より現職。</p>\n<ul>\n<li>X：<a href=\"https://x.com/bizdev_it_suwa\" rel=\"nofollow\">@bizdev_it_suwa</a></li>\n<li>インタビュー：<a href=\"https://note.com/xmile_inc/n/nb4733c68fce4\" rel=\"nofollow\">「プロダクトだけでは勝てない時代」に、どう勝つか？</a></li>\n</ul>\n<h2>pmconf 2026の登壇資料</h2>\n<p>事前にご覧いただくと、当日の話がより分かりやすくなります。</p>\n<ul>\n<li>スライド：<a href=\"https://speakerdeck.com/shunfuji2513/pmconf2026-toudan-suraido-v1-0\" rel=\"nofollow\">「何を作らないか」を現場で決める</a></li>\n<li>セッション紹介：<a href=\"https://2026.pmconf.jp/event-tokyo-day1/session-18\" rel=\"nofollow\">pmconf 2026 公式サイト</a></li>\n</ul>\n<h2>参加にあたってのお願い</h2>\n<ul>\n<li>オフレコの内容を含むため、録音・撮影・SNSへの投稿はご遠慮ください。</li>\n<li>抽選結果は【2027年2月3日（水曜）】までにご連絡します。</li>\n<li>入館方法は、当選された方にご案内します。</li>\n</ul>",
+      "description": "<h2>概要</h2>\n<p>現場の壁、経営との交渉、開発スピード。</p>\n<p>pmconf 2026の登壇「『何を作らないか』を現場で決める」では話しきれなかった過程を、10名程度のクローズドな場でお話しします。講演のあとに、オフレコのQAセッションと交流会も用意しています。</p>\n<h2>話すこと</h2>\n<ul>\n<li><strong>現場の壁：</strong> 開発メンバーが現場に出られるようになるまで</li>\n<li><strong>経営との交渉：</strong> 注力するプロダクトを絞るまで</li>\n<li><strong>開発スピード：</strong> 訪問を増やして、開発は遅くなったのか</li>\n<li><strong>残る課題：</strong> いまも解けていないこと</li>\n</ul>\n<h2>こんな方に</h2>\n<ul>\n<li>現場を知る大切さは分かっているが、実行に移すところで悩んでいる方</li>\n<li>要望への対応と優先順位づけに悩んでいる方</li>\n<li>「作らない」判断を、社内でどう通すか知りたい方</li>\n</ul>\n<h2>タイムテーブル</h2>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:15〜18:30</td>\n<td>受付</td>\n</tr>\n<tr>\n<td>18:30〜18:35</td>\n<td>オープニング</td>\n</tr>\n<tr>\n<td>18:35〜19:10</td>\n<td>講演「『作らない』をどう通したか」</td>\n</tr>\n<tr>\n<td>19:15〜19:55</td>\n<td>QAオフレコセッション</td>\n</tr>\n<tr>\n<td>20:00〜20:30</td>\n<td>交流会</td>\n</tr>\n</tbody>\n</table>\n<p>※内容と時間は変更になる場合があります。</p>\n<h2>開催概要</h2>\n<ul>\n<li>日時：2027年2月10日（水）18:30〜20:30（受付18:15〜）</li>\n<li>会場：X Mile株式会社 本社（東京都新宿区新宿6-27-30 新宿イーストサイドスクエア 7F）</li>\n<li>定員：10名程度（抽選）</li>\n<li>参加費：無料</li>\n</ul>\n<h2>登壇者</h2>\n<h3>藤村 駿（メインスピーカー）</h3>\n<p><img src=\"https://drive.google.com/thumbnail?id=1ir3E_yGotDeYnj7J5qsEYy6Pml0BNfDT&amp;sz=w1000\" width=\"240\"></p>\n<p>X Mile株式会社 プロダクトマネージャー</p>\n<p>法政大学法学部を卒業後、大手IT企業にて法人営業を担当。ブランド保護やフィッシング詐欺・模倣品対策など、企業の知財・リスク対策支援に従事。その後、運送会社を営む家業を通じて物流業界を身近に見てきた経験から、業界課題の解決に携わりたいと考え、2024年にX Mileに参画。入社後は、中小運送会社の経営・業務改善から大手物流企業のDX推進まで、物流企業の課題解決を幅広く支援。現在は、運送会社向けSaaS「ロジポケ」のプロダクトマネージャーを担当。</p>\n<ul>\n<li>X：<a href=\"https://x.com/shunfuji_neko\" rel=\"nofollow\">@shunfuji_neko</a></li>\n<li>インタビュー：<a href=\"https://note.com/xmile_inc/n/ne81e92312eb1\" rel=\"nofollow\">実家の運送会社で見た「ファックスと手書きの書類現場」</a></li>\n</ul>\n<h3>諏訪 尚杜（モデレーター）</h3>\n<p><img src=\"https://drive.google.com/thumbnail?id=1nZC1vuqGbFfuEL1mWq1CjphW9PD6TGTM&amp;sz=w1000\" width=\"240\"></p>\n<p>X Mile株式会社 プロダクト企画本部 部長</p>\n<p>東京理科大学を卒業後、Retty株式会社に新卒入社。法人営業、アライアンス、採用責任者、事業責任者などを経験し、IPO前後の事業推進に携わる。その後、株式会社LayerXにてAIネイティブな業務支援プロダクト「バクラク」のプロダクトマネージャーを担当したのち、事業開発部長としてバクラクシリーズのPMF、GTM戦略をリードする組織を統括。2026年より現職。</p>\n<ul>\n<li>X：<a href=\"https://x.com/bizdev_it_suwa\" rel=\"nofollow\">@bizdev_it_suwa</a></li>\n<li>インタビュー：<a href=\"https://note.com/xmile_inc/n/nb4733c68fce4\" rel=\"nofollow\">「プロダクトだけでは勝てない時代」に、どう勝つか？</a></li>\n</ul>\n<h2>pmconf 2026の登壇資料</h2>\n<p>事前にご覧いただくと、当日の話がより分かりやすくなります。</p>\n<ul>\n<li>スライド：<a href=\"https://speakerdeck.com/shunfuji2513/pmconf2026-toudan-suraido-v1-0\" rel=\"nofollow\">「何を作らないか」を現場で決める</a></li>\n<li>セッション紹介：<a href=\"https://2026.pmconf.jp/event-tokyo-day1/session-18\" rel=\"nofollow\">pmconf 2026 公式サイト</a></li>\n</ul>\n<h2>参加にあたってのお願い</h2>\n<ul>\n<li>オフレコの内容を含むため、録音・撮影・SNSへの投稿はご遠慮ください。</li>\n<li>抽選結果は【2027年2月3日（水曜）】までにご連絡します。</li>\n<li>入館方法は、当選された方にご案内します。</li>\n</ul>",
       "url": "https://xmile-connpass.connpass.com/event/417159/",
-      "image_url": "https://media.connpass.com/thumbs/54/f9/54f9124093426e806eb4dd8b190f1a74.png",
+      "image_url": "https://media.connpass.com/thumbs/8b/83/8b834d960028ea6374e5e3da5cc27212.png",
       "hash_tag": "",
       "started_at": "2027-02-10T18:30:00+09:00",
       "ended_at": "2027-02-10T20:30:00+09:00",
@@ -1172,7 +1200,7 @@
       "lon": "139.708344700000",
       "accepted": 0,
       "waiting": 0,
-      "updated_at": "2026-12-24T17:31:39+09:00"
+      "updated_at": "2026-12-29T16:37:36+09:00"
     },
     {
       "id": 413438,
@@ -1282,7 +1310,7 @@
       "place": "KKR宮ノ下",
       "lat": "35.245484500000",
       "lon": "139.054736500000",
-      "accepted": 42,
+      "accepted": 43,
       "waiting": 0,
       "updated_at": "2026-12-21T12:23:43+09:00"
     },
@@ -1297,7 +1325,7 @@
       "started_at": "2027-02-06T13:00:00+09:00",
       "ended_at": "2027-02-06T17:00:00+09:00",
       "published_at": "2026-10-28T14:07:52+09:00",
-      "limit": 70,
+      "limit": 100,
       "event_type": "participation",
       "open_status": "preopen",
       "group": {
@@ -1310,15 +1338,15 @@
       "place": "岩崎学園 情報科学専門学校",
       "lat": "35.468154900000",
       "lon": "139.622344900000",
-      "accepted": 70,
-      "waiting": 25,
-      "updated_at": "2026-12-24T22:48:05+09:00"
+      "accepted": 100,
+      "waiting": 1,
+      "updated_at": "2026-12-29T13:16:55+09:00"
     },
     {
       "id": 415852,
       "title": "東京通信大学プログラミングコンテスト002",
       "catch": "TOUPC002",
-      "description": "<h1>概要</h1>\n<p><strong>TOUPC</strong> は、東京通信大学で開催するチーム戦の競技プログラミングコンテストです！<br>\nAtCoderの <strong>茶色〜水色</strong> コーダーの方が最も楽しめる難易度帯をメインターゲットとしていますが、上級者（青色〜黄色以上）向けの歯ごたえある問題まで幅広くご用意しています。</p>\n<hr>\n<h1>日時・タイムテーブル</h1>\n<p><strong>開催日時：2027年2月6日(土) 13:00 〜 19:00</strong></p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">時刻</th>\n<th style=\"text-align: left;\">内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">13:00 〜 13:30</td>\n<td style=\"text-align: left;\">開場・受付</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">13:30 〜 14:00</td>\n<td style=\"text-align: left;\">開会あいさつ・チーム決め</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">14:00 〜 17:00</td>\n<td style=\"text-align: left;\"><strong>コンテスト（180分）</strong></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">17:00 〜 19:00</td>\n<td style=\"text-align: left;\">講評・懇親会</td>\n</tr>\n</tbody>\n</table>\n<p>※ 機器の不具合や進行状況により、コンテスト時間は若干前後する可能性があります。</p>\n<hr>\n<h1>場所</h1>\n<ul>\n<li><strong>会場</strong>：モード学園コクーンタワー 21階211教室</li>\n<li><strong>住所</strong>：東京都新宿区西新宿１丁目７−３</li>\n</ul>\n<p>新宿にある目立っている建物です。1階にタリーズコーヒー、2階にコンビニがあり、2階の受付から入ることができます。1階からは入れないので注意してください。2階のコンビニ近くに受付があるため、入って右に進むと緑色のエレベーターがあります。そこから21階へ向かえます(緑色のエレベーターを使用してください)。</p>\n<p>1,2階にわかりやすい恰好で案内の人を置いておきますので、困ったら聞いてください。</p>\n<hr>\n<h1>注意事項</h1>\n<ul>\n<li>\n<p><strong>wifi</strong><br>\n東京通信大学ではeduroamが使用可能です。<br>\neduroamと契約している機関に所属している方は学生枠として応募してください。<br>\nそうでない方は一般枠でご参加ください。一般の方の場合、名札にwifiのIDとパスワードを記載していますのでそちらをお使いください。</p>\n</li>\n<li>\n<p><strong>飲食</strong><br>\n会場内では飲食が可能です。</p>\n</li>\n<li>\n<p><strong>解説</strong><br>\n昨今の情勢(?)に伴い、イベント内での問題解説は行いません。簡単な解説を用意してpdf等で配布します。</p>\n</li>\n</ul>\n<hr>\n<h1>問題構成（全17問）</h1>\n<p>AtCoderのDifficulty想定で、以下の構成となっています。</p>\n<ul>\n<li><strong>灰 diff</strong> × 5問</li>\n<li><strong>茶 〜 緑 diff</strong> × 4問</li>\n<li><strong>水 ～ 青 diff</strong> × 5問</li>\n<li><strong>黄 diff 以上</strong> × 3問</li>\n</ul>\n<p><strong>【出題順について】</strong>  <br>\n- <strong>最初の5問（灰 diff）</strong>：易しい順番に並んでいます。<br>\n- <strong>中盤の9問（茶 〜 青 diff）</strong>：難易度順ではなく <strong>ランダム</strong> に出題されます。<br>\n- <strong>最後の3問（黄 diff 以上）</strong>：易しい順番に並んでいます。    </p>\n<p>ABC(AtCoder Beginner Contest)寄りの問題が多いです。</p>\n<hr>\n<h1>ルール</h1>\n<h3>(初心者向け)全体的なルール</h3>\n<ol>\n<li>コンテストページから問題文を読み、その問題を解く正しいプログラムを書いて提出する</li>\n<li>問題提出後、ACと表示されれば正解</li>\n<li>問題をできるだけ多く、早く提出することで順位が上がる</li>\n</ol>\n<h3>チーム戦・環境ルール</h3>\n<ul>\n<li><strong>チーム人数</strong>：1チーム <strong>1〜3名</strong>（レート制限なし）</li>\n<li><strong>PC利用</strong>：チームメンバー全員がそれぞれのPCを使用し、<strong>同時検索・問題閲覧・同時コーディング</strong> を行うことが可能です。</li>\n<li><strong>禁止事項</strong>：<strong>ChatGPT や DeepSeek などの生成AIの使用は禁止</strong> です。</li>\n<li><strong>ペナルティ</strong>：未決定</li>\n</ul>\n<h3>チーム編成について</h3>\n<ul>\n<li>事前にチームを組んでの参加、オンサイト会場外（オンライン）のメンバーとの混成チーム、当日会場での即席チームのいずれも可能です。</li>\n<li>当日会場でチームが決まっていない方は、開始前の<strong>「チーム決め」</strong>の時間でマッチングを行います(なるべくチーム内のレートバランスが良くなるよう手配します)。</li>\n<li>参加人数の都合上、1名または2名チームでの参加となる場合がある点についてはあらかじめご了承ください。</li>\n</ul>\n<p><strong>※ なお、前回開催時には1~2名で参加し、会場でチームを組まれる方が多かったです。</strong></p>\n<hr>\n<h1>コンテストサイト・事前準備</h1>\n<p>本コンテストは <strong>Aizu Online Judge (AOJ)</strong> 上で開催します。</p>\n<ul>\n<li><strong>コンテストページ</strong>：<a href=\"\" rel=\"nofollow\">TOUPC002 (Aizu Online Judge)</a></li>\n</ul>\n<h3>事前準備（AOJアカウントの作成）</h3>\n<p>オンライン参加・オンサイト参加を問わず、コンテストへの参加には <strong>AOJアカウント</strong> が必要です。まだお持ちでない方は、以下のリンクより事前にアカウントを作成しておいてください。</p>\n<ul>\n<li><strong>アカウント登録ページ</strong>：<a href=\"https://judge.u-aizu.ac.jp/onlinejudge/index.jsp?lang=ja\" rel=\"nofollow\">Aizu Online Judge</a></li>\n</ul>\n<p><img alt=\"AOJ-1.png\" src=\"https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3701202/9f0b63ae-8d60-4527-8548-acebd1ec08ff.png\">\n<img alt=\"AOJ-2.png\" src=\"https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3701202/fee50987-e580-4f3c-b3a5-d10a68ea7e7a.png\"></p>\n<hr>\n<h1>持ち物</h1>\n<ul>\n<li><strong>ノートPC</strong>（必須）</li>\n<li>考察用の紙や筆記用具（必要な方のみ）</li>\n<li>マスコット等(あれば)</li>\n</ul>\n<p>※ 名札は運営側で用意します(ぎりぎりで参加登録された場合は簡易的なものになります)</p>\n<hr>\n<h1><strong>Writer</strong></h1>\n<ul>\n<li>sinzyousan</li>\n<li>uruzunyaa</li>\n<li>manabeai</li>\n<li>HackberryA3</li>\n<li>Orca1122</li>\n<li>blackbacK9</li>\n</ul>\n<h1><strong>Tester</strong></h1>\n<ul>\n<li>AngrySadEight</li>\n<li>kidodesuyo</li>\n<li>tokuko</li>\n<li>DeltaStruct</li>\n<li><strong>現在募集中！！</strong></li>\n</ul>\n<p><a href=\"https://x.com/Frest296192\" rel=\"nofollow\">https://x.com/Frest296192</a><br>\nまでご連絡ください。</p>",
+      "description": "<h1>概要</h1>\n<p><strong>TOUPC</strong> は、東京通信大学で開催するチーム戦の競技プログラミングコンテストです！<br>\nAtCoderの <strong>茶色〜水色</strong> コーダーの方が最も楽しめる難易度帯をメインターゲットとしていますが、上級者（青色〜黄色以上）向けの歯ごたえある問題まで幅広くご用意しています。</p>\n<hr>\n<h1>日時・タイムテーブル</h1>\n<p><strong>開催日時：2027年2月6日(土) 13:00 〜 19:00</strong></p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">時刻</th>\n<th style=\"text-align: left;\">内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">13:00 〜 13:30</td>\n<td style=\"text-align: left;\">開場・受付</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">13:30 〜 14:00</td>\n<td style=\"text-align: left;\">開会あいさつ・チーム決め</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">14:00 〜 17:00</td>\n<td style=\"text-align: left;\"><strong>コンテスト（180分）</strong></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">17:00 〜 19:00</td>\n<td style=\"text-align: left;\">講評・懇親会</td>\n</tr>\n</tbody>\n</table>\n<p>※ 機器の不具合や進行状況により、コンテスト時間は若干前後する可能性があります。</p>\n<hr>\n<h1>場所</h1>\n<ul>\n<li><strong>会場</strong>：モード学園コクーンタワー 21階211教室</li>\n<li><strong>住所</strong>：東京都新宿区西新宿１丁目７−３</li>\n</ul>\n<p>新宿にある目立っている建物です。1階にタリーズコーヒー、2階にコンビニがあり、2階の受付から入ることができます。1階からは入れないので注意してください。2階のコンビニ近くに受付があるため、入って右に進むと緑色のエレベーターがあります。そこから21階へ向かえます(緑色のエレベーターを使用してください)。</p>\n<p>1,2階にわかりやすい恰好で案内の人を置いておきますので、困ったら聞いてください。</p>\n<hr>\n<h1>注意事項</h1>\n<ul>\n<li>\n<p><strong>wifi</strong><br>\n東京通信大学ではeduroamが使用可能です。<br>\neduroamと契約している機関に所属している方は学生枠として応募してください。<br>\nそうでない方は一般枠でご参加ください。一般の方の場合、名札にwifiのIDとパスワードを記載していますのでそちらをお使いください。</p>\n</li>\n<li>\n<p><strong>飲食</strong><br>\n会場内では飲食が可能です。</p>\n</li>\n<li>\n<p><strong>解説</strong><br>\n昨今の情勢(?)に伴い、イベント内での問題解説は行いません。簡単な解説を用意してpdf等で配布します。</p>\n</li>\n</ul>\n<hr>\n<h1>問題構成（全17問）</h1>\n<p>AtCoderのDifficulty想定で、以下の構成となっています。</p>\n<ul>\n<li><strong>灰 diff</strong> × 5問</li>\n<li><strong>茶 〜 緑 diff</strong> × 4問</li>\n<li><strong>水 ～ 青 diff</strong> × 5問</li>\n<li><strong>黄 diff 以上</strong> × 3問</li>\n</ul>\n<p><strong>【出題順について】</strong>  <br>\n- <strong>最初の5問（灰 diff）</strong>：易しい順番に並んでいます。<br>\n- <strong>中盤の9問（茶 〜 青 diff）</strong>：難易度順ではなく <strong>ランダム</strong> に出題されます。<br>\n- <strong>最後の3問（黄 diff 以上）</strong>：易しい順番に並んでいます。    </p>\n<p>ABC(AtCoder Beginner Contest)寄りの問題が多いです。</p>\n<hr>\n<h1>ルール</h1>\n<h3>(初心者向け)全体的なルール</h3>\n<ol>\n<li>コンテストページから問題文を読み、その問題を解く正しいプログラムを書いて提出する</li>\n<li>問題提出後、ACと表示されれば正解</li>\n<li>問題をできるだけ多く、早く提出することで順位が上がる</li>\n</ol>\n<h3>チーム戦・環境ルール</h3>\n<ul>\n<li><strong>チーム人数</strong>：1チーム <strong>1〜3名</strong>（レート制限なし）</li>\n<li><strong>PC利用</strong>：チームメンバー全員がそれぞれのPCを使用し、<strong>同時検索・問題閲覧・同時コーディング</strong> を行うことが可能です。</li>\n<li><strong>禁止事項</strong>：<strong>ChatGPT や DeepSeek などの生成AIの使用は禁止</strong> です。</li>\n<li><strong>ペナルティ</strong>：未決定</li>\n</ul>\n<h3>チーム編成について</h3>\n<ul>\n<li>事前にチームを組んでの参加、オンサイト会場外（オンライン）のメンバーとの混成チーム、当日会場での即席チームのいずれも可能です。</li>\n<li>当日会場でチームが決まっていない方は、開始前の<strong>「チーム決め」</strong>の時間でマッチングを行います(なるべくチーム内のレートバランスが良くなるよう手配します)。</li>\n<li>参加人数の都合上、1名または2名チームでの参加となる場合がある点についてはあらかじめご了承ください。</li>\n</ul>\n<p><strong>※ なお、前回開催時には1~2名で参加し、会場でチームを組まれる方が多かったです。</strong></p>\n<hr>\n<h1>コンテストサイト・事前準備</h1>\n<p>本コンテストは <strong>Aizu Online Judge (AOJ)</strong> 上で開催します。</p>\n<ul>\n<li><strong>コンテストページ</strong>：<a href=\"\" rel=\"nofollow\">TOUPC002 (Aizu Online Judge)</a></li>\n</ul>\n<h3>事前準備（AOJアカウントの作成）</h3>\n<p>オンライン参加・オンサイト参加を問わず、コンテストへの参加には <strong>AOJアカウント</strong> が必要です。まだお持ちでない方は、以下のリンクより事前にアカウントを作成しておいてください。</p>\n<ul>\n<li><strong>アカウント登録ページ</strong>：<a href=\"https://judge.u-aizu.ac.jp/onlinejudge/index.jsp?lang=ja\" rel=\"nofollow\">Aizu Online Judge</a></li>\n</ul>\n<p><img alt=\"AOJ-1.png\" src=\"https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3701202/9f0b63ae-8d60-4527-8548-acebd1ec08ff.png\">\n<img alt=\"AOJ-2.png\" src=\"https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3701202/fee50987-e580-4f3c-b3a5-d10a68ea7e7a.png\"></p>\n<hr>\n<h1>持ち物</h1>\n<ul>\n<li><strong>ノートPC</strong>（必須）</li>\n<li>考察用の紙や筆記用具（必要な方のみ）</li>\n<li>マスコット等(あれば)</li>\n</ul>\n<p>※ 名札は運営側で用意します(ぎりぎりで参加登録された場合は簡易的なものになります)</p>\n<hr>\n<h1><strong>Writer</strong></h1>\n<ul>\n<li>sinzyousan</li>\n<li>uruzunyaa</li>\n<li>manabeai</li>\n<li>HackberryA3</li>\n<li>Orca1122</li>\n<li>blackbacK9</li>\n</ul>\n<h1><strong>Tester</strong></h1>\n<ul>\n<li>AngrySadEight</li>\n<li>kidodesuyo</li>\n<li>tokuko</li>\n<li>DeltaStruct</li>\n</ul>",
       "url": "https://toupc.connpass.com/event/415852/",
       "image_url": null,
       "hash_tag": "TOUPC002",
@@ -1340,7 +1368,7 @@
       "lon": "139.696944500000",
       "accepted": 13,
       "waiting": 0,
-      "updated_at": "2026-12-22T00:17:17+09:00"
+      "updated_at": "2026-12-29T15:42:59+09:00"
     },
     {
       "id": 416025,
@@ -1456,9 +1484,9 @@
     },
     {
       "id": 416854,
-      "title": "【2/5交流会＠秋葉原】現役エンジニア社長×元開発者営業と語る！商流・単価・技術リアル座談会",
-      "catch": "定員10名・参加無料｜エンド直のリアルや適正単価の考え方、最新技術トレンドを少人数で本音トーク！",
-      "description": "<p><strong>「技術スタックや開発現場のニュアンスを深く理解した上で案件を探したい」</strong>\n<strong>「窓口一つで、スピーディかつ納得感を持って契約を進めたい」</strong>\n<strong>「商流の仕組みや、自分のスキルの適正単価をもっとクリアに知りたい」</strong></p>\n<p>フリーランスエンジニアとして活動する中で、技術選定や案件選び、契約の進め方について、こんな風に感じたことはありませんか？</p>\n<p>本イベントは、<strong>「現場のリアルを知る人間同士で、フラットに本音で情報交換ができる場を作りたい」</strong>という想いから企画した、定員10名の少人数座談会です。</p>\n<p>当日は、<strong>今も現場でコードを書く「現役エンジニアの代表取締役」</strong>と、<strong>元エンジニア歴14年・SES営業歴9年の「技術がわかるキャリアアドバイザー」</strong>の2名がファシリテーターとして参加！\nGo / TypeScript / React / AWS 領域の最新開発トレンドから、発注側（受け入れ側）の本音、納得感を持って働くための商流・単価の考え方まで、普段は表に出ないリアルな知見をフラットに共有します。</p>\n<p>金曜の仕事終わりに、ドリンクやお菓子を片手にリラックスして語り合いましょう！</p>\n<blockquote>\n<p>⚠️ <strong>お申し込みに関するご注意</strong>\n* 他媒体でも募集を行っており、<strong>定員（10名）に達し次第、予告なく募集を終了</strong>いたします。参加をご希望の方はお早めにお申し込みください。</p>\n</blockquote>\n<hr>\n<h2>💡 当日のトークテーマ例（リクエストも大歓迎！）</h2>\n<p>堅苦しいスライド発表ではなく、参加者のみなさんの疑問にその場でお答えする座談会スタイルです。</p>\n<ul>\n<li><strong>技術・トレンド：</strong> Go / TypeScript / React / AWS 領域の最新開発動向、現場での生成AI活用法</li>\n<li><strong>発注側の本音：</strong> 現役エンジニア社長が「実際にフリーランスとチームを組む時」に見ているポイント</li>\n<li><strong>お金と商流のリアル：</strong> 浅い商流（エンド直・SIer直）の案件構造と、適正単価の考え方</li>\n<li><strong>エージェントの活用術：</strong> 自分の技術的強みを正しく伝え、ミスマッチを防ぐためのコミュニケーション法</li>\n</ul>\n<hr>\n<h2>🎙️ 運営・ファシリテーター紹介</h2>\n<p><strong>代表取締役（現役エンジニア）</strong>\n現在も開発現場にプレイヤーとして立ちながら、自身のチームに複数のフリーランスエンジニアを受け入れている。技術選定から契約・単価決定まで関わるため、「現場目線」と「発注者・お金のリアル」の双方に精通。</p>\n<p><strong>キャリアアドバイザー（元エンジニア歴14年 × SES営業歴9年）</strong>\n14年間のエンジニア経験を経てキャリア支援へ転身し、これまで累計400名以上のエンジニアのキャリア・案件をサポート。技術背景と商流の仕組みを深く理解した上で、一人ひとりに寄り添う「即レス・窓口一つの伴走型サポート」を信条とするファシリテーター。</p>\n<hr>\n<h2>🎯 このような方におすすめです</h2>\n<ul>\n<li>20代後半〜40代のITフリーランスエンジニア（または独立を検討中の方）</li>\n<li>Web系・クラウド系の開発経験がある方（Go / TypeScript / React / AWS など）</li>\n<li>PM・PL・テックリードとして現場を牽引されている方</li>\n<li>商流や単価の仕組み、発注側のリアルな視点を知りたい方</li>\n<li>技術の話が通じる横のつながり・相談相手が欲しい方</li>\n</ul>\n<hr>\n<h2>🌱 交流会に慣れていない方・お一人で参加される方へ</h2>\n<ul>\n<li>「交流会に参加しても、うまく話しかけられるか不安…」</li>\n<li>「大人数のパーティー形式は少し苦手…」</li>\n</ul>\n<p>そんな方もどうぞご安心ください！<strong>ほとんどの方がお一人で参加されます</strong>し、少人数制ですので、技術や現場の共通の話題ですぐに打ち解けられます。\n<strong>ソフトドリンク（お茶・ジュース等）とお菓子</strong>を用意してお待ちしていますので、手ぶらで気軽にお越しください。</p>\n<hr>\n<h2>📆 開催概要</h2>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">項目</th>\n<th style=\"text-align: left;\">詳細</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\"><strong>開催日</strong></td>\n<td style=\"text-align: left;\"><strong>2027年2月5日（金）</strong></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>時間</strong></td>\n<td style=\"text-align: left;\"><strong>18:30〜20:00</strong>（受付開始 18:15）<br>※お仕事終わりの<strong>途中参加・途中退室も大歓迎</strong>です！</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>形式</strong></td>\n<td style=\"text-align: left;\">少人数座談会＆自由交流（着席形式）</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>会場</strong></td>\n<td style=\"text-align: left;\"><strong>秋葉原駅周辺（徒歩5分圏内の貸し会議室を予定）</strong><br>※会場が確定次第、本ページおよび参加者様へのメッセージにてご案内いたします。当日はお菓子やドリンクを囲んでリラックスして話す座談会スタイルです。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>定員</strong></td>\n<td style=\"text-align: left;\"><strong>10名</strong>（先着順）</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>参加費</strong></td>\n<td style=\"text-align: left;\"><strong>無料</strong></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>持ち物</strong></td>\n<td style=\"text-align: left;\">特になし（PCや名刺は不要です。手ぶらでお越しください）</td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h2>📍 会場のご案内</h2>\n<p><strong>秋葉原駅 周辺会場（現在調整中）</strong></p>\n<ul>\n<li><strong>JR各線・東京メトロ日比谷線「秋葉原駅」</strong> 徒歩5分圏内予定</li>\n<li>詳細な住所・入室方法は、会場確定後に本ページへ追記および申込者様へ通知いたします。</li>\n</ul>\n<hr>\n<h2>⚠️ お約束と注意事項（必ずお読みください）</h2>\n<ul>\n<li><strong>その場での強引な営業や案件の押し売りは一切いたしません。</strong> まずは純粋にエンジニア同士・現場を知る人間同士の知見共有や交流を楽しんでいただく場です。</li>\n<li>イベント終了後、ご希望の方には後日改めて「現在の単価の適正査定」や「非公開のエンド直・SIer直請け案件のご紹介」を個別にご案内することが可能です（アンケートでの完全希望制ですのでご安心ください）。</li>\n<li>ネットワークビジネス、宗教、保険、他社人材紹介等の勧誘・営業目的でのご参加は固くお断りいたします。</li>\n<li><strong>キャンセルについて：</strong> 無料開催のためキャンセル料はかかりませんが、少人数制のためご都合が悪くなった場合は<strong>前日まで</strong>にconnpass上にてキャンセル手続きをお願いいたします。</li>\n<li><strong>荷物管理：</strong> 会場に鍵付きロッカーがない場合がございますので、貴重品は各自で管理をお願いいたします。</li>\n</ul>",
+      "title": "【2/5秋葉原・10名限定】元請け・エンド直の「リアル単価」公開＆市場価値の答え合わせ座談会",
+      "catch": "参加無料・軽食付｜今の単価は適正？現役エンジニア社長が語る「商流と単価のリアル」",
+      "description": "<ul>\n<li><strong>「今の現場の単価、自分のスキルに対して適正なのだろうか？」</strong></li>\n<li><strong>「商流が深い気がするけど、エンド直・元請けの案件って実際いくらで出ているの？」</strong></li>\n<li><strong>「現場の技術（Go / TypeScript / React / AWS）を本当に理解している人に相談したい」</strong></li>\n</ul>\n<p>フリーランスエンジニアとして働く中で、<strong>「自分の本当の市場価値」や「発注側の単価の決め方」</strong>が見えず、モヤモヤしたことはありませんか？</p>\n<p>本イベントは、普段はブラックボックスになりがちな<strong>「元請け・エンド直のリアルな単価相場」と「発注側が単価を上げる判断基準」</strong>をテーマにした、定員10名の少人数オフライン座談会です。</p>\n<p>当日は、今も現場でコードを書く<strong>「現役エンジニアの代表取締役」</strong>と、<strong>「元エンジニア歴14年 × 契約・商流のプロ（歴9年）」</strong>の2名が参加！\n教科書通りの綺麗な話ではなく、<strong>「今の市場で本当に単価が跳ねる技術スタック（Go / TypeScript / AWS / 生成AI活用）」</strong>や<strong>「損をしない商流の見極め方」</strong>を、参加者のみなさんの疑問に答えながら本音で共有します。</p>\n<p>金曜の仕事終わりに、ドリンクやお菓子を片手にリラックスして語り合いましょう！</p>\n<blockquote>\n<p>⚠️ <strong>お申し込みに関するご注意</strong>\n* 他媒体でも募集を行っており、<strong>定員（10名）に達し次第、予告なく募集を終了</strong>いたします。参加をご希望の方はお早めにお申し込みください。</p>\n</blockquote>\n<hr>\n<h2>💡 当日のトークテーマ（その場での質問・持ち込み相談も大歓迎！）</h2>\n<p>堅苦しいスライド発表ではなく、参加者のみなさんの気になるテーマを深掘りする座談会スタイルです。</p>\n<ul>\n<li><strong>お金と商流のリアル：</strong> 実際の市場データに基づく「エンド直・元請けのリアルな単価相場」と、中間マージン構造の裏側</li>\n<li><strong>発注側の本音：</strong> 現役エンジニア社長が「単価を上げてでも参画してほしい」と判断するエンジニアの共通点</li>\n<li><strong>技術・トレンド：</strong> Go / TypeScript / React / AWS 領域の最新採用動向と、現場での実践的な生成AI活用法</li>\n<li><strong>契約・交渉術：</strong> 自分の技術的強みを正しく伝え、納得感を持って契約を進めるためのポイント</li>\n</ul>\n<hr>\n<h2>🎙️ ファシリテーター紹介</h2>\n<p><strong>代表取締役（現役エンジニア）</strong>\n現在も開発現場にプレイヤーとして立ちながら、自身のチームに複数のフリーランスエンジニアを受け入れている。技術選定から契約・単価決定まで関わるため、「現場目線」と「発注者・お金のリアル」の双方に精通。</p>\n<p><strong>元エンジニア（歴14年）× フリーランス支援プロ（歴9年）</strong>\n14年間のシステム開発経験を経て、累計400名以上のエンジニアの案件・契約をサポート。技術背景と商流の仕組みを深く理解した上で、営業トークなしのフラットな視点で市場価値や契約のリアルを解説。</p>\n<hr>\n<h2>🎯 このような方におすすめです</h2>\n<ul>\n<li>20代後半〜40代のITフリーランスエンジニア（または独立を検討中の方）</li>\n<li>Web系・クラウド系の開発経験がある方（Go / TypeScript / React / AWS など）</li>\n<li>PM・PL・テックリードとして現場を牽引されている方</li>\n<li>自分のスキルの「適正単価・市場価値」を客観的に知りたい方</li>\n<li>商流の浅い案件のリアルな相場や、発注側の評価基準を聞いてみたい方</li>\n<li>技術の話が通じる横のつながり・相談相手が欲しい方</li>\n</ul>\n<hr>\n<h2>🌱 お一人での参加・交流会が初めての方もご安心ください</h2>\n<ul>\n<li>「交流会に参加しても、うまく話しかけられるか不安…」</li>\n<li>「名刺交換ばかりのパーティー形式は苦手…」</li>\n</ul>\n<p>本イベントは<strong>ほとんどの方がお一人で参加</strong>されます。定員10名の着席スタイルで、ファシリテーターが話題を振りますので、初対面でも技術や現場の共通の話題ですぐに打ち解けられます。\n<strong>ソフトドリンク（お茶・ジュース等）とお菓子・軽食</strong>を用意してお待ちしていますので、手ぶらで気軽にお越しください！</p>\n<hr>\n<h2>📆 開催概要</h2>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">項目</th>\n<th style=\"text-align: left;\">詳細</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\"><strong>開催日</strong></td>\n<td style=\"text-align: left;\"><strong>2027年2月5日（金）</strong></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>時間</strong></td>\n<td style=\"text-align: left;\"><strong>18:30〜20:00</strong>（受付開始 18:15）<br>※お仕事終わりの<strong>途中参加・途中退室も大歓迎</strong>です！</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>形式</strong></td>\n<td style=\"text-align: left;\">少人数座談会＆自由交流（着席形式）</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>会場</strong></td>\n<td style=\"text-align: left;\"><strong>秋葉原駅周辺（徒歩5分圏内の貸し会議室を予定）</strong><br>※会場が確定次第、本ページおよび参加者様へのメッセージにてご案内いたします。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>定員</strong></td>\n<td style=\"text-align: left;\"><strong>10名</strong>（先着順）</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>参加費</strong></td>\n<td style=\"text-align: left;\"><strong>無料</strong></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>持ち物</strong></td>\n<td style=\"text-align: left;\">特になし（PCや名刺は不要です。手ぶらでお越しください）</td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h2>📍 会場のご案内</h2>\n<p><strong>秋葉原駅 周辺会場</strong></p>\n<ul>\n<li><strong>JR各線・東京メトロ日比谷線「秋葉原駅」</strong> 徒歩5分圏内予定</li>\n<li>詳細な住所・入室方法は、会場確定後に本ページへ追記および申込者様へ通知いたします。</li>\n</ul>\n<hr>\n<h2>⚠️ お約束と注意事項（必ずお読みください）</h2>\n<ul>\n<li>エンジニア同士・現場を知る人間同士の知見共有や交流を楽しんでいただくことを目的としています。</li>\n<li>イベント終了後、ご希望の方には後日改めて「現在の単価の適正査定」や「非公開のエンド直・元請け案件のご紹介」を個別にご案内することが可能です（アンケートでの完全希望制ですのでご安心ください）。</li>\n<li>ネットワークビジネス、宗教、保険、他社人材紹介等の勧誘・営業目的でのご参加は固くお断りいたします。</li>\n<li><strong>キャンセルについて：</strong> 無料開催のためキャンセル料はかかりませんが、少人数制のためご都合が悪くなった場合は<strong>前日まで</strong>にconnpass上にてキャンセル手続きをお願いいたします。</li>\n<li><strong>荷物管理：</strong> 会場に鍵付きロッカーがない場合がございますので、貴重品は各自で管理をお願いいたします。</li>\n</ul>",
       "url": "https://rpf.connpass.com/event/416854/",
       "image_url": "https://media.connpass.com/thumbs/52/48/5248c8e15a21cef96b7afb7de7ef21da.png",
       "hash_tag": "RPFreelance",
@@ -1480,7 +1508,7 @@
       "lon": "139.771370300000",
       "accepted": 3,
       "waiting": 0,
-      "updated_at": "2026-12-21T09:51:55+09:00"
+      "updated_at": "2026-12-29T14:46:55+09:00"
     },
     {
       "id": 416016,
@@ -1786,7 +1814,7 @@
       "place": "Uvance Innovation Studio",
       "lat": "35.530334900000",
       "lon": "139.694685500000",
-      "accepted": 34,
+      "accepted": 33,
       "waiting": 0,
       "updated_at": "2026-12-26T13:02:49+09:00"
     },
@@ -1893,7 +1921,7 @@
       "place": "アドビ株式会社 / Adobe KK",
       "lat": "35.618833800000",
       "lon": "139.731034600000",
-      "accepted": 24,
+      "accepted": 25,
       "waiting": 0,
       "updated_at": "2026-12-09T20:42:05+09:00"
     },
@@ -2005,9 +2033,9 @@
       "place": "FinGATE KAYABA",
       "lat": "35.680149700000",
       "lon": "139.778818100000",
-      "accepted": 17,
+      "accepted": 18,
       "waiting": 0,
-      "updated_at": "2026-12-22T08:51:18+09:00"
+      "updated_at": "2026-12-29T20:32:32+09:00"
     },
     {
       "id": 412595,
@@ -2061,7 +2089,7 @@
       "place": "株式会社イノベイティア",
       "lat": "35.683387800000",
       "lon": "139.701803000000",
-      "accepted": 57,
+      "accepted": 58,
       "waiting": 0,
       "updated_at": "2026-12-27T08:54:17+09:00"
     },
@@ -2097,7 +2125,7 @@
       "id": 414404,
       "title": "【増枠】PM JAM Conference 2027",
       "catch": "私がいちばん、客席にいたい。",
-      "description": "<h2>開催趣旨</h2>\n<p>PM Jam Conferenceは、プロダクトマネジメントの実践から生まれた、独自の経験や知見を共有するカンファレンスです。</p>\n<p>技術や事業環境が変化し、プロダクトマネージャーに求められる役割も変わり続けています。しかし、顧客や事業の課題を捉え、限られた条件の中で何を優先し、何をつくり、どう価値を届けるかを考えることは重要であり続けます。そして、そのために思考し、判断し、試行錯誤を重ねることは、いつの時代もプロダクトマネジメントの中心にあります。</p>\n<p>本カンファレンスでは、流行のテーマや一般化された成功法則よりも、そうした実践により生まれた経験や知見を大切にします。簡単には答えの出ない問題に向き合ってきた人たちの、固有の経験を掘り下げます。</p>\n<p>講演は、主催者が自ら聴きたいと考えるテーマをもとに、登壇者との対話を通じて企画・構成しています。既存の講演テーマを集めるのではなく、一人ひとりの経験から、今だからこそ共有してほしい話を引き出すことを目指しています。</p>\n<p>誰かの実践をそのまま模倣するのではなく、参加者の皆様が自分自身の判断を考え直す機会にしたいと考えています。</p>\n<p>企画に込めた思いと当日のプログラムを、<a href=\"https://pm-jam-conference-2027.firmlinen64.chatgpt.site/\" rel=\"nofollow\">カンファレンス特設サイト</a>で紹介しています。</p>\n<h2>開催概要</h2>\n<table>\n<thead>\n<tr>\n<th>項目</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>開催日</td>\n<td>2027年1月30日（土）</td>\n</tr>\n<tr>\n<td>時間</td>\n<td>13:00 開場・受付／13:30 開始</td>\n</tr>\n<tr>\n<td>終了</td>\n<td>懇親会 20:30終了／21:00 退出・撤収完了予定</td>\n</tr>\n<tr>\n<td>会場</td>\n<td>ログラス本社</td>\n</tr>\n<tr>\n<td>開催方式</td>\n<td>オフラインのみ</td>\n</tr>\n<tr>\n<td>参加費</td>\n<td>無料</td>\n</tr>\n<tr>\n<td>主催</td>\n<td>PM JAM</td>\n</tr>\n</tbody>\n</table>\n<h2>こんな方に</h2>\n<ul>\n<li>プロダクトマネージャー、プロダクトオーナーなど、プロダクトの企画・意思決定に関わる方</li>\n<li>エンジニア、デザイナー、事業責任者など、プロダクトづくりに関わる方</li>\n<li>プロダクトマネジメントの実践や、登壇者・参加者との学び合いに関心のある方</li>\n</ul>\n<h2>タイムテーブル</h2>\n<p>セッションタイトルをクリックすると、公式サイトの該当箇所に移動します。「詳細を見る」からセッション概要と登壇者プロフィールをご覧いただけます。</p>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n<th>登壇者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>13:00–13:30</td>\n<td>開場・受付</td>\n<td></td>\n</tr>\n<tr>\n<td>13:30–13:40</td>\n<td>オープニング</td>\n<td></td>\n</tr>\n<tr>\n<td>13:40–14:00</td>\n<td><a href=\"https://conference.pm-jam.com/#session-01\" rel=\"nofollow\">プロダクト開発を加速させる ー あえてリリース数を追いかけた結果見えてきた「構造をつくる PM」という役割</a></td>\n<td>右田 涼</td>\n</tr>\n<tr>\n<td>14:00–14:15</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>14:15–14:35</td>\n<td><a href=\"https://pm-jam-conference-2027.firmlinen64.chatgpt.site/#session-02\" rel=\"nofollow\">顧客を理解できるようになったPMは次に何に困るのか</a></td>\n<td>山本 和喜</td>\n</tr>\n<tr>\n<td>14:35–14:50</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>14:50–15:10</td>\n<td><a href=\"https://conference.pm-jam.com/#session-03\" rel=\"nofollow\">顧客を深く理解すれば、価値あるプロダクトになるのか？——PoCから商談まで続く、N1と一般化の往復</a></td>\n<td>上田 裕耀</td>\n</tr>\n<tr>\n<td>15:10–15:25</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>15:25–16:05</td>\n<td>パネルディスカッション</td>\n<td>後日公開</td>\n</tr>\n<tr>\n<td>16:05–16:25</td>\n<td>休憩15分 ＋ 登壇者入れ替え5分</td>\n<td></td>\n</tr>\n<tr>\n<td>16:25–16:45</td>\n<td><a href=\"https://conference.pm-jam.com/#session-04\" rel=\"nofollow\">動いているプロダクトに、後からプロダクトマネジメントを持ち込む手順</a></td>\n<td>山下 大智</td>\n</tr>\n<tr>\n<td>16:45–17:00</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>17:00–17:20</td>\n<td><a href=\"https://conference.pm-jam.com/#session-05\" rel=\"nofollow\">決める権限のないプロダクトをどう前に進めるか——お金を払うユーザーがいてもプロジェクトが止まった経緯とその先で見えたこと</a></td>\n<td>津田 将信</td>\n</tr>\n<tr>\n<td>17:20–17:35</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>17:35–17:55</td>\n<td><a href=\"https://conference.pm-jam.com/#session-06\" rel=\"nofollow\">なぜ起きなかった悲劇は評価されづらいのか～プロダクトの守りの価値～</a></td>\n<td>すずけん</td>\n</tr>\n<tr>\n<td>17:55–18:10</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>18:10–18:30</td>\n<td><a href=\"https://conference.pm-jam.com/#session-07\" rel=\"nofollow\">答え合わせは年に一度：「使われる」は早く届け、「売れる」は次年度契約から逆算して仕込む</a></td>\n<td>野田 遥</td>\n</tr>\n<tr>\n<td>18:30–18:40</td>\n<td>クロージング</td>\n<td></td>\n</tr>\n<tr>\n<td>18:40–18:50</td>\n<td>会場転換</td>\n<td></td>\n</tr>\n<tr>\n<td>18:50–19:00</td>\n<td>スポンサーセッション</td>\n<td>株式会社Helpfeel</td>\n</tr>\n<tr>\n<td>19:00–20:30</td>\n<td>懇親会</td>\n<td></td>\n</tr>\n<tr>\n<td>20:30–21:00</td>\n<td>退出・撤収</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>登壇者・セッションテーマは決まり次第ご案内します。タイムテーブルは変更となる場合があります。</p>\n<h2>スポンサー</h2>\n<h3>株式会社Helpfeel</h3>\n<p><img alt=\"Helpfeel\" src=\"https://conference.pm-jam.com/sponsors/connpass/centered/helpfeel.png\"></p>\n<h3>株式会社コドモン</h3>\n<p><img alt=\"CoDMON\" src=\"https://conference.pm-jam.com/sponsors/connpass/centered/codmon.png\"></p>\n<h3>株式会社ログラス</h3>\n<p><img alt=\"Loglass\" src=\"https://conference.pm-jam.com/sponsors/connpass/centered/loglass.png\"></p>\n<h3>むい株式会社</h3>\n<p><img alt=\"MOUI\" src=\"https://conference.pm-jam.com/sponsors/connpass/centered/moui.png\"></p>\n<h2>イベントに関する事前確認</h2>\n<ul>\n<li>写真や動画等の撮影・利用目的<ul>\n<li>記録・広報目的で、写真や映像の撮影を行います。撮影された写真・動画等映像は、個人の名誉・信用を毀損しないよう十分配慮いたしますが、参加者個人が識別できる形で映り込む可能性があります。</li>\n<li>本イベントで撮影した写真・動画等を、以下の目的で利用することがあります。</li>\n<li>ホームページ、SNS、広報資料、広告、報告書等への掲載</li>\n</ul>\n</li>\n<li>撮影した写真や動画等の利用範囲・期間<ul>\n<li>利用媒体：印刷物、インターネット（SNS、Webサイト等）その他の媒体</li>\n<li>利用期間：期間の定めなし。</li>\n</ul>\n</li>\n<li>当日参加の見合わせ・ご退室要請について<ul>\n<li>下記のような行為があった場合、事前登録をしていただいていても会場への入室や参加をお断りすることがございます。</li>\n<li>アルコールを摂取するなど、通常の参加にはそぐわないと当社が判断した場合</li>\n<li>会場以外の執務スペースやセキュリティゾーンに無断で立ち入ったり写真撮影等の行為を行ったりした場合</li>\n<li>スタッフが注意喚起を行っても指示に従っていただけない場合</li>\n</ul>\n</li>\n<li>免責事項<ul>\n<li>開催企業は本イベント参加に伴い発生したトラブル等について一切の責任を負わないものとします。</li>\n</ul>\n</li>\n</ul>\n<h2>注意事項</h2>\n<ul>\n<li>当イベントの内容およびスケジュールは予告なく変更となる場合があります。あらかじめご了承ください。</li>\n<li>他の参加者の方の妨げになるような行為は禁止、運営側の判断でご退出をお願いする場合があります。</li>\n<li>当日、体調がすぐれない場合はイベント参加をお控えください。</li>\n<li>各自で感染防止策を適切に行ってください。</li>\n<li>ブログやSNS等で当イベントに関する発信を行う際は、公序良俗に反する内容のないよう、ご協力をお願いします。</li>\n<li>何かお困り事などございましたら、当イベントページの「イベントへのお問い合わせ」から、当日は現地スタッフまでご連絡をお願いします。</li>\n</ul>\n<h2>関連ページ</h2>\n<ul>\n<li><a href=\"https://note.com/ak_iii/m/m17448e92add3\" rel=\"nofollow\">PM Jamを知る</a></li>\n</ul>",
+      "description": "<h2>開催趣旨</h2>\n<p>PM Jam Conferenceは、プロダクトマネジメントの実践から生まれた、独自の経験や知見を共有するカンファレンスです。</p>\n<p>技術や事業環境が変化し、プロダクトマネージャーに求められる役割も変わり続けています。しかし、顧客や事業の課題を捉え、限られた条件の中で何を優先し、何をつくり、どう価値を届けるかを考えることは重要であり続けます。そして、そのために思考し、判断し、試行錯誤を重ねることは、いつの時代もプロダクトマネジメントの中心にあります。</p>\n<p>本カンファレンスでは、流行のテーマや一般化された成功法則よりも、そうした実践により生まれた経験や知見を大切にします。簡単には答えの出ない問題に向き合ってきた人たちの、固有の経験を掘り下げます。</p>\n<p>講演は、主催者が自ら聴きたいと考えるテーマをもとに、登壇者との対話を通じて企画・構成しています。既存の講演テーマを集めるのではなく、一人ひとりの経験から、今だからこそ共有してほしい話を引き出すことを目指しています。</p>\n<p>誰かの実践をそのまま模倣するのではなく、参加者の皆様が自分自身の判断を考え直す機会にしたいと考えています。</p>\n<p>企画に込めた思いと当日のプログラムを、<a href=\"https://pm-jam-conference-2027.firmlinen64.chatgpt.site/\" rel=\"nofollow\">カンファレンス特設サイト</a>で紹介しています。</p>\n<h2>開催概要</h2>\n<table>\n<thead>\n<tr>\n<th>項目</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>開催日</td>\n<td>2027年1月30日（土）</td>\n</tr>\n<tr>\n<td>時間</td>\n<td>13:00 開場・受付／13:30 開始</td>\n</tr>\n<tr>\n<td>終了</td>\n<td>懇親会 20:30終了／21:00 退出・撤収完了予定</td>\n</tr>\n<tr>\n<td>会場</td>\n<td>ログラス本社</td>\n</tr>\n<tr>\n<td>開催方式</td>\n<td>オフラインのみ</td>\n</tr>\n<tr>\n<td>参加費</td>\n<td>無料</td>\n</tr>\n<tr>\n<td>主催</td>\n<td>PM JAM</td>\n</tr>\n</tbody>\n</table>\n<h2>こんな方に</h2>\n<ul>\n<li>プロダクトマネージャー、プロダクトオーナーなど、プロダクトの企画・意思決定に関わる方</li>\n<li>エンジニア、デザイナー、事業責任者など、プロダクトづくりに関わる方</li>\n<li>プロダクトマネジメントの実践や、登壇者・参加者との学び合いに関心のある方</li>\n</ul>\n<h2>タイムテーブル</h2>\n<p>セッションタイトルをクリックすると、公式サイトの該当箇所に移動します。「詳細を見る」からセッション概要と登壇者プロフィールをご覧いただけます。</p>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n<th>登壇者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>13:00–13:30</td>\n<td>開場・受付</td>\n<td></td>\n</tr>\n<tr>\n<td>13:30–13:40</td>\n<td>オープニング</td>\n<td></td>\n</tr>\n<tr>\n<td>13:40–14:00</td>\n<td><a href=\"https://conference.pm-jam.com/#session-01\" rel=\"nofollow\">プロダクト開発を加速させる ー あえてリリース数を追いかけた結果見えてきた「構造をつくる PM」という役割</a></td>\n<td>右田 涼</td>\n</tr>\n<tr>\n<td>14:00–14:15</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>14:15–14:35</td>\n<td><a href=\"https://pm-jam-conference-2027.firmlinen64.chatgpt.site/#session-02\" rel=\"nofollow\">顧客を理解できるようになったPMは次に何に困るのか</a></td>\n<td>山本 和喜</td>\n</tr>\n<tr>\n<td>14:35–14:50</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>14:50–15:10</td>\n<td><a href=\"https://conference.pm-jam.com/#session-03\" rel=\"nofollow\">顧客を深く理解すれば、価値あるプロダクトになるのか？——PoCから商談まで続く、N1と一般化の往復</a></td>\n<td>上田 裕耀</td>\n</tr>\n<tr>\n<td>15:10–15:25</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>15:25–16:05</td>\n<td><a href=\"https://conference.pm-jam.com/#panel-discussion\" rel=\"nofollow\">【パネルディスカッション】<br>それってPMじゃなくてもよくないですか？<br>〜他職種でもできることが増えた時代のPMの専門性とは〜</a></td>\n<td>パネリスト<br>・白川 圭太<br>・日暮 菜雄<br>・中村 幹<br>・重山 由香梨<br><br>モデレーター<br>・飯沼 亜紀</td>\n</tr>\n<tr>\n<td>16:05–16:25</td>\n<td>休憩15分 ＋ 登壇者入れ替え5分</td>\n<td></td>\n</tr>\n<tr>\n<td>16:25–16:45</td>\n<td><a href=\"https://conference.pm-jam.com/#session-04\" rel=\"nofollow\">動いているプロダクトに、後からプロダクトマネジメントを持ち込む手順</a></td>\n<td>山下 大智</td>\n</tr>\n<tr>\n<td>16:45–17:00</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>17:00–17:20</td>\n<td><a href=\"https://conference.pm-jam.com/#session-05\" rel=\"nofollow\">決める権限のないプロダクトをどう前に進めるか——お金を払うユーザーがいてもプロジェクトが止まった経緯とその先で見えたこと</a></td>\n<td>津田 将信</td>\n</tr>\n<tr>\n<td>17:20–17:35</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>17:35–17:55</td>\n<td><a href=\"https://conference.pm-jam.com/#session-06\" rel=\"nofollow\">なぜ起きなかった悲劇は評価されづらいのか～プロダクトの守りの価値～</a></td>\n<td>すずけん</td>\n</tr>\n<tr>\n<td>17:55–18:10</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>18:10–18:30</td>\n<td><a href=\"https://conference.pm-jam.com/#session-07\" rel=\"nofollow\">答え合わせは年に一度：「使われる」は早く届け、「売れる」は次年度契約から逆算して仕込む</a></td>\n<td>野田 遥</td>\n</tr>\n<tr>\n<td>18:30–18:40</td>\n<td>クロージング</td>\n<td></td>\n</tr>\n<tr>\n<td>18:40–18:50</td>\n<td>会場転換</td>\n<td></td>\n</tr>\n<tr>\n<td>18:50–19:00</td>\n<td>スポンサーセッション</td>\n<td>株式会社Helpfeel</td>\n</tr>\n<tr>\n<td>19:00–20:30</td>\n<td>懇親会</td>\n<td></td>\n</tr>\n<tr>\n<td>20:30–21:00</td>\n<td>退出・撤収</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>登壇者・セッションテーマは決まり次第ご案内します。タイムテーブルは変更となる場合があります。</p>\n<h2>スポンサー</h2>\n<h3>株式会社Helpfeel</h3>\n<p><img alt=\"Helpfeel\" src=\"https://conference.pm-jam.com/sponsors/connpass/centered/helpfeel.png\"></p>\n<h3>株式会社コドモン</h3>\n<p><img alt=\"CoDMON\" src=\"https://conference.pm-jam.com/sponsors/connpass/centered/codmon.png\"></p>\n<h3>株式会社ログラス</h3>\n<p><img alt=\"Loglass\" src=\"https://conference.pm-jam.com/sponsors/connpass/centered/loglass.png\"></p>\n<h3>むい株式会社</h3>\n<p><img alt=\"MOUI\" src=\"https://conference.pm-jam.com/sponsors/connpass/centered/moui.png\"></p>\n<h2>イベントに関する事前確認</h2>\n<ul>\n<li>写真や動画等の撮影・利用目的<ul>\n<li>記録・広報目的で、写真や映像の撮影を行います。撮影された写真・動画等映像は、個人の名誉・信用を毀損しないよう十分配慮いたしますが、参加者個人が識別できる形で映り込む可能性があります。</li>\n<li>本イベントで撮影した写真・動画等を、以下の目的で利用することがあります。</li>\n<li>ホームページ、SNS、広報資料、広告、報告書等への掲載</li>\n</ul>\n</li>\n<li>撮影した写真や動画等の利用範囲・期間<ul>\n<li>利用媒体：印刷物、インターネット（SNS、Webサイト等）その他の媒体</li>\n<li>利用期間：期間の定めなし。</li>\n</ul>\n</li>\n<li>当日参加の見合わせ・ご退室要請について<ul>\n<li>下記のような行為があった場合、事前登録をしていただいていても会場への入室や参加をお断りすることがございます。</li>\n<li>アルコールを摂取するなど、通常の参加にはそぐわないと当社が判断した場合</li>\n<li>会場以外の執務スペースやセキュリティゾーンに無断で立ち入ったり写真撮影等の行為を行ったりした場合</li>\n<li>スタッフが注意喚起を行っても指示に従っていただけない場合</li>\n</ul>\n</li>\n<li>免責事項<ul>\n<li>開催企業は本イベント参加に伴い発生したトラブル等について一切の責任を負わないものとします。</li>\n</ul>\n</li>\n</ul>\n<h2>注意事項</h2>\n<ul>\n<li>当イベントの内容およびスケジュールは予告なく変更となる場合があります。あらかじめご了承ください。</li>\n<li>他の参加者の方の妨げになるような行為は禁止、運営側の判断でご退出をお願いする場合があります。</li>\n<li>当日、体調がすぐれない場合はイベント参加をお控えください。</li>\n<li>各自で感染防止策を適切に行ってください。</li>\n<li>ブログやSNS等で当イベントに関する発信を行う際は、公序良俗に反する内容のないよう、ご協力をお願いします。</li>\n<li>何かお困り事などございましたら、当イベントページの「イベントへのお問い合わせ」から、当日は現地スタッフまでご連絡をお願いします。</li>\n</ul>\n<h2>関連ページ</h2>\n<ul>\n<li><a href=\"https://note.com/ak_iii/m/m17448e92add3\" rel=\"nofollow\">PM Jamを知る</a></li>\n</ul>",
       "url": "https://pm-jam.connpass.com/event/414404/",
       "image_url": "https://media.connpass.com/thumbs/a7/e4/a7e46408e6c0ca1fa4ab093eb7279e5d.png",
       "hash_tag": "",
@@ -2118,8 +2146,8 @@
       "lat": "35.640438500000",
       "lon": "139.741414800000",
       "accepted": 200,
-      "waiting": 61,
-      "updated_at": "2026-12-18T00:22:38+09:00"
+      "waiting": 62,
+      "updated_at": "2026-12-29T15:48:19+09:00"
     },
     {
       "id": 414943,
@@ -2336,7 +2364,7 @@
       "place": "インターノウス本社",
       "lat": "35.663302900000",
       "lon": "139.741117900000",
-      "accepted": 10,
+      "accepted": 11,
       "waiting": 0,
       "updated_at": "2026-12-17T19:31:43+09:00"
     },
@@ -2364,7 +2392,7 @@
       "place": "バルテス株式会社 東京本社(VAL SQUARE)",
       "lat": "35.684562600000",
       "lon": "139.741971200000",
-      "accepted": 1,
+      "accepted": 2,
       "waiting": 0,
       "updated_at": "2026-12-22T11:26:19+09:00"
     },
@@ -2392,7 +2420,7 @@
       "place": "株式会社ビットキー",
       "lat": "35.676176900000",
       "lon": "139.768482800000",
-      "accepted": 7,
+      "accepted": 10,
       "waiting": 0,
       "updated_at": "2026-12-25T18:38:51+09:00"
     },
@@ -2420,7 +2448,7 @@
       "place": "住友不動産東京三田ガーデンタワー 5F",
       "lat": "35.645202300000",
       "lon": "139.743076000000",
-      "accepted": 4,
+      "accepted": 8,
       "waiting": 0,
       "updated_at": "2026-12-27T12:01:42+09:00"
     },
@@ -2448,7 +2476,7 @@
       "place": "PMアソシエイツ(株)",
       "lat": "35.693453200000",
       "lon": "139.786327400000",
-      "accepted": 0,
+      "accepted": 2,
       "waiting": 0,
       "updated_at": "2026-12-28T22:29:22+09:00"
     },
@@ -2476,7 +2504,7 @@
       "place": "株式会社GA technologies",
       "lat": "35.664207200000",
       "lon": "139.737823500000",
-      "accepted": 34,
+      "accepted": 35,
       "waiting": 0,
       "updated_at": "2026-12-24T14:03:27+09:00"
     },
@@ -2672,7 +2700,7 @@
       "place": "Zabbix Japan",
       "lat": "35.662635900000",
       "lon": "139.758220000000",
-      "accepted": 8,
+      "accepted": 11,
       "waiting": 0,
       "updated_at": "2026-12-28T10:31:34+09:00"
     },
@@ -2700,7 +2728,7 @@
       "place": "株式会社キュービック",
       "lat": "35.696156200000",
       "lon": "139.689417300000",
-      "accepted": 5,
+      "accepted": 6,
       "waiting": 0,
       "updated_at": "2026-12-28T10:29:24+09:00"
     },
@@ -2728,7 +2756,7 @@
       "place": "アトミックソフトウェア株式会社",
       "lat": "35.627710200000",
       "lon": "139.718877600000",
-      "accepted": 10,
+      "accepted": 11,
       "waiting": 0,
       "updated_at": "2026-12-21T14:30:08+09:00"
     },
@@ -2784,7 +2812,7 @@
       "place": "麻布台ヒルズ 森 JP タワー 36F (AWS麻布台オフィス)",
       "lat": "35.661244300000",
       "lon": "139.740618600000",
-      "accepted": 17,
+      "accepted": 19,
       "waiting": 0,
       "updated_at": "2026-12-22T17:14:06+09:00"
     },
@@ -2975,7 +3003,7 @@
       "place": "東京工芸大学 ゲーム学科",
       "lat": "35.692975400000",
       "lon": "139.679497100000",
-      "accepted": 14,
+      "accepted": 16,
       "waiting": 0,
       "updated_at": "2026-12-25T20:53:14+09:00"
     },
@@ -3003,7 +3031,7 @@
       "place": "アマゾン ウェブ サービス ジャパン",
       "lat": "35.661215500000",
       "lon": "139.740616000000",
-      "accepted": 18,
+      "accepted": 19,
       "waiting": 0,
       "updated_at": "2026-12-25T09:54:32+09:00"
     },
@@ -3120,6 +3148,34 @@
       "updated_at": "2026-12-04T12:03:33+09:00"
     },
     {
+      "id": 415755,
+      "title": "#p_UG 東京 2027年データとAIで何をやるか―非エンジニア運用から他部署の困りごと解決まで",
+      "catch": "2027年一発目！",
+      "description": "<h1>#p_UG 東京 2027年、データとAIで何をやる？ ― 非エンジニア運用の\"見せ方\"から他部署の困りごと解決まで</h1>\n<p>2027年最初の #p_UG 東京が開催 ✨</p>\n<p>新しい年、データとAIで何をやりますか？\n今回は、データを見る人が迷わず判断できる\"見せ方\"の工夫や、他部署の困りごとをAIと一緒に読み解くアプローチなど、2027年につながる実践をお届けします🙌\nイベント最後にはprimeNumberから、TROCCO/COMETAの2027年の展望もお話しします。</p>\n<p>非エンジニア体制での運用事例もありますので、エンジニアの方はもちろん、データ活用を推進するみなさまもぜひご参加ください。</p>\n<p>また、ユーザーの方以外でもご参加可能ですので、お気軽にお越しください🏃</p>\n<p><strong>開催日時</strong>: 2027年1月26日（火） 19:00 - 21:00 (受付開始18:40)<br>\n<strong>場所</strong>: 株式会社primeNumber\n〒141-0021 東京都品川区上大崎三丁目１番１号　JR東急目黒ビル5F</p>\n<p>※connpass上の地図がズレているため、<a href=\"https://primenumber.com/access/\" rel=\"nofollow\">アクセスページ</a>よりご覧ください。</p>\n<h2>プログラム</h2>\n<table>\n<thead>\n<tr>\n<th>開始時間</th>\n<th>終了時間</th>\n<th>タイトル</th>\n<th>登壇者(敬称略)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:40</td>\n<td>19:00</td>\n<td>受付開始</td>\n<td></td>\n</tr>\n<tr>\n<td>19:00</td>\n<td>19:10</td>\n<td>オープニング</td>\n<td></td>\n</tr>\n<tr>\n<td>19:10</td>\n<td>19:25</td>\n<td>非エンジニア2名で運用するデータ基盤 ― 迷わず判断できるデータの見せ方を考える</td>\n<td>高野 拓也、阿保 優佳</td>\n</tr>\n<tr>\n<td>19:25</td>\n<td>19:30</td>\n<td>質疑応答</td>\n<td></td>\n</tr>\n<tr>\n<td>19:30</td>\n<td>19:45</td>\n<td>2027年は\"全部拾う\"年にする ― 他部署の困りごともデータ基盤の課題もAIと一緒に</td>\n<td>櫻井 陵太</td>\n</tr>\n<tr>\n<td>19:45</td>\n<td>19:50</td>\n<td>質疑応答</td>\n<td></td>\n</tr>\n<tr>\n<td>19:50</td>\n<td>20:00</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>20:00</td>\n<td>20:15</td>\n<td>(仮): 振り返り 2026 ～ 捕らぬ狸の答え合わせ ～</td>\n<td>横井孝典</td>\n</tr>\n<tr>\n<td>20:15</td>\n<td>20:20</td>\n<td>質疑応答</td>\n<td></td>\n</tr>\n<tr>\n<td>20:20</td>\n<td>20:30</td>\n<td>アップデート等のご紹介</td>\n<td>primeNumber</td>\n</tr>\n<tr>\n<td>20:30</td>\n<td>20:35</td>\n<td>質疑応答</td>\n<td></td>\n</tr>\n<tr>\n<td>20:35</td>\n<td>20:40</td>\n<td>クロージング</td>\n<td></td>\n</tr>\n<tr>\n<td>20:40</td>\n<td>21:30</td>\n<td>写真撮影と懇親会とお片付け (21:45完全撤収)</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>登壇者/セッション詳細</h2>\n<h3>非エンジニア2名で運用するデータ基盤 ― 迷わず判断できるデータの見せ方を考える</h3>\n<p>非エンジニア2名体制で、TROCCOとCOMETAを活用したデータ基盤を構築・運用しています。本セッションでは、その実践事例をお話しします。</p>\n<p>私たちは、データを集めて可視化するだけでなく、見る人が迷わず次の判断や行動に移れるよう、情報の整理と「見せ方」に着目して取り組んでいます。</p>\n<p>「伝えたいことを整理してまとめる」視点と「重要なポイントに目が届くよう設計する」視点を持つ2名が、どのように基盤を運用し、データの表現を工夫しているのかを共有します。</p>\n<h4>株式会社ローカルブライト 高野 拓也</h4>\n<p>取締役執行役員 R&amp;D事業部 Creative事業部 執行責任者</p>\n<p>広告制作会社にて多様なクライアントの広告デザインに従事後、2023年にローカルブライトへ入社。デザイン領域のマネージャーを担いながら、新たにR&amp;D事業を立ち上げる。現在は両領域を統括し、業務効率化ツール開発に加え、非エンジニア体制でのデータ基盤運用や、データを見やすく伝える設計・表現を推進している。</p>\n<p>LinkedIn : <a href=\"https://www.linkedin.com/in/takuya-takano/\" rel=\"nofollow\">https://www.linkedin.com/in/takuya-takano/</a></p>\n<h4>株式会社ローカルブライト 阿保 優佳</h4>\n<p>食品メーカーでの商品開発を経て、2024年ローカルブライトへ入社。リードプランナー（営業）やCSチームリーダーを経験後、R&amp;D事業部を立ち上げ。現在はR&amp;D事業のリーダーとして業務効率化ツール開発を推進。事業現場での経験を活かし、非エンジニア体制でのデータ基盤運用や社内におけるデータ活用の推進に取り組む。</p>\n<p>LinkedIn : <a href=\"https://www.linkedin.com/in/yuka-abo\" rel=\"nofollow\">https://www.linkedin.com/in/yuka-abo</a></p>\n<h3>2027年は\"全部拾う\"年にする ― 他部署の困りごともデータ基盤の課題もAIと一緒に</h3>\n<p>2026年9月にデータエンジニアになってから、他部署からデータに関する相談を受けることが多くなりました。</p>\n<p>ただ、依頼者の課題を理解するのは難しく、ヒアリングだけでは業務の実態を取りこぼしてしまうこともあります。そこで、AIと一緒にシステムログやSlackの履歴を調べて業務を読み解き、ジョインしたばかりでも素早く成果を上げられるよう工夫しています。</p>\n<p>AIを活用してこの数か月取り組んできたことと、2027年にやっていきたいことについてお話しします。</p>\n<h4>レンティオ株式会社 櫻井 陵太</h4>\n<p>バックエンドやAndroidアプリの開発を経て、2025年にウェブアプリケーションエンジニアとしてレンティオ株式会社に入社。プロダクト開発に従事したのち、2026年9月よりデータチームに異動し、データエンジニアとしてのキャリアをスタート。データ基盤の開発・運用をメインに、社内のあちこちを行ったり来たりしながら、AIとデータを活用した業務改善を進めている。</p>\n<h3>(仮): 振り返り 2026 ～ 捕らぬ狸の答え合わせ ～</h3>\n<p>みなさんにとって2026年はどんな一年でしたか?\n年初に想定していた状況と全く違ったという人も多いのでは?\n26年 BookLive データチームが やったこと &amp; 個人的想定答え合わせ を 振り返りつつ、27年 挑戦したいことをブチ上げます。</p>\n<h4>横井孝典</h4>\n<p>株式会社BookLive マーケティング本部SoE&amp;データサイエンス部 部長</p>\n<p>電子コミック・電子書籍業界で20年以上のキャリアを持つ。2004年、株式会社セルシスに入社し、黎明期の携帯電話向け電子コミックの制作に携わる。2013年に株式会社BookLiveへ入社後は、ストア運営やキャンペーン企画における分析・計数管理を担当。2018年からはデータ分析・データエンジニアリングに軸足を移し、現在はデータ部門の責任者として、データ基盤の整備と全社的なデータ活用を推進している。</p>",
+      "url": "https://pug.connpass.com/event/415755/",
+      "image_url": "https://media.connpass.com/thumbs/15/2c/152cbf0f245b08594ef3dccce5fd9a1a.png",
+      "hash_tag": "p_UG",
+      "started_at": "2027-01-26T19:00:00+09:00",
+      "ended_at": "2027-01-26T21:00:00+09:00",
+      "published_at": "2026-12-11T23:57:24+09:00",
+      "limit": 24,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 14969,
+        "subdomain": "pug",
+        "title": "primeNumber User Group #p_UG",
+        "url": "https://pug.connpass.com/"
+      },
+      "address": "〒141-0021 東京都品川区上大崎３丁目１−１ JR東急目黒ビル 5F",
+      "place": "株式会社primeNumber",
+      "lat": "35.632686400000",
+      "lon": "139.715750800000",
+      "accepted": 19,
+      "waiting": 0,
+      "updated_at": "2026-12-15T11:52:53+09:00"
+    },
+    {
       "id": 416358,
       "title": "kouraku.tech #1 - フロントエンド × 言語設計",
       "catch": "",
@@ -3197,34 +3253,6 @@
       "accepted": 0,
       "waiting": 0,
       "updated_at": "2026-12-22T07:01:39+09:00"
-    },
-    {
-      "id": 415755,
-      "title": "#p_UG 東京 2027年データとAIで何をやるか―非エンジニア運用から他部署の困りごと解決まで",
-      "catch": "2027年一発目！",
-      "description": "<h1>#p_UG 東京 2027年、データとAIで何をやる？ ― 非エンジニア運用の\"見せ方\"から他部署の困りごと解決まで</h1>\n<p>2027年最初の #p_UG 東京が開催 ✨</p>\n<p>新しい年、データとAIで何をやりますか？\n今回は、データを見る人が迷わず判断できる\"見せ方\"の工夫や、他部署の困りごとをAIと一緒に読み解くアプローチなど、2027年につながる実践をお届けします🙌\nイベント最後にはprimeNumberから、TROCCO/COMETAの2027年の展望もお話しします。</p>\n<p>非エンジニア体制での運用事例もありますので、エンジニアの方はもちろん、データ活用を推進するみなさまもぜひご参加ください。</p>\n<p>また、ユーザーの方以外でもご参加可能ですので、お気軽にお越しください🏃</p>\n<p><strong>開催日時</strong>: 2027年1月26日（火） 19:00 - 21:00 (受付開始18:40)<br>\n<strong>場所</strong>: 株式会社primeNumber\n〒141-0021 東京都品川区上大崎三丁目１番１号　JR東急目黒ビル5F</p>\n<p>※connpass上の地図がズレているため、<a href=\"https://primenumber.com/access/\" rel=\"nofollow\">アクセスページ</a>よりご覧ください。</p>\n<h2>プログラム</h2>\n<table>\n<thead>\n<tr>\n<th>開始時間</th>\n<th>終了時間</th>\n<th>タイトル</th>\n<th>登壇者(敬称略)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:40</td>\n<td>19:00</td>\n<td>受付開始</td>\n<td></td>\n</tr>\n<tr>\n<td>19:00</td>\n<td>19:10</td>\n<td>オープニング</td>\n<td></td>\n</tr>\n<tr>\n<td>19:10</td>\n<td>19:25</td>\n<td>非エンジニア2名で運用するデータ基盤 ― 迷わず判断できるデータの見せ方を考える</td>\n<td>高野 拓也、阿保 優佳</td>\n</tr>\n<tr>\n<td>19:25</td>\n<td>19:30</td>\n<td>質疑応答</td>\n<td></td>\n</tr>\n<tr>\n<td>19:30</td>\n<td>19:45</td>\n<td>2027年は\"全部拾う\"年にする ― 他部署の困りごともデータ基盤の課題もAIと一緒に</td>\n<td>櫻井 陵太</td>\n</tr>\n<tr>\n<td>19:45</td>\n<td>19:50</td>\n<td>質疑応答</td>\n<td></td>\n</tr>\n<tr>\n<td>19:50</td>\n<td>20:00</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>20:00</td>\n<td>20:15</td>\n<td>(仮): 振り返り 2026 ～ 捕らぬ狸の答え合わせ ～</td>\n<td>横井孝典</td>\n</tr>\n<tr>\n<td>20:15</td>\n<td>20:20</td>\n<td>質疑応答</td>\n<td></td>\n</tr>\n<tr>\n<td>20:20</td>\n<td>20:30</td>\n<td>アップデート等のご紹介</td>\n<td>primeNumber</td>\n</tr>\n<tr>\n<td>20:30</td>\n<td>20:35</td>\n<td>質疑応答</td>\n<td></td>\n</tr>\n<tr>\n<td>20:35</td>\n<td>20:40</td>\n<td>クロージング</td>\n<td></td>\n</tr>\n<tr>\n<td>20:40</td>\n<td>21:30</td>\n<td>写真撮影と懇親会とお片付け (21:45完全撤収)</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>登壇者/セッション詳細</h2>\n<h3>非エンジニア2名で運用するデータ基盤 ― 迷わず判断できるデータの見せ方を考える</h3>\n<p>非エンジニア2名体制で、TROCCOとCOMETAを活用したデータ基盤を構築・運用しています。本セッションでは、その実践事例をお話しします。</p>\n<p>私たちは、データを集めて可視化するだけでなく、見る人が迷わず次の判断や行動に移れるよう、情報の整理と「見せ方」に着目して取り組んでいます。</p>\n<p>「伝えたいことを整理してまとめる」視点と「重要なポイントに目が届くよう設計する」視点を持つ2名が、どのように基盤を運用し、データの表現を工夫しているのかを共有します。</p>\n<h4>株式会社ローカルブライト 高野 拓也</h4>\n<p>取締役執行役員 R&amp;D事業部 Creative事業部 執行責任者</p>\n<p>広告制作会社にて多様なクライアントの広告デザインに従事後、2023年にローカルブライトへ入社。デザイン領域のマネージャーを担いながら、新たにR&amp;D事業を立ち上げる。現在は両領域を統括し、業務効率化ツール開発に加え、非エンジニア体制でのデータ基盤運用や、データを見やすく伝える設計・表現を推進している。</p>\n<p>LinkedIn : <a href=\"https://www.linkedin.com/in/takuya-takano/\" rel=\"nofollow\">https://www.linkedin.com/in/takuya-takano/</a></p>\n<h4>株式会社ローカルブライト 阿保 優佳</h4>\n<p>食品メーカーでの商品開発を経て、2024年ローカルブライトへ入社。リードプランナー（営業）やCSチームリーダーを経験後、R&amp;D事業部を立ち上げ。現在はR&amp;D事業のリーダーとして業務効率化ツール開発を推進。事業現場での経験を活かし、非エンジニア体制でのデータ基盤運用や社内におけるデータ活用の推進に取り組む。</p>\n<p>LinkedIn : <a href=\"https://www.linkedin.com/in/yuka-abo\" rel=\"nofollow\">https://www.linkedin.com/in/yuka-abo</a></p>\n<h3>2027年は\"全部拾う\"年にする ― 他部署の困りごともデータ基盤の課題もAIと一緒に</h3>\n<p>2026年9月にデータエンジニアになってから、他部署からデータに関する相談を受けることが多くなりました。</p>\n<p>ただ、依頼者の課題を理解するのは難しく、ヒアリングだけでは業務の実態を取りこぼしてしまうこともあります。そこで、AIと一緒にシステムログやSlackの履歴を調べて業務を読み解き、ジョインしたばかりでも素早く成果を上げられるよう工夫しています。</p>\n<p>AIを活用してこの数か月取り組んできたことと、2027年にやっていきたいことについてお話しします。</p>\n<h4>レンティオ株式会社 櫻井 陵太</h4>\n<p>バックエンドやAndroidアプリの開発を経て、2025年にウェブアプリケーションエンジニアとしてレンティオ株式会社に入社。プロダクト開発に従事したのち、2026年9月よりデータチームに異動し、データエンジニアとしてのキャリアをスタート。データ基盤の開発・運用をメインに、社内のあちこちを行ったり来たりしながら、AIとデータを活用した業務改善を進めている。</p>\n<h3>(仮): 振り返り 2026 ～ 捕らぬ狸の答え合わせ ～</h3>\n<p>みなさんにとって2026年はどんな一年でしたか?\n年初に想定していた状況と全く違ったという人も多いのでは?\n26年 BookLive データチームが やったこと &amp; 個人的想定答え合わせ を 振り返りつつ、27年 挑戦したいことをブチ上げます。</p>\n<h4>横井孝典</h4>\n<p>株式会社BookLive マーケティング本部SoE&amp;データサイエンス部 部長</p>\n<p>電子コミック・電子書籍業界で20年以上のキャリアを持つ。2004年、株式会社セルシスに入社し、黎明期の携帯電話向け電子コミックの制作に携わる。2013年に株式会社BookLiveへ入社後は、ストア運営やキャンペーン企画における分析・計数管理を担当。2018年からはデータ分析・データエンジニアリングに軸足を移し、現在はデータ部門の責任者として、データ基盤の整備と全社的なデータ活用を推進している。</p>",
-      "url": "https://pug.connpass.com/event/415755/",
-      "image_url": "https://media.connpass.com/thumbs/15/2c/152cbf0f245b08594ef3dccce5fd9a1a.png",
-      "hash_tag": "p_UG",
-      "started_at": "2027-01-26T19:00:00+09:00",
-      "ended_at": "2027-01-26T21:00:00+09:00",
-      "published_at": "2026-12-11T23:57:24+09:00",
-      "limit": 24,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 14969,
-        "subdomain": "pug",
-        "title": "primeNumber User Group #p_UG",
-        "url": "https://pug.connpass.com/"
-      },
-      "address": "〒141-0021 東京都品川区上大崎３丁目１−１ JR東急目黒ビル 5F",
-      "place": "株式会社primeNumber",
-      "lat": "35.632686400000",
-      "lon": "139.715750800000",
-      "accepted": 18,
-      "waiting": 0,
-      "updated_at": "2026-12-15T11:52:53+09:00"
     },
     {
       "id": 416667,
@@ -3306,7 +3334,7 @@
       "place": "Abema Towers",
       "lat": "35.662470400000",
       "lon": "139.696136800000",
-      "accepted": 177,
+      "accepted": 178,
       "waiting": 10,
       "updated_at": "2026-12-17T17:09:20+09:00"
     },
@@ -3446,7 +3474,7 @@
       "place": "牛込箪笥地域センター",
       "lat": "35.700550400000",
       "lon": "139.734187700000",
-      "accepted": 3,
+      "accepted": 4,
       "waiting": 0,
       "updated_at": "2026-12-25T21:36:48+09:00"
     },
@@ -3581,7 +3609,7 @@
       "place": "パレット柏",
       "lat": "35.860655700000",
       "lon": "139.972226100000",
-      "accepted": 8,
+      "accepted": 9,
       "waiting": 0,
       "updated_at": "2026-12-05T09:01:03+09:00"
     },
@@ -3749,7 +3777,7 @@
       "place": "ベルサール新宿グランド",
       "lat": "35.696037900000",
       "lon": "139.690392400000",
-      "accepted": 359,
+      "accepted": 368,
       "waiting": 0,
       "updated_at": "2026-12-28T09:10:00+09:00"
     },
@@ -3917,7 +3945,7 @@
       "place": "MIDORI.so KICHIJOJI（吉祥寺PARCO 8F）",
       "lat": "35.703665200000",
       "lon": "139.577896600000",
-      "accepted": 14,
+      "accepted": 15,
       "waiting": 0,
       "updated_at": "2026-12-27T01:16:00+09:00"
     },
@@ -3973,7 +4001,7 @@
       "place": "日本マイクロソフト株式会社",
       "lat": "35.626670000000",
       "lon": "139.740374500000",
-      "accepted": 67,
+      "accepted": 68,
       "waiting": 0,
       "updated_at": "2026-12-09T23:07:01+09:00"
     },
@@ -4080,7 +4108,7 @@
       "place": "神田キリスト教会　１階ホール",
       "lat": "35.701910300000",
       "lon": "139.770293000000",
-      "accepted": 0,
+      "accepted": 1,
       "waiting": 0,
       "updated_at": "2026-12-26T12:01:42+09:00"
     },
@@ -4220,7 +4248,7 @@
       "place": "株式会社mov",
       "lat": "35.653863400000",
       "lon": "139.706059800000",
-      "accepted": 4,
+      "accepted": 5,
       "waiting": 0,
       "updated_at": "2026-12-28T12:28:29+09:00"
     },
@@ -4304,7 +4332,7 @@
       "place": "LINEヤフー株式会社",
       "lat": "35.679992600000",
       "lon": "139.737936300000",
-      "accepted": 0,
+      "accepted": 1,
       "waiting": 0,
       "updated_at": "2026-12-25T16:05:54+09:00"
     },
@@ -4388,7 +4416,7 @@
       "place": "NOT A HOTEL SMART HOME LAB（NOTA本社）",
       "lat": "35.652478200000",
       "lon": "139.779335700000",
-      "accepted": 5,
+      "accepted": 6,
       "waiting": 0,
       "updated_at": "2026-12-28T12:02:26+09:00"
     },
@@ -4403,7 +4431,7 @@
       "started_at": "2027-01-22T18:45:00+09:00",
       "ended_at": "2027-01-22T21:00:00+09:00",
       "published_at": "2026-12-22T12:15:10+09:00",
-      "limit": 50,
+      "limit": 70,
       "event_type": "participation",
       "open_status": "preopen",
       "group": {
@@ -4416,17 +4444,17 @@
       "place": "渋谷スクランブルスクエア 21F（SSSセミナールームB）",
       "lat": "35.657910200000",
       "lon": "139.704079600000",
-      "accepted": 50,
-      "waiting": 5,
-      "updated_at": "2026-12-24T13:27:09+09:00"
+      "accepted": 58,
+      "waiting": 0,
+      "updated_at": "2026-12-29T08:15:57+09:00"
     },
     {
       "id": 416551,
       "title": "うちの会社の魅力を聞いてくれ！9社対抗全力プレゼンLT合戦新年会",
       "catch": "スポンサーLTだけじゃ！会社の魅力を語り尽くせてないんだよ！",
-      "description": "<h1>📣 うちの会社の魅力を聞いてくれ！9社対抗全力プレゼンLT合戦新年</h1>\n<p>カンファレンスやイベントにご参加したことのある方なら、誰もが恐らく一度ぐらいは<b>「スポンサーLT」</b>を目にしたことがあると思います。\nスポンサーLTとは、スポンサー料や会場・飲食物の提供などを行うことによって、自社を紹介するための時間をイベント内で頂戴し、自社へのアトラクトを行うことを主な目的として行うものになります。\nしかしそういった場では 、イベント内で行わせていただいている・社の印象を背負うという性質上、プレゼンを行う人間はどうしても <b>「そこそこ真面目なことしか言えない」 というジレンマを抱える</b>ことになります。なかなか捨てることが出来ません、一般的な社会性を…！</p>\n<p>であれば、<b>いっそのこと「社の魅力を伝えるだけのイベントをやる会」をしてしまえば良い</b>のでは？\nということで企画されたのがこちらのイベントになります。\n普段は話しきれていない自社の凄いところ・好きなところ・自慢したいところを存分に各社フリースタイルでLTを行います。</p>\n<p>そして、目指すはご参加・ご視聴いただいた方々に2027年最も就職したい企業と思って頂けることです。</p>\n<h1>📝 LTレギュレーション</h1>\n<ul>\n<li>歌・踊り・その他とにかく自社の魅力を伝えるためにどんなパフォーマンスや道具を使ってもOK</li>\n<li>他社を下げるようなプレゼンはNG</li>\n<li>制限時間は5分。タイムアップ時は強制終了</li>\n</ul>\n<h1>🙋 イベントへのご参加・ご視聴のメリット</h1>\n<ul>\n<li>ご自身にマッチするカルチャーやプロダクトを持っている企業を知る切っ掛けが得られる</li>\n</ul>\n<h2>📺 オンライン配信について</h2>\n<p>YouTube Liveにて配信予定です。アーカイブあり。\n配信URLはイベント申し込み後の参加者向け情報にてお知らせいたします。</p>\n<h1>🏢 参加企業</h1>\n<h2>株式会社Finatext</h2>\n<p>URL: <a href=\"https://finatext.com/\" rel=\"nofollow\">https://finatext.com/</a><br>\n募集要項：<a href=\"https://finatext.com/recruit/positions\" rel=\"nofollow\">https://finatext.com/recruit/positions</a></p>\n<p><img src=\"https://pbs.twimg.com/profile_images/1366386992188071936/p2u_KtfY.jpg\" alt=\"あんど\" width=\"160\"></p>\n<p>スピーカー:  あんど（<a href=\"https://x.com/ampersand_xyz\" rel=\"nofollow\">@ampersand_xyz</a>）</p>\n<p>Finatextの安藤です。現職を非常に素晴らしい環境だと思っており、その魅力について全力でお届けしたいと思っています。2027年最も入りたい企業として選ばれるべく、普段語りきれていない当社の様々な良いところを全力でプレゼンさせていただきます。得意技はクソデカボイスと早口です。よろしくお願い致します。</p>\n<h2>株式会社Helpfeel</h2>\n<p>URL: <a href=\"https://corp.helpfeel.com/\" rel=\"nofollow\">https://corp.helpfeel.com/</a><br>\n募集要項：<a href=\"https://herp.careers/v1/notainc\" rel=\"nofollow\">https://herp.careers/v1/notainc</a></p>\n<p><img src=\"https://media.connpass.com/thumbs/a0/5d/a05d0f475293e36aa7990aae62569ddd.png\" alt=\"yado\" width=\"160\"></p>\n<p>スピーカー: yado（<a href=\"https://x.com/giga_yadoran\" rel=\"nofollow\">@giga_yadoran</a>）</p>\n<p>Helpfeelのやどです。当社はGyazo/Cosense/Helpfeelの3プロダクトを展開しています。プロダクトの魅力・働きやすさ・社内の雰囲気の良さは業界トップクラスだという自負を持っています。「うちの会社をぜひみんなに知って欲しい～！」という気持ちでイベントの参加を表明しました。対戦よろしくお願いします。</p>\n<h2>ヘンリー</h2>\n<p>URL: <a href=\"https://henry.jp/\" rel=\"nofollow\">https://henry.jp/</a><br>\n募集要項：<a href=\"https://jobs.henry.jp/\" rel=\"nofollow\">https://jobs.henry.jp/</a></p>\n<p><img src=\"https://tak-ter.github.io/about/icon.jpg\" alt=\"てらうちたかし\" width=\"160\"></p>\n<p>スピーカー: てらうちたかし（<a href=\"https://x.com/takter\" rel=\"nofollow\">@takter</a>）</p>\n<p>ヘンリーの寺内です。「理想駆動で社会課題を解決する」をかかげ、病院向けのクラウドネイティブ電子カルテ「Henry」をつくっています。AIドリブンな開発体制で、この秋からは300床以上の病院にも提供を始めました。医療×SaaS×AIのど真ん中で、病院の現場とプロダクトを一緒に変えていくヘンリーの魅力を、全力でプレゼンします！<br>\n対戦よろしくお願いします！</p>\n<h2>W3C</h2>\n<p>URL: <a href=\"https://www.w3.org/ja/\" rel=\"nofollow\">https://www.w3.org/ja/</a></p>\n<p><img src=\"https://www.w3.org/thumbnails/100/avatar-images/7d0vgflih6888ookgkwgcwkkc4s0gws.webp\" alt=\"Maki Sekimoto\" width=\"160\"></p>\n<p>スピーカー: Maki Sekimoto</p>\n<p>W3CのMakiです。皆様が当日熱く語ってくださるであろう技術の数々を、世界中のエキスパートが集まる場で提案・議論をすることができます。<br>\n日本ではまだイマイチ馴染みの深くない「標準化」の世界を知っていただけたら幸いです。対よろです！</p>\n<h2>アトミックソフトウェア</h2>\n<p>URL: <a href=\"https://atomic-software.co.jp/\" rel=\"nofollow\">https://atomic-software.co.jp/</a><br>\n募集要項：<a href=\"https://hrmos.co/pages/atomicsoftware/jobs/2197176139647000638\" rel=\"nofollow\">https://hrmos.co/pages/atomicsoftware/jobs/2197176139647000638</a></p>\n<p><img src=\"https://i.gyazo.com/bb5ee9ab482b83ad45d4b7df7563a414.jpg\" alt=\"長江佳亮\" width=\"160\"></p>\n<p>スピーカー: 長江佳亮（<a href=\"https://x.com/kkun_22\" rel=\"nofollow\">@kkun_22</a>）</p>\n<p>アトミックソフトウェアの長江です。特定の産業に特化したオールインワンのソフトウェアを、複数の産業に展開している会社です。現在は、クリニック向けの「medicalforce」と警備業向けの「警備フォース」を提供しています。<br>\nまた、今後の新しいプロダクトでも使えるよう、共通モジュール化も進めています。ドメインにも、共通化を見越した設計にも、がっつり深く潜れる環境です。<br>\n淡々としているように見えるかもしれませんが、内に秘めた熱は誰にも負けません。今日は全力で語ります。<br>\n対戦よろしくお願いいたします！</p>\n<h2>株式会社アトラエ</h2>\n<p>URL: <a href=\"https://atrae.co.jp/\" rel=\"nofollow\">https://atrae.co.jp/</a><br>\n募集要項：<a href=\"https://open.talentio.com/r/1/c/atrae/homes/4050?job_titles=6961\" rel=\"nofollow\">https://open.talentio.com/r/1/c/atrae/homes/4050?job_titles=6961</a></p>\n<p><img src=\"https://pbs.twimg.com/profile_images/2034425069779439616/217TD73X_400x400.jpg\" alt=\"kanappy\" width=\"160\"></p>\n<p>スピーカー: kanappy（<a href=\"https://x.com/ishikana_wevo\" rel=\"nofollow\">@ishikana_wevo</a>）</p>\n<p>アトラエのkanappyです。Greenをはじめ、テクノロジーで人の可能性を拡げるPeopleTech事業を展開しています。面白いチャレンジをたくさんしているのでもっと知ってほしい〜と名乗りを上げました。Wevoxをつくっている会社なので、まずは会場のエンゲージメントを上げます！ 特技はいろんなところに飛び込む力です。よろしくお願いします！</p>\n<h2>サイバーセキュリティクラウド</h2>\n<p>URL: <a href=\"https://www.cscloud.co.jp/\" rel=\"nofollow\">https://www.cscloud.co.jp/</a><br>\n募集要項：<a href=\"https://www.cscloud.co.jp/recruit/\" rel=\"nofollow\">https://www.cscloud.co.jp/recruit/</a></p>\n<p><img src=\"https://media.connpass.com/thumbs/94/91/949135e3a9895d7bf1efbbbad7bb7777.png\" alt=\"さりー\" width=\"160\"></p>\n<p>スピーカー: さりー（X：<a href=\"https://x.com/sallymarumaru\" rel=\"nofollow\">@sallymarumaru</a>）</p>\n<p>サイバーセキュリティクラウド さりーです。人生をエンタメで生きてきた非IT人間が、4月、最も堅実で難解なセキュリティ業界に飛び込みました。孤軍奮闘するかと思いきや、意外にもハートフルな環境でのびのび働いています。そんな弊社のいいところを、記録ではなく記憶に残る形で発表します。<br>\nただ、緊張しいです。当日2分間固まって片言になり、「これは現代アートのパフォーマンスなのか」と皆さまを混乱させないよう、練習に励みます。温かい目で見守っていただけると幸いです。</p>\n<h2>スリーシェイク</h2>\n<p>URL: <a href=\"https://3-shake.com/\" rel=\"nofollow\">https://3-shake.com/</a><br>\n募集要項：<a href=\"https://jobs-3-shake.com/\" rel=\"nofollow\">https://jobs-3-shake.com/</a></p>\n<p><img src=\"https://pbs.twimg.com/profile_images/1330082183021735936/CRJvFOD-_400x400.jpg\" alt=\"bells17\" width=\"160\"></p>\n<p>スピーカー: bells17（X: <a href=\"https://x.com/bells17\" rel=\"nofollow\">@bells17</a>）</p>\n<p>スリーシェイクのbells17です。<br>\n当社は色んなクライアント企業の環境でSRE支援を始めとした支援に取り組めるので、色んな会社さんの環境を見て学びながら成長できる環境です。ブログや登壇、OSS活動からカンファレンスコミュニティの実行委員などのコミュニティ活動まで幅広く取り組んでいるメンバーが在籍していて結構面白い環境じゃないかと思います。<br>\nイベント当日は、そんな当社について詳しく紹介できればありがたいです。</p>\n<h2>株式会社IDOM CaaS Technology</h2>\n<p>URL: <a href=\"https://idomcaastechnology.co.jp/\" rel=\"nofollow\">https://idomcaastechnology.co.jp/</a><br>\n募集要項：<a href=\"https://idomcaastechnology.co.jp/career\" rel=\"nofollow\">https://idomcaastechnology.co.jp/career</a></p>\n<p><img src=\"https://media.connpass.com/thumbs/52/ff/52ffc385c8026f870a87bd038a15b77f.png\" alt=\"negic\" width=\"160\"></p>\n<p>スピーカー: <a href=\"https://x.com/negic\" rel=\"nofollow\">@negic</a></p>\n<p>ICTのnegicです。\n発表時間は5分ですか。その時間で「ICTって何の会社？」に終止符を打ちます！！！</p>\n<h1>⏰ 予定スケジュール</h1>\n<p>当日の都合により変更になる場合があります</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">時間</th>\n<th style=\"text-align: left;\">イベント内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">18:30</td>\n<td style=\"text-align: left;\">イベント開始（18:00から開場）</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:10</td>\n<td style=\"text-align: left;\">会場説明・乾杯🍻</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:15</td>\n<td style=\"text-align: left;\">LT1</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:20</td>\n<td style=\"text-align: left;\">LT2</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:25</td>\n<td style=\"text-align: left;\">LT3</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:30</td>\n<td style=\"text-align: left;\">5分休憩</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:35</td>\n<td style=\"text-align: left;\">LT4</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:40</td>\n<td style=\"text-align: left;\">LT5</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:45</td>\n<td style=\"text-align: left;\">LT6</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:50</td>\n<td style=\"text-align: left;\">5分休憩</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:55</td>\n<td style=\"text-align: left;\">LT7</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:00</td>\n<td style=\"text-align: left;\">LT8</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:05</td>\n<td style=\"text-align: left;\">LT9</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:10</td>\n<td style=\"text-align: left;\">交流時間開始</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">20:00</td>\n<td style=\"text-align: left;\">イベント閉会</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">21:00</td>\n<td style=\"text-align: left;\">完全撤収</td>\n</tr>\n</tbody>\n</table>\n<h1>🗾 会場</h1>\n<p>株式会社Finatextホールディングス イベントスペース<br>\n〒102-0073 東京都千代田区九段北1丁目8番10号 住友不動産九段ビル9階</p>\n<h1>🚨 注意事項</h1>\n<h2>感染症予防による会場ご参加の見合わせ</h2>\n<ul>\n<li>コロナウイルスおよびインフルエンザなど感染症の予防のため、当日体調が優れない・発熱や諸症状がある場合につきましては会場参加をお見合わせくださいますようお願いたします</li>\n<li>国や東京都の考え方に準じ、マスクの着脱については個人の主体的な判断を尊重します</li>\n</ul>\n<h2>ハラスメント行為の禁止</h2>\n<p>ハラスメントとは、人種、宗教、性別、性的指向、年齢、障害、その他の保護された属性に基づく不適切な言動を指します。\nこれには、口頭、書面、電子メール、ソーシャルメディア等での侮辱、嫌がらせ、脅迫、差別的なコメントが含まれます。</p>\n<p>以下に定める内容が行われた、および運営の判断によりハラスメント行為が行われたと判断した場合は即座に退出いただきます</p>\n<ul>\n<li>人種、性別、宗教、障害、性的指向に基づく侮辱や差別。</li>\n<li>差別的な冗談やコメント。</li>\n<li>ステレオタイプに基づいた発言。</li>\n<li>脅迫的な言葉遣い。</li>\n<li>罵倒や侮辱。</li>\n<li>叫び声や攻撃的な言葉遣い。</li>\n<li>オンライン上での誹謗中傷。</li>\n<li>ストーキング行為。</li>\n<li>以上のような行為を推奨したり、擁護したりすること</li>\n<li>上記以外の事項であっても、参加者が不快、不安に感じる発言や行動は運営によりハラスメントとみなします。</li>\n</ul>\n<p>会場における行動につきましては株式会社Finatextホールディングス行動規範をあわせてご参照ください\n<a href=\"https://zenn.dev/finatext/articles/code-of-conduct\" rel=\"nofollow\">https://zenn.dev/finatext/articles/code-of-conduct</a></p>\n<h1>プライバシーポリシー</h1>\n<p>本イベントへのお申し込みをもって、以下の各社のプライバシーポリシーに同意いただいたものとみなします。</p>\n<ul>\n<li><a href=\"https://finatext.com/privacy/\" rel=\"nofollow\">株式会社Finatextホールディングス プライバシーポリシー</a></li>\n<li><a href=\"https://corp.helpfeel.com/ja/privacy\" rel=\"nofollow\">株式会社Helpfeel プライバシーポリシー</a></li>\n<li><a href=\"https://henry.jp/privacy-policy\" rel=\"nofollow\">ヘンリー プライバシーポリシー</a></li>\n<li><a href=\"https://www.w3.org/ja/mission/privacy/\" rel=\"nofollow\">W3C プライバシーポリシー</a></li>\n<li><a href=\"https://atomic-software.co.jp/privacy-policy/\" rel=\"nofollow\">アトミックソフトウェア プライバシーポリシー</a></li>\n<li><a href=\"https://atrae.co.jp/privacy_policy/\" rel=\"nofollow\">株式会社アトラエ プライバシーポリシー</a></li>\n<li><a href=\"https://www.cscloud.co.jp/privacy/\" rel=\"nofollow\">サイバーセキュリティクラウド プライバシーポリシー</a></li>\n<li><a href=\"https://3-shake.com/privacypolicy/\" rel=\"nofollow\">スリーシェイク プライバシーポリシー</a></li>\n<li><a href=\"https://norel.jp/privacy\" rel=\"nofollow\">株式会社IDOM CaaS Technology プライバシーポリシー</a></li>\n</ul>",
+      "description": "<h1>📣 うちの会社の魅力を聞いてくれ！9社対抗全力プレゼンLT合戦新年</h1>\n<p>カンファレンスやイベントにご参加したことのある方なら、誰もが恐らく一度ぐらいは<b>「スポンサーLT」</b>を目にしたことがあると思います。\nスポンサーLTとは、スポンサー料や会場・飲食物の提供などを行うことによって、自社を紹介するための時間をイベント内で頂戴し、自社へのアトラクトを行うことを主な目的として行うものになります。\nしかしそういった場では 、イベント内で行わせていただいている・社の印象を背負うという性質上、プレゼンを行う人間はどうしても <b>「そこそこ真面目なことしか言えない」 というジレンマを抱える</b>ことになります。なかなか捨てることが出来ません、一般的な社会性を…！</p>\n<p>であれば、<b>いっそのこと「社の魅力を伝えるだけのイベントをやる会」をしてしまえば良い</b>のでは？\nということで企画されたのがこちらのイベントになります。\n普段は話しきれていない自社の凄いところ・好きなところ・自慢したいところを存分に各社フリースタイルでLTを行います。</p>\n<p>そして、目指すはご参加・ご視聴いただいた方々に2027年最も就職したい企業と思って頂けることです。</p>\n<h1>📝 LTレギュレーション</h1>\n<ul>\n<li>歌・踊り・その他とにかく自社の魅力を伝えるためにどんなパフォーマンスや道具を使ってもOK</li>\n<li>他社を下げるようなプレゼンはNG</li>\n<li>制限時間は5分。タイムアップ時は強制終了</li>\n</ul>\n<h1>🙋 イベントへのご参加・ご視聴のメリット</h1>\n<ul>\n<li>ご自身にマッチするカルチャーやプロダクトを持っている企業を知る切っ掛けが得られる</li>\n</ul>\n<h2>📺 オンライン配信について</h2>\n<p>YouTube Liveにて配信予定です。アーカイブあり。\n配信URLはイベント申し込み後の参加者向け情報にてお知らせいたします。</p>\n<h1>🏢 参加企業</h1>\n<h2>株式会社Finatext</h2>\n<p>URL: <a href=\"https://finatext.com/\" rel=\"nofollow\">https://finatext.com/</a><br>\n募集要項：<a href=\"https://finatext.com/recruit/positions\" rel=\"nofollow\">https://finatext.com/recruit/positions</a></p>\n<p><img src=\"https://pbs.twimg.com/profile_images/1366386992188071936/p2u_KtfY.jpg\" alt=\"あんど\" width=\"160\"></p>\n<p>スピーカー:  あんど（<a href=\"https://x.com/ampersand_xyz\" rel=\"nofollow\">@ampersand_xyz</a>）</p>\n<p>Finatextの安藤です。現職を非常に素晴らしい環境だと思っており、その魅力について全力でお届けしたいと思っています。2027年最も入りたい企業として選ばれるべく、普段語りきれていない当社の様々な良いところを全力でプレゼンさせていただきます。得意技はクソデカボイスと早口です。よろしくお願い致します。</p>\n<h2>株式会社Helpfeel</h2>\n<p>URL: <a href=\"https://corp.helpfeel.com/\" rel=\"nofollow\">https://corp.helpfeel.com/</a><br>\n募集要項：<a href=\"https://herp.careers/v1/notainc\" rel=\"nofollow\">https://herp.careers/v1/notainc</a></p>\n<p><img src=\"https://media.connpass.com/thumbs/a0/5d/a05d0f475293e36aa7990aae62569ddd.png\" alt=\"yado\" width=\"160\"></p>\n<p>スピーカー: yado（<a href=\"https://x.com/giga_yadoran\" rel=\"nofollow\">@giga_yadoran</a>）</p>\n<p>Helpfeelのやどです。当社はGyazo/Cosense/Helpfeelの3プロダクトを展開しています。プロダクトの魅力・働きやすさ・社内の雰囲気の良さは業界トップクラスだという自負を持っています。「うちの会社をぜひみんなに知って欲しい～！」という気持ちでイベントの参加を表明しました。対戦よろしくお願いします。</p>\n<h2>ヘンリー</h2>\n<p>URL: <a href=\"https://henry.jp/\" rel=\"nofollow\">https://henry.jp/</a><br>\n募集要項：<a href=\"https://jobs.henry.jp/\" rel=\"nofollow\">https://jobs.henry.jp/</a></p>\n<p><img src=\"https://tak-ter.github.io/about/icon.jpg\" alt=\"てらうちたかし\" width=\"160\"></p>\n<p>スピーカー: てらうちたかし（<a href=\"https://x.com/takter\" rel=\"nofollow\">@takter</a>）</p>\n<p>ヘンリーの寺内です。「理想駆動で社会課題を解決する」をかかげ、病院向けのクラウドネイティブ電子カルテ「Henry」をつくっています。AIドリブンな開発体制で、この秋からは300床以上の病院にも提供を始めました。医療×SaaS×AIのど真ん中で、病院の現場とプロダクトを一緒に変えていくヘンリーの魅力を、全力でプレゼンします！<br>\n対戦よろしくお願いします！</p>\n<h2>W3C</h2>\n<p>URL: <a href=\"https://www.w3.org/ja/\" rel=\"nofollow\">https://www.w3.org/ja/</a></p>\n<p><img src=\"https://www.w3.org/thumbnails/100/avatar-images/7d0vgflih6888ookgkwgcwkkc4s0gws.webp\" alt=\"Maki Sekimoto\" width=\"160\"></p>\n<p>スピーカー: Maki Sekimoto</p>\n<p>W3CのMakiです。皆様が当日熱く語ってくださるであろう技術の数々を、世界中のエキスパートが集まる場で提案・議論をすることができます。<br>\n日本ではまだイマイチ馴染みの深くない「標準化」の世界を知っていただけたら幸いです。対よろです！</p>\n<h2>アトミックソフトウェア</h2>\n<p>URL: <a href=\"https://atomic-software.co.jp/\" rel=\"nofollow\">https://atomic-software.co.jp/</a><br>\n募集要項：<a href=\"https://hrmos.co/pages/atomicsoftware/jobs/2197176139647000638\" rel=\"nofollow\">https://hrmos.co/pages/atomicsoftware/jobs/2197176139647000638</a></p>\n<p><img src=\"https://i.gyazo.com/bb5ee9ab482b83ad45d4b7df7563a414.jpg\" alt=\"長江佳亮\" width=\"160\"></p>\n<p>スピーカー: 長江佳亮（<a href=\"https://x.com/kkun_22\" rel=\"nofollow\">@kkun_22</a>）</p>\n<p>アトミックソフトウェアの長江です。特定の産業に特化したオールインワンのソフトウェアを、複数の産業に展開している会社です。現在は、クリニック向けの「medicalforce」と警備業向けの「警備フォース」を提供しています。<br>\nまた、今後の新しいプロダクトでも使えるよう、共通モジュール化も進めています。ドメインにも、共通化を見越した設計にも、がっつり深く潜れる環境です。<br>\n淡々としているように見えるかもしれませんが、内に秘めた熱は誰にも負けません。今日は全力で語ります。<br>\n対戦よろしくお願いいたします！</p>\n<h2>株式会社アトラエ</h2>\n<p>URL: <a href=\"https://atrae.co.jp/\" rel=\"nofollow\">https://atrae.co.jp/</a><br>\n募集要項：<a href=\"https://open.talentio.com/r/1/c/atrae/homes/4050?job_titles=6961\" rel=\"nofollow\">https://open.talentio.com/r/1/c/atrae/homes/4050?job_titles=6961</a></p>\n<p><img src=\"https://pbs.twimg.com/profile_images/2034425069779439616/217TD73X_400x400.jpg\" alt=\"kanappy\" width=\"160\"></p>\n<p>スピーカー: kanappy（<a href=\"https://x.com/ishikana_wevo\" rel=\"nofollow\">@ishikana_wevo</a>）</p>\n<p>アトラエのkanappyです。Greenをはじめ、テクノロジーで人の可能性を拡げるPeopleTech事業を展開しています。面白いチャレンジをたくさんしているのでもっと知ってほしい〜と名乗りを上げました。Wevoxをつくっている会社なので、まずは会場のエンゲージメントを上げます！ 特技はいろんなところに飛び込む力です。よろしくお願いします！</p>\n<h2>サイバーセキュリティクラウド</h2>\n<p>URL: <a href=\"https://www.cscloud.co.jp/\" rel=\"nofollow\">https://www.cscloud.co.jp/</a><br>\n募集要項：<a href=\"https://www.cscloud.co.jp/recruit/\" rel=\"nofollow\">https://www.cscloud.co.jp/recruit/</a></p>\n<p><img src=\"https://media.connpass.com/thumbs/94/91/949135e3a9895d7bf1efbbbad7bb7777.png\" alt=\"さりー\" width=\"160\"></p>\n<p>スピーカー: さりー（X：<a href=\"https://x.com/sallymarumaru\" rel=\"nofollow\">@sallymarumaru</a>）</p>\n<p>サイバーセキュリティクラウド さりーです。人生をエンタメで生きてきた非IT人間が、4月、最も堅実で難解なセキュリティ業界に飛び込みました。孤軍奮闘するかと思いきや、意外にもハートフルな環境でのびのび働いています。そんな弊社のいいところを、記録ではなく記憶に残る形で発表します。<br>\nただ、緊張しいです。当日2分間固まって片言になり、「これは現代アートのパフォーマンスなのか」と皆さまを混乱させないよう、練習に励みます。温かい目で見守っていただけると幸いです。</p>\n<h2>スリーシェイク</h2>\n<p>URL: <a href=\"https://3-shake.com/\" rel=\"nofollow\">https://3-shake.com/</a><br>\n募集要項：<a href=\"https://jobs-3-shake.com/\" rel=\"nofollow\">https://jobs-3-shake.com/</a></p>\n<p><img src=\"https://pbs.twimg.com/profile_images/1330082183021735936/CRJvFOD-_400x400.jpg\" alt=\"bells17\" width=\"160\"></p>\n<p>スピーカー: bells17（X: <a href=\"https://x.com/bells17\" rel=\"nofollow\">@bells17</a>）</p>\n<p>スリーシェイクのbells17です。<br>\n当社は色んなクライアント企業の環境でSRE支援を始めとした支援に取り組めるので、色んな会社さんの環境を見て学びながら成長できる環境です。ブログや登壇、OSS活動からカンファレンスコミュニティの実行委員などのコミュニティ活動まで幅広く取り組んでいるメンバーが在籍していて結構面白い環境じゃないかと思います。<br>\nイベント当日は、そんな当社について詳しく紹介できればありがたいです。</p>\n<h2>株式会社ICT Mobility Tech</h2>\n<p>URL: <a href=\"https://ict.inc/\" rel=\"nofollow\">https://ict.inc/</a> <br>\n募集要項：<a href=\"https://ict.inc/career\" rel=\"nofollow\">https://ict.inc/career</a></p>\n<p><img src=\"https://media.connpass.com/thumbs/52/ff/52ffc385c8026f870a87bd038a15b77f.png\" alt=\"negic\" width=\"160\"></p>\n<p>スピーカー: <a href=\"https://x.com/negic\" rel=\"nofollow\">@negic</a></p>\n<p>ICTのnegicです。\n発表時間は5分ですか。その時間で「ICTって何の会社？」に終止符を打ちます！！！</p>\n<h1>⏰ 予定スケジュール</h1>\n<p>当日の都合により変更になる場合があります</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">時間</th>\n<th style=\"text-align: left;\">イベント内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">18:30</td>\n<td style=\"text-align: left;\">イベント開始（18:00から開場）</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:10</td>\n<td style=\"text-align: left;\">会場説明・乾杯🍻</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:15</td>\n<td style=\"text-align: left;\">LT1</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:20</td>\n<td style=\"text-align: left;\">LT2</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:25</td>\n<td style=\"text-align: left;\">LT3</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:30</td>\n<td style=\"text-align: left;\">5分休憩</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:35</td>\n<td style=\"text-align: left;\">LT4</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:40</td>\n<td style=\"text-align: left;\">LT5</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:45</td>\n<td style=\"text-align: left;\">LT6</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:50</td>\n<td style=\"text-align: left;\">5分休憩</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:55</td>\n<td style=\"text-align: left;\">LT7</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:00</td>\n<td style=\"text-align: left;\">LT8</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:05</td>\n<td style=\"text-align: left;\">LT9</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:10</td>\n<td style=\"text-align: left;\">交流時間開始</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">20:00</td>\n<td style=\"text-align: left;\">イベント閉会</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">21:00</td>\n<td style=\"text-align: left;\">完全撤収</td>\n</tr>\n</tbody>\n</table>\n<h1>🗾 会場</h1>\n<p>株式会社Finatextホールディングス イベントスペース<br>\n〒102-0073 東京都千代田区九段北1丁目8番10号 住友不動産九段ビル9階</p>\n<h1>🚨 注意事項</h1>\n<h2>感染症予防による会場ご参加の見合わせ</h2>\n<ul>\n<li>コロナウイルスおよびインフルエンザなど感染症の予防のため、当日体調が優れない・発熱や諸症状がある場合につきましては会場参加をお見合わせくださいますようお願いたします</li>\n<li>国や東京都の考え方に準じ、マスクの着脱については個人の主体的な判断を尊重します</li>\n</ul>\n<h2>ハラスメント行為の禁止</h2>\n<p>ハラスメントとは、人種、宗教、性別、性的指向、年齢、障害、その他の保護された属性に基づく不適切な言動を指します。\nこれには、口頭、書面、電子メール、ソーシャルメディア等での侮辱、嫌がらせ、脅迫、差別的なコメントが含まれます。</p>\n<p>以下に定める内容が行われた、および運営の判断によりハラスメント行為が行われたと判断した場合は即座に退出いただきます</p>\n<ul>\n<li>人種、性別、宗教、障害、性的指向に基づく侮辱や差別。</li>\n<li>差別的な冗談やコメント。</li>\n<li>ステレオタイプに基づいた発言。</li>\n<li>脅迫的な言葉遣い。</li>\n<li>罵倒や侮辱。</li>\n<li>叫び声や攻撃的な言葉遣い。</li>\n<li>オンライン上での誹謗中傷。</li>\n<li>ストーキング行為。</li>\n<li>以上のような行為を推奨したり、擁護したりすること</li>\n<li>上記以外の事項であっても、参加者が不快、不安に感じる発言や行動は運営によりハラスメントとみなします。</li>\n</ul>\n<p>会場における行動につきましては株式会社Finatextホールディングス行動規範をあわせてご参照ください\n<a href=\"https://zenn.dev/finatext/articles/code-of-conduct\" rel=\"nofollow\">https://zenn.dev/finatext/articles/code-of-conduct</a></p>\n<h1>プライバシーポリシー</h1>\n<p>本イベントへのお申し込みをもって、以下の各社のプライバシーポリシーに同意いただいたものとみなします。</p>\n<ul>\n<li><a href=\"https://finatext.com/privacy/\" rel=\"nofollow\">株式会社Finatextホールディングス プライバシーポリシー</a></li>\n<li><a href=\"https://corp.helpfeel.com/ja/privacy\" rel=\"nofollow\">株式会社Helpfeel プライバシーポリシー</a></li>\n<li><a href=\"https://henry.jp/privacy-policy\" rel=\"nofollow\">ヘンリー プライバシーポリシー</a></li>\n<li><a href=\"https://www.w3.org/ja/mission/privacy/\" rel=\"nofollow\">W3C プライバシーポリシー</a></li>\n<li><a href=\"https://atomic-software.co.jp/privacy-policy/\" rel=\"nofollow\">アトミックソフトウェア プライバシーポリシー</a></li>\n<li><a href=\"https://atrae.co.jp/privacy_policy/\" rel=\"nofollow\">株式会社アトラエ プライバシーポリシー</a></li>\n<li><a href=\"https://www.cscloud.co.jp/privacy/\" rel=\"nofollow\">サイバーセキュリティクラウド プライバシーポリシー</a></li>\n<li><a href=\"https://3-shake.com/privacypolicy/\" rel=\"nofollow\">スリーシェイク プライバシーポリシー</a></li>\n<li><a href=\"https://norel.jp/privacy\" rel=\"nofollow\">株式会社IDOM CaaS Technology プライバシーポリシー</a></li>\n</ul>",
       "url": "https://finatext.connpass.com/event/416551/",
-      "image_url": "https://media.connpass.com/thumbs/97/4c/974cc4f4cd4ae35765efcd147df2fc1b.png",
+      "image_url": "https://media.connpass.com/thumbs/49/a6/49a6109dcdb3989e43d8ace6cbed06d1.png",
       "hash_tag": "会社の魅力LT会",
       "started_at": "2027-01-22T18:30:00+09:00",
       "ended_at": "2027-01-22T21:00:00+09:00",
@@ -4446,7 +4474,7 @@
       "lon": "139.751691600000",
       "accepted": 33,
       "waiting": 0,
-      "updated_at": "2026-12-22T20:09:57+09:00"
+      "updated_at": "2026-12-29T10:16:19+09:00"
     },
     {
       "id": 414977,
@@ -4579,7 +4607,7 @@
       "place": "ウェルスナビ株式会社",
       "lat": "35.622634800000",
       "lon": "139.722041300000",
-      "accepted": 9,
+      "accepted": 10,
       "waiting": 0,
       "updated_at": "2026-12-22T17:04:56+09:00"
     },
@@ -4607,7 +4635,7 @@
       "place": "マネーフォワード本社ビル",
       "lat": "35.644878200000",
       "lon": "139.748996200000",
-      "accepted": 22,
+      "accepted": 23,
       "waiting": 0,
       "updated_at": "2026-12-17T15:45:28+09:00"
     },
@@ -4640,34 +4668,6 @@
       "updated_at": "2026-12-16T18:26:56+09:00"
     },
     {
-      "id": 416504,
-      "title": "AIとMCPの組織展開で気をつけるべきこととは？ セキュリティやID、ガバナンスを考える",
-      "catch": "第4回 Japan MCP Business Community（JMBC）",
-      "description": "<h2>AIとMCPを組織に広げる前に、決めておくべきこと</h2>\n<p>MCP（Model Context Protocol）で、AI エージェントから社内外のシステムを使えるようになりました。試すのは簡単です。でも、<strong>組織に広げようとした瞬間に、別の問いが出てきます</strong>。</p>\n<ul>\n<li>社員が勝手につないだ MCP サーバーを、誰がどう把握するのか</li>\n<li>AI エージェントには、<strong>誰として</strong>、<strong>どこまで</strong>の権限を渡すのか</li>\n<li>人の操作と AI の操作を、ログで区別できるのか</li>\n<li>使い放題になったトークンのコストを、どう抑えるのか</li>\n</ul>\n<p>JMBC のアンケートでも「セキュリティ・ガバナンス・権限管理」は第1回から毎回上位のテーマでした。第4回は、この問いに正面から向き合います。</p>\n<p>最初のセッションで、MCP のつなぎ方（ベンダー提供・自社開発・まとめて提供するサービス）と、どの方式でも問われるセキュリティの項目を製品に寄らずに整理します。そのうえで、方式をまたいで統制をかける新しい層として、ゲートウェイで経路を統制する <strong>Postman の川崎さん</strong>、ID で認可を統制する <strong>Okta の池原さん</strong>のお二人に、それぞれの層で何ができるのかを語っていただきます。最後の Q&amp;A では、登壇者3名で「どこで何を止めるのか」を掘り下げます。</p>\n<hr>\n<h2>こんな方に来てほしい</h2>\n<ul>\n<li>社内で MCP / AI エージェントの利用を広げようとしている、情報システム部門・DX 推進担当の方</li>\n<li>ベンダー提供の MCP サーバーを使うか、自社で作るか、サービスを使うか、つなぎ方を検討している方</li>\n<li>「野良MCP」「シャドーAI」をどう把握・統制すればよいか悩んでいる方</li>\n<li>AI エージェントの権限設計・認証認可・監査ログの考え方を知りたい方</li>\n<li>AI ゲートウェイ / MCP ゲートウェイの導入を検討している方</li>\n<li>SaaS・社内システムの提供側として、企業の統制要件にどう応えるかを考えたい方</li>\n</ul>\n<p>※ プロトコルやトークンの細部よりも、<strong>「組織として何を決め、どこで統制するか」</strong>にフォーカスした内容です。</p>\n<hr>\n<h2>タイムライン</h2>\n<table>\n<thead>\n<tr>\n<th>時刻</th>\n<th>内容</th>\n<th>登壇者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:30</td>\n<td>開場・受付</td>\n<td>—</td>\n</tr>\n<tr>\n<td>19:00</td>\n<td>オープニング（JMBC のご紹介・第3回の振り返り）</td>\n<td>杉本 和也（5分）</td>\n</tr>\n<tr>\n<td>19:05</td>\n<td>スポンサーLT ①：サイボウズ株式会社</td>\n<td>（5分）</td>\n</tr>\n<tr>\n<td>19:10</td>\n<td>スポンサーLT ②：CData Software Japan 合同会社</td>\n<td>（5分）</td>\n</tr>\n<tr>\n<td>19:15</td>\n<td>セッション①：MCPを組織でどうつなぐ？ 3つの接続方式と、統制の新しい層</td>\n<td>JMBC 主催／杉本 和也（20分）</td>\n</tr>\n<tr>\n<td>19:35</td>\n<td>セッション②：AIエージェント時代のガバナンス設計 ― MCPゲートウェイの役割と進化</td>\n<td>Postman株式会社／川崎 庸市（25分）</td>\n</tr>\n<tr>\n<td>20:00</td>\n<td>セッション③：MCPの認可をエンタープライズIdPで統制する: Enterprise-Managed Authorizationの仕組みと現在地</td>\n<td>Okta Japan株式会社／池原 大然（25分）</td>\n</tr>\n<tr>\n<td>20:25</td>\n<td>Q&amp;A タイム</td>\n<td>登壇3名（20分）</td>\n</tr>\n<tr>\n<td>20:45</td>\n<td>懇親会・交流タイム（現地参加者のみ）</td>\n<td>—（〜21:30）</td>\n</tr>\n</tbody>\n</table>\n<p>※ 内容・時間・セッションタイトルは変更になる場合があります。</p>\n<hr>\n<h2>登壇者・セッション</h2>\n<h3>セッション①：MCPを組織でどうつなぐ？ 3つの接続方式と、統制の新しい層</h3>\n<p>組織で MCP を使うとき、つなぎ方は大きく3つあります。SaaS ベンダーが提供する MCP サーバーを使う、自社で作る、接続をまとめて提供するサービスを使う。どれを選んでも、認証・認可、権限の粒度、野良サーバー、監査といったセキュリティの問いは残り、方式が混在するほど「誰が担保するのか」がばらばらになります。本セッションでは、接続方式とセキュリティの評価項目を製品に寄らずに整理したうえで、方式をまたいで統制をかける新しい層として登場した「MCP ゲートウェイ」と「企業管理の認可（Enterprise-Managed Authorization）」を紹介し、続く2つのセッションへの地図とします。</p>\n<p><img alt=\"杉本 和也\" src=\"https://raw.githubusercontent.com/sugimomoto/JMBC_Assets/main/jmbc-03/sugimoto.jpg\" width=\"150\"></p>\n<p><strong>杉本 和也（Japan MCP Business Community 主催）</strong></p>\n<p>Microsoft 製品関連の SIer でエンジニア・プリセールスを経験後、CData Software Japan にジョインし、リードエンジニア／エバンジェリストとして活動。API・MCP を専門領域とし、200種類以上の API の検証・調査を実施。2026年に JMBC を立ち上げ、主催している。</p>\n<ul>\n<li>X: @sugimomoto</li>\n</ul>\n<hr>\n<h3>セッション②：AIエージェント時代のガバナンス設計 ― MCPゲートウェイの役割と進化</h3>\n<p>AIエージェントの普及に伴い、従来のAPIを中心としたガバナンスは、LLMやMCPを含む、より広範なガバナンスへと進化しています。特にMCPの組織的な活用においては、接続先の管理、ツールの実行制御、権限管理、監査など、新たな統制の仕組みが求められます。</p>\n<p>本セッションでは、AIエージェント時代におけるガバナンスの変化を整理したうえで、MCPガバナンスで考慮すべき事項と、その実現手段としてのMCPゲートウェイの役割を解説します。さらに、その具体的な実現例としてPostman Fabric Gatewayも紹介します。</p>\n<p><img alt=\"川崎 庸市\" src=\"https://raw.githubusercontent.com/sugimomoto/JMBC_Assets/main/jmbc-04/kawasaki.jpg\" width=\"150\"></p>\n<p><strong>川崎 庸市（Postman株式会社）</strong><br>\nテクノロジー・エバンジェリスト</p>\n<p>外資系クラウドベンダー、国内EC事業会社などを経て、現職。現在は、同社製品の導入支援、教育・普及に取り組む。また、SaaSスタートアップの技術顧問も務める。共著書に「APIファースト Postmanで学ぶ効率的かつ柔軟な開発アプローチ」(翔泳社)などがある。</p>\n<ul>\n<li>X: @yokawasa</li>\n<li>LinkedIn: @yokawasa</li>\n</ul>\n<hr>\n<h3>セッション③：MCPの認可をエンタープライズIdPで統制する: Enterprise-Managed Authorizationの仕組みと現在地</h3>\n<p>AIから外部のデータやツールに接続するためのオープン規格としてMCP（Model Context Protocol）が広く使われるようになり、業務での利用やSaaSへの組み込みも進んでいます。</p>\n<p>一方、企業でMCPを使おうとすると、認可まわりでいくつかの課題が出てきます。ユーザーは接続先のMCPサーバーごとにアクセス許可（同意画面）を求められ、IT管理者は社員が個別に判断して行う連携を統制しにくい、といったものです。</p>\n<p>このセッションでは、こういった課題を整理した上で、MCPの公式拡張として仕様が公開された「Enterprise-Managed Authorization（EMA）」が、社内のIdPでアクセス可否を判断する仕組みによってどう解決するのかを解説します。また、EMAで使われるID-JAGのIETFでの標準化状況や、現時点での各製品の対応状況、EMAで解決できること、できないことについてもお話しします。</p>\n<p>最後に、企業とSaaS/MCPサーバー提供者がそれぞれ今後どう備えていくとよいか、私の考えをお話しします。</p>\n<p><img alt=\"池原 大然\" src=\"https://raw.githubusercontent.com/sugimomoto/JMBC_Assets/main/jmbc-04/ikehara.jpg\" width=\"150\"></p>\n<p><strong>池原 大然（Okta Japan株式会社）</strong><br>\nプリンシパルデベロッパーアドボケイト</p>\n<p>.NETエンジニアとしてキャリアをスタートさせた後、UIコンポーネントベンダーやクラウドコミュニケーションプラットフォームベンダーにおいて様々なロールを歴任。2023年3月よりOktaに参画し、日本市場におけるAuth0の開発者リレーションを担当。趣味はゲームと長距離散歩。</p>\n<ul>\n<li>X: @Neri78</li>\n<li>GitHub: neri78</li>\n<li>LinkedIn: daizenikehara</li>\n</ul>\n<hr>\n<h2>スポンサー</h2>\n<p>本イベントは以下の企業にご協賛いただいています。</p>\n<ul>\n<li><strong>サイボウズ株式会社</strong>（会場提供スポンサー）</li>\n<li><strong>CData Software Japan 合同会社</strong>（懇親会スポンサー）</li>\n</ul>\n<hr>\n<h2>参加方法</h2>\n<h3>現地参加</h3>\n<ul>\n<li>サイボウズ株式会社 東京オフィス（27階）</li>\n<li>東京都中央区日本橋2-7-1 東京日本橋タワー 27階</li>\n<li>懇親会（軽食・ドリンクあり）は現地参加の方が対象です。</li>\n</ul>\n<h3>オンライン参加</h3>\n<p>Zoom で配信します。接続 URL は、お申し込み後に「参加者への情報」欄に掲載します。</p>\n<hr>\n<h2>注意事項</h2>\n<ul>\n<li>本イベントは <strong>現地＋オンライン配信のハイブリッド開催</strong> です。お申し込み時に参加形式に応じた枠をお選びください。</li>\n<li>現地参加の受付では connpass の参加申込画面をご提示ください。</li>\n<li>会場ビルへの入館は 18:30 以降にお越しください。</li>\n<li>途中参加・途中退場は大歓迎です。</li>\n<li>ご参加いただけなくなった場合は、<strong>キャンセル手続きをお願いします</strong>。現地枠は席数に限りがあるため、お早めのご連絡が他の方の参加機会につながります。</li>\n<li>名刺をお持ちの方はぜひご持参ください。</li>\n<li><strong>ご質問は Zoom の Q&amp;A へ、ご感想・雑談はチャットへ</strong>お願いします。時間内に拾いきれなかったご質問は、後日 JMBC の connpass グループで回答します。</li>\n<li>撮影・録画・SNS 投稿は原則 OK ですが、登壇者の許可が必要な場合はその旨アナウンスします。</li>\n<li>ハッシュタグ：<strong>#JMBC</strong></li>\n</ul>\n<hr>\n<p><strong>Japan MCP Business Community（JMBC）</strong> は、MCP を業務活用したいビジネスパーソンのためのコミュニティです。開発者向けの技術解説よりも「実際に業務でどう使っているか」にフォーカスした勉強会・LT イベントを定期開催しています。</p>\n<p>過去の開催：</p>\n<ul>\n<li>第1回（2026年9月9日）サイボウズ・Salesforce 登壇　<a href=\"https://jmbc.connpass.com/event/402603/\" rel=\"nofollow\">イベントページ</a></li>\n<li>第2回（2026年11月5日）マネーフォワード・freee・日本オラクル 登壇　<a href=\"https://jmbc.connpass.com/event/409049/\" rel=\"nofollow\">イベントページ</a></li>\n<li>第3回（2026年12月17日）オルターブース・マルテー大塚 登壇　<a href=\"https://jmbc.connpass.com/event/412215/\" rel=\"nofollow\">イベントページ</a></li>\n</ul>",
-      "url": "https://jmbc.connpass.com/event/416504/",
-      "image_url": "https://media.connpass.com/thumbs/71/04/7104a57eb06ff0f1482e5456477a4a1c.png",
-      "hash_tag": "JMBC",
-      "started_at": "2027-01-21T19:00:00+09:00",
-      "ended_at": "2027-01-21T21:30:00+09:00",
-      "published_at": "2026-12-17T18:41:00+09:00",
-      "limit": 550,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 17986,
-        "subdomain": "jmbc",
-        "title": "Japan MCP Business Community（JMBC）",
-        "url": "https://jmbc.connpass.com/"
-      },
-      "address": "東京都中央区日本橋2-7-1 (東京日本橋タワー)",
-      "place": "サイボウズ株式会社 東京オフィス（27階）",
-      "lat": "35.682146900000",
-      "lon": "139.774151600000",
-      "accepted": 42,
-      "waiting": 0,
-      "updated_at": "2026-12-22T09:27:19+09:00"
-    },
-    {
       "id": 416636,
       "title": "CA.ai#6 〜事業と技術をつなげるCAの新たなキャリア「ビジネスリードエンジニア」を大解剖〜",
       "catch": "サイバーエージェントが主催する生成AIに特化した技術者向けの勉強会",
@@ -4696,6 +4696,34 @@
       "updated_at": "2026-12-21T16:33:52+09:00"
     },
     {
+      "id": 416504,
+      "title": "AIとMCPの組織展開で気をつけるべきこととは？ セキュリティやID、ガバナンスを考える",
+      "catch": "第4回 Japan MCP Business Community（JMBC）",
+      "description": "<h2>AIとMCPを組織に広げる前に、決めておくべきこと</h2>\n<p>MCP（Model Context Protocol）で、AI エージェントから社内外のシステムを使えるようになりました。試すのは簡単です。でも、<strong>組織に広げようとした瞬間に、別の問いが出てきます</strong>。</p>\n<ul>\n<li>社員が勝手につないだ MCP サーバーを、誰がどう把握するのか</li>\n<li>AI エージェントには、<strong>誰として</strong>、<strong>どこまで</strong>の権限を渡すのか</li>\n<li>人の操作と AI の操作を、ログで区別できるのか</li>\n<li>使い放題になったトークンのコストを、どう抑えるのか</li>\n</ul>\n<p>JMBC のアンケートでも「セキュリティ・ガバナンス・権限管理」は第1回から毎回上位のテーマでした。第4回は、この問いに正面から向き合います。</p>\n<p>最初のセッションで、MCP のつなぎ方（ベンダー提供・自社開発・まとめて提供するサービス）と、どの方式でも問われるセキュリティの項目を製品に寄らずに整理します。そのうえで、方式をまたいで統制をかける新しい層として、ゲートウェイで経路を統制する <strong>Postman の川崎さん</strong>、ID で認可を統制する <strong>Okta の池原さん</strong>のお二人に、それぞれの層で何ができるのかを語っていただきます。最後の Q&amp;A では、登壇者3名で「どこで何を止めるのか」を掘り下げます。</p>\n<hr>\n<h2>こんな方に来てほしい</h2>\n<ul>\n<li>社内で MCP / AI エージェントの利用を広げようとしている、情報システム部門・DX 推進担当の方</li>\n<li>ベンダー提供の MCP サーバーを使うか、自社で作るか、サービスを使うか、つなぎ方を検討している方</li>\n<li>「野良MCP」「シャドーAI」をどう把握・統制すればよいか悩んでいる方</li>\n<li>AI エージェントの権限設計・認証認可・監査ログの考え方を知りたい方</li>\n<li>AI ゲートウェイ / MCP ゲートウェイの導入を検討している方</li>\n<li>SaaS・社内システムの提供側として、企業の統制要件にどう応えるかを考えたい方</li>\n</ul>\n<p>※ プロトコルやトークンの細部よりも、<strong>「組織として何を決め、どこで統制するか」</strong>にフォーカスした内容です。</p>\n<hr>\n<h2>タイムライン</h2>\n<table>\n<thead>\n<tr>\n<th>時刻</th>\n<th>内容</th>\n<th>登壇者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:30</td>\n<td>開場・受付</td>\n<td>—</td>\n</tr>\n<tr>\n<td>19:00</td>\n<td>オープニング（JMBC のご紹介・第3回の振り返り）</td>\n<td>杉本 和也（5分）</td>\n</tr>\n<tr>\n<td>19:05</td>\n<td>スポンサーLT ①：サイボウズ株式会社</td>\n<td>（5分）</td>\n</tr>\n<tr>\n<td>19:10</td>\n<td>スポンサーLT ②：CData Software Japan 合同会社</td>\n<td>（5分）</td>\n</tr>\n<tr>\n<td>19:15</td>\n<td>セッション①：MCPを組織でどうつなぐ？ 3つの接続方式と、統制の新しい層</td>\n<td>JMBC 主催／杉本 和也（20分）</td>\n</tr>\n<tr>\n<td>19:35</td>\n<td>セッション②：AIエージェント時代のガバナンス設計 ― MCPゲートウェイの役割と進化</td>\n<td>Postman株式会社／川崎 庸市（25分）</td>\n</tr>\n<tr>\n<td>20:00</td>\n<td>セッション③：MCPの認可をエンタープライズIdPで統制する: Enterprise-Managed Authorizationの仕組みと現在地</td>\n<td>Okta Japan株式会社／池原 大然（25分）</td>\n</tr>\n<tr>\n<td>20:25</td>\n<td>Q&amp;A タイム</td>\n<td>登壇3名（20分）</td>\n</tr>\n<tr>\n<td>20:45</td>\n<td>懇親会・交流タイム（現地参加者のみ）</td>\n<td>—（〜21:30）</td>\n</tr>\n</tbody>\n</table>\n<p>※ 内容・時間・セッションタイトルは変更になる場合があります。</p>\n<hr>\n<h2>登壇者・セッション</h2>\n<h3>セッション①：MCPを組織でどうつなぐ？ 3つの接続方式と、統制の新しい層</h3>\n<p>組織で MCP を使うとき、つなぎ方は大きく3つあります。SaaS ベンダーが提供する MCP サーバーを使う、自社で作る、接続をまとめて提供するサービスを使う。どれを選んでも、認証・認可、権限の粒度、野良サーバー、監査といったセキュリティの問いは残り、方式が混在するほど「誰が担保するのか」がばらばらになります。本セッションでは、接続方式とセキュリティの評価項目を製品に寄らずに整理したうえで、方式をまたいで統制をかける新しい層として登場した「MCP ゲートウェイ」と「企業管理の認可（Enterprise-Managed Authorization）」を紹介し、続く2つのセッションへの地図とします。</p>\n<p><img alt=\"杉本 和也\" src=\"https://raw.githubusercontent.com/sugimomoto/JMBC_Assets/main/jmbc-03/sugimoto.jpg\" width=\"150\"></p>\n<p><strong>杉本 和也（Japan MCP Business Community 主催）</strong></p>\n<p>Microsoft 製品関連の SIer でエンジニア・プリセールスを経験後、CData Software Japan にジョインし、リードエンジニア／エバンジェリストとして活動。API・MCP を専門領域とし、200種類以上の API の検証・調査を実施。2026年に JMBC を立ち上げ、主催している。</p>\n<ul>\n<li>X: @sugimomoto</li>\n</ul>\n<hr>\n<h3>セッション②：AIエージェント時代のガバナンス設計 ― MCPゲートウェイの役割と進化</h3>\n<p>AIエージェントの普及に伴い、従来のAPIを中心としたガバナンスは、LLMやMCPを含む、より広範なガバナンスへと進化しています。特にMCPの組織的な活用においては、接続先の管理、ツールの実行制御、権限管理、監査など、新たな統制の仕組みが求められます。</p>\n<p>本セッションでは、AIエージェント時代におけるガバナンスの変化を整理したうえで、MCPガバナンスで考慮すべき事項と、その実現手段としてのMCPゲートウェイの役割を解説します。さらに、その具体的な実現例としてPostman Fabric Gatewayも紹介します。</p>\n<p><img alt=\"川崎 庸市\" src=\"https://raw.githubusercontent.com/sugimomoto/JMBC_Assets/main/jmbc-04/kawasaki.jpg\" width=\"150\"></p>\n<p><strong>川崎 庸市（Postman株式会社）</strong><br>\nテクノロジー・エバンジェリスト</p>\n<p>外資系クラウドベンダー、国内EC事業会社などを経て、現職。現在は、同社製品の導入支援、教育・普及に取り組む。また、SaaSスタートアップの技術顧問も務める。共著書に「APIファースト Postmanで学ぶ効率的かつ柔軟な開発アプローチ」(翔泳社)などがある。</p>\n<ul>\n<li>X: @yokawasa</li>\n<li>LinkedIn: @yokawasa</li>\n</ul>\n<hr>\n<h3>セッション③：MCPの認可をエンタープライズIdPで統制する: Enterprise-Managed Authorizationの仕組みと現在地</h3>\n<p>AIから外部のデータやツールに接続するためのオープン規格としてMCP（Model Context Protocol）が広く使われるようになり、業務での利用やSaaSへの組み込みも進んでいます。</p>\n<p>一方、企業でMCPを使おうとすると、認可まわりでいくつかの課題が出てきます。ユーザーは接続先のMCPサーバーごとにアクセス許可（同意画面）を求められ、IT管理者は社員が個別に判断して行う連携を統制しにくい、といったものです。</p>\n<p>このセッションでは、こういった課題を整理した上で、MCPの公式拡張として仕様が公開された「Enterprise-Managed Authorization（EMA）」が、社内のIdPでアクセス可否を判断する仕組みによってどう解決するのかを解説します。また、EMAで使われるID-JAGのIETFでの標準化状況や、現時点での各製品の対応状況、EMAで解決できること、できないことについてもお話しします。</p>\n<p>最後に、企業とSaaS/MCPサーバー提供者がそれぞれ今後どう備えていくとよいか、私の考えをお話しします。</p>\n<p><img alt=\"池原 大然\" src=\"https://raw.githubusercontent.com/sugimomoto/JMBC_Assets/main/jmbc-04/ikehara.jpg\" width=\"150\"></p>\n<p><strong>池原 大然（Okta Japan株式会社）</strong><br>\nプリンシパルデベロッパーアドボケイト</p>\n<p>.NETエンジニアとしてキャリアをスタートさせた後、UIコンポーネントベンダーやクラウドコミュニケーションプラットフォームベンダーにおいて様々なロールを歴任。2023年3月よりOktaに参画し、日本市場におけるAuth0の開発者リレーションを担当。趣味はゲームと長距離散歩。</p>\n<ul>\n<li>X: @Neri78</li>\n<li>GitHub: neri78</li>\n<li>LinkedIn: daizenikehara</li>\n</ul>\n<hr>\n<h2>スポンサー</h2>\n<p>本イベントは以下の企業にご協賛いただいています。</p>\n<ul>\n<li><strong>サイボウズ株式会社</strong>（会場提供スポンサー）</li>\n<li><strong>CData Software Japan 合同会社</strong>（懇親会スポンサー）</li>\n</ul>\n<hr>\n<h2>参加方法</h2>\n<h3>現地参加</h3>\n<ul>\n<li>サイボウズ株式会社 東京オフィス（27階）</li>\n<li>東京都中央区日本橋2-7-1 東京日本橋タワー 27階</li>\n<li>懇親会（軽食・ドリンクあり）は現地参加の方が対象です。</li>\n</ul>\n<h3>オンライン参加</h3>\n<p>Zoom で配信します。接続 URL は、お申し込み後に「参加者への情報」欄に掲載します。</p>\n<hr>\n<h2>注意事項</h2>\n<ul>\n<li>本イベントは <strong>現地＋オンライン配信のハイブリッド開催</strong> です。お申し込み時に参加形式に応じた枠をお選びください。</li>\n<li>現地参加の受付では connpass の参加申込画面をご提示ください。</li>\n<li>会場ビルへの入館は 18:30 以降にお越しください。</li>\n<li>途中参加・途中退場は大歓迎です。</li>\n<li>ご参加いただけなくなった場合は、<strong>キャンセル手続きをお願いします</strong>。現地枠は席数に限りがあるため、お早めのご連絡が他の方の参加機会につながります。</li>\n<li>名刺をお持ちの方はぜひご持参ください。</li>\n<li><strong>ご質問は Zoom の Q&amp;A へ、ご感想・雑談はチャットへ</strong>お願いします。時間内に拾いきれなかったご質問は、後日 JMBC の connpass グループで回答します。</li>\n<li>撮影・録画・SNS 投稿は原則 OK ですが、登壇者の許可が必要な場合はその旨アナウンスします。</li>\n<li>ハッシュタグ：<strong>#JMBC</strong></li>\n</ul>\n<hr>\n<p><strong>Japan MCP Business Community（JMBC）</strong> は、MCP を業務活用したいビジネスパーソンのためのコミュニティです。開発者向けの技術解説よりも「実際に業務でどう使っているか」にフォーカスした勉強会・LT イベントを定期開催しています。</p>\n<p>過去の開催：</p>\n<ul>\n<li>第1回（2026年9月9日）サイボウズ・Salesforce 登壇　<a href=\"https://jmbc.connpass.com/event/402603/\" rel=\"nofollow\">イベントページ</a></li>\n<li>第2回（2026年11月5日）マネーフォワード・freee・日本オラクル 登壇　<a href=\"https://jmbc.connpass.com/event/409049/\" rel=\"nofollow\">イベントページ</a></li>\n<li>第3回（2026年12月17日）オルターブース・マルテー大塚 登壇　<a href=\"https://jmbc.connpass.com/event/412215/\" rel=\"nofollow\">イベントページ</a></li>\n</ul>",
+      "url": "https://jmbc.connpass.com/event/416504/",
+      "image_url": "https://media.connpass.com/thumbs/71/04/7104a57eb06ff0f1482e5456477a4a1c.png",
+      "hash_tag": "JMBC",
+      "started_at": "2027-01-21T19:00:00+09:00",
+      "ended_at": "2027-01-21T21:30:00+09:00",
+      "published_at": "2026-12-17T18:41:00+09:00",
+      "limit": 550,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 17986,
+        "subdomain": "jmbc",
+        "title": "Japan MCP Business Community（JMBC）",
+        "url": "https://jmbc.connpass.com/"
+      },
+      "address": "東京都中央区日本橋2-7-1 (東京日本橋タワー)",
+      "place": "サイボウズ株式会社 東京オフィス（27階）",
+      "lat": "35.682146900000",
+      "lon": "139.774151600000",
+      "accepted": 49,
+      "waiting": 0,
+      "updated_at": "2026-12-22T09:27:19+09:00"
+    },
+    {
       "id": 416450,
       "title": "無償・OSSで始める、イメージからライブラリまで守るコンテナ脆弱性対策",
       "catch": "DHI と Hardened Language Libraries（ActiveState）",
@@ -4719,7 +4747,7 @@
       "place": "オンライン",
       "lat": "35.622377100000",
       "lon": "139.727459400000",
-      "accepted": 26,
+      "accepted": 27,
       "waiting": 0,
       "updated_at": "2026-12-18T09:25:17+09:00"
     },
@@ -4999,7 +5027,7 @@
       "place": "クラスメソッド株式会社サテライトオフィス",
       "lat": "35.669285500000",
       "lon": "139.753597700000",
-      "accepted": 8,
+      "accepted": 9,
       "waiting": 0,
       "updated_at": "2026-12-27T16:36:15+09:00"
     },
@@ -5218,7 +5246,7 @@
       "place": "AWS 麻布台ヒルズオフィス 36F Meeting Center Tokyo（MCT）",
       "lat": "35.661544700000",
       "lon": "139.740830200000",
-      "accepted": 128,
+      "accepted": 130,
       "waiting": 0,
       "updated_at": "2026-12-24T01:35:46+09:00"
     },
@@ -5274,7 +5302,7 @@
       "place": "東京ポートシティ竹芝オフィスタワー",
       "lat": "35.655122600000",
       "lon": "139.760701900000",
-      "accepted": 244,
+      "accepted": 258,
       "waiting": 0,
       "updated_at": "2026-12-25T10:09:40+09:00"
     },
@@ -5335,34 +5363,6 @@
       "updated_at": "2026-12-23T15:06:27+09:00"
     },
     {
-      "id": 416206,
-      "title": "別班緊急招集「AI禁止令、発令!!」~AI全盛期に、AI以外を語ろう~ #2",
-      "catch": "初登壇、初学者の登壇大歓迎！スライド1枚からOKです！",
-      "description": "<h2>📌 イベント概要</h2>\n<h3>🚫 本日、AIの話は禁止です。</h3>\n<p>最近、LT会に参加するとAIの話。</p>\n<p>勉強会でもAIの話。</p>\n<p>懇親会で技術の話をしていても、気づけばAIの話。</p>\n<p>生成AI、LLM、AIエージェント、RAG、AIコーディング……</p>\n<p>もちろん、AIは面白い。</p>\n<p>でも、</p>\n<p><strong>「最近、AI以外の技術の話してますか？」</strong></p>\n<p>ということで今回は、</p>\n<p><strong>「AIの話を禁止するLT会」</strong></p>\n<p>を開催します！🎤</p>\n<p>今回のテーマは、</p>\n<p><strong>「AI全盛期に、AI以外を語ろう」</strong></p>\n<p>です！</p>\n<p>フロントエンド、バックエンド、インフラ、クラウド、ネットワーク、データベース、セキュリティ、設計、テスト、開発ツール、個人開発、キャリア、失敗談……</p>\n<p>AI以外にも、エンジニアが語れる面白いテーマはたくさんあります。</p>\n<p><strong>AI全盛期の今だからこそ、今日はあえてAI以外の話をしませんか？</strong></p>\n<h3>⚠️ ただし、AIを「使う」のはOKです！</h3>\n<p>今回禁止するのは、<strong>AIをテーマにして発表すること</strong>です。</p>\n<p>AIを使うこと自体は禁止しません。</p>\n<ul>\n<li>AIを使ってLT資料を作る → <strong>OK！</strong></li>\n<li>AIと壁打ちしながらLTテーマを考える → <strong>OK！</strong></li>\n<li>「生成AIについて調べてみた」を発表する → <strong>NG！</strong></li>\n<li>「最近使っているAIツール5選」を発表する → <strong>NG！</strong></li>\n</ul>\n<p>つまり、</p>\n<p><strong>AIを使うのはOK。AIの話をするのは禁止。</strong></p>\n<p>AIアンチのイベントではありません！</p>\n<p>むしろ、普段AIを使っている方も大歓迎です。</p>\n<h2>🎤 LTテーマ</h2>\n<p>今回の登壇テーマは、<strong>AI以外のエンジニア・ITに関することであれば基本的に自由</strong>です！</p>\n<p>例えば、</p>\n<ul>\n<li>最近使ってよかったライブラリ</li>\n<li>React / Vue / Rails / Laravelなどの技術ネタ</li>\n<li>AWSでハマった話</li>\n<li>Dockerをちゃんと理解してみた</li>\n<li>ネットワークについて勉強してみた</li>\n<li>DB・SQLについての話</li>\n<li>Git / GitHubの便利機能</li>\n<li>セキュリティについて学んだこと</li>\n<li>テストを書いてみて気づいたこと</li>\n<li>最近仕事で学んだこと</li>\n<li>新人時代に苦労したこと</li>\n<li>仕事でやらかしてしまった話</li>\n<li>エンジニアとしてのキャリア</li>\n<li>勉強を続けるためにやっていること</li>\n</ul>\n<p>などなど！</p>\n<p><strong>「こんな話でもLTになるのかな？」</strong></p>\n<p>という内容でも大丈夫です！</p>\n<p>すごい実績や高度な技術は必要ありません。</p>\n<p><strong>スライド1枚からでもOK！</strong></p>\n<p>短い発表でも、ちょっとした経験談でも大歓迎です。</p>\n<p>ただし……</p>\n<p><strong>AIの話だけは禁止です！🤖🚫</strong></p>\n<h2>🏢 開催概要</h2>\n<p><strong>開催日</strong>：2026年1月19日（火）</p>\n<p><strong>時間</strong>：19:30 ～ 21:30</p>\n<p><strong>定員</strong>：16名（参加者＋登壇者）</p>\n<p>場所がわからない場合は管理者宛にメール、XのDM等を送っていただけると助かります。</p>\n<h2>🗓️ タイムスケジュール</h2>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n<th>登壇者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>19:00〜</td>\n<td>開場・受付</td>\n<td></td>\n</tr>\n<tr>\n<td>19:30〜19:35</td>\n<td>オープニング・AI禁止令発令 🚨</td>\n<td>主催</td>\n</tr>\n<tr>\n<td>19:35〜20:35</td>\n<td>AI禁止LTタイム 🤖🚫</td>\n<td>主催含む最大5名</td>\n</tr>\n<tr>\n<td>20:35〜20:40</td>\n<td>クロージング</td>\n<td></td>\n</tr>\n<tr>\n<td>20:40〜21:30</td>\n<td>懇親会・交流企画</td>\n<td></td>\n</tr>\n<tr>\n<td>21:30</td>\n<td>終了</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>🎤 LT 発表について</h2>\n<p><strong>登壇枠：最大5名</strong></p>\n<p>今回のLTは、<strong>初めての方でも気軽に登壇できる形式</strong>にしています。</p>\n<p><strong>スライド1枚からOK！</strong></p>\n<p>発表時間、Q&amp;A時間も設定しません。\n※人数次第ですが最大時間は10分を目安にお願いします。</p>\n<p>「ちょっと話してみたい」\n「短い時間なら発表できそう」\n「AI以外ならこんな話をしてみたい」</p>\n<p>という方も気軽にご参加ください！</p>\n<p>登壇内容についても気軽にご相談ください。</p>\n<p>※登壇順番に関しましては申込順になりますので、ご容赦ください。</p>\n<p><strong>初登壇の方も大歓迎です！</strong></p>\n<h2>📌 発表方法</h2>\n<p><strong>資料として見せられる形式であれば自由です。</strong></p>\n<ul>\n<li>Canva</li>\n<li>Gamma</li>\n<li>Googleスライド</li>\n<li>PowerPoint</li>\n<li>Notion</li>\n<li>Claudecode</li>\n<li>その他のスライドツール</li>\n</ul>\n<p>など。</p>\n<h2>✔️ こんな人におすすめ！</h2>\n<ul>\n<li>最近AIの話ばかりしている気がする方</li>\n<li>AI以外の技術についても話したい方</li>\n<li>普段あまり聞かない技術の話を聞いてみたい方</li>\n<li>最近勉強した技術をアウトプットしたい方</li>\n<li>自分が好きな技術について語りたい方</li>\n<li>エンジニアとしてアウトプットしてみたい方</li>\n<li>LTに興味がある方</li>\n<li>今まで登壇したことがない方</li>\n<li>初めての登壇経験を作りたい方</li>\n<li>登壇実績を作ってみたい方</li>\n<li>他のエンジニアが何を勉強しているのか知りたい方</li>\n<li><strong>「AI禁止」という言葉につられてここまで読んでしまった方</strong></li>\n</ul>\n<p>経験年数に関係なく参加・登壇お待ちしております！</p>\n<h2>🍻 懇親会</h2>\n<p>LT発表後は懇親会を予定しています！</p>\n<p>発表した内容について話したり、</p>\n<ul>\n<li>最近勉強している技術</li>\n<li>仕事での経験</li>\n<li>個人開発</li>\n<li>エンジニアのキャリア</li>\n<li>最近ハマっている技術</li>\n<li>登壇してみてどうだったか</li>\n</ul>\n<p>など、ゆるく交流しましょう！</p>\n<p><strong>AIの話をしないからこそ生まれる、普段とはちょっと違った技術交流を楽しみましょう！</strong></p>\n<p>飲み物・軽食をご用意します。</p>\n<h2>📸 会場の雰囲気</h2>\n<table>\n<thead>\n<tr>\n<th>会場</th>\n<th>懇親会</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><a href=\"https://gyazo.com/ffb3b40881c280eb5b68b5fcab461040\" rel=\"nofollow\"><img src=\"https://i.gyazo.com/ffb3b40881c280eb5b68b5fcab461040.jpg\" width=\"300\"></a></td>\n<td><a href=\"https://gyazo.com/53ae965c77bbe33f9c9534d644a1f95a\" rel=\"nofollow\"><img src=\"https://i.gyazo.com/53ae965c77bbe33f9c9534d644a1f95a.jpg\" width=\"300\"></a></td>\n</tr>\n<tr>\n<td><a href=\"https://gyazo.com/584764defa4897c7ed64ed5e88e2c28b\" rel=\"nofollow\"><img src=\"https://gyazo.com/584764defa4897c7ed64ed5e88e2c28b.png\" width=\"300\"></a></td>\n<td><a href=\"https://gyazo.com/6a2254e64c38ad2b84f44152e1a8be69\" rel=\"nofollow\"><img src=\"https://i.gyazo.com/6a2254e64c38ad2b84f44152e1a8be69.png\" width=\"300\"></a></td>\n</tr>\n</tbody>\n</table>\n<h2>⚠️ 注意事項</h2>\n<ul>\n<li>エンジニアの技術や知識を軸にした交流が主目的です。営業や勧誘目的の方はご遠慮ください。</li>\n<li>キャンセルは<strong>当日17:00までにconnpass上で</strong>行ってください。</li>\n<li>交流会や飲食のみを目的とする方はご遠慮ください。</li>\n<li>当日はイベントの様子を撮影し、SNSやブログで公開する可能性があります。写真NGの方は事前に主催者までお知らせください。（モザイク処理や写らないよう配慮します）。</li>\n<li>セキュリティ管理のため、当日は氏名（カタカナ）とconnpassのニックネームを控えさせていただきます。</li>\n<li>イベントで知り得た参加者情報は、<a href=\"https://www.alleeks.com/privacy-policy\" rel=\"nofollow\">Alleeks株式会社プライバシーポリシー</a>に基づき適切に管理します。</li>\n</ul>",
-      "url": "https://alleeks.connpass.com/event/416206/",
-      "image_url": "https://media.connpass.com/thumbs/65/4a/654aa76d81c3af6dfc32792ef70703d0.png",
-      "hash_tag": "",
-      "started_at": "2027-01-19T19:30:00+09:00",
-      "ended_at": "2027-01-19T21:30:00+09:00",
-      "published_at": "2026-12-14T11:19:10+09:00",
-      "limit": 17,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 16473,
-        "subdomain": "alleeks",
-        "title": "Alleeks株式会社",
-        "url": "https://alleeks.connpass.com/"
-      },
-      "address": "東京都新宿区西新宿４丁目１１−２１ ホルス西新宿 2F",
-      "place": "Alleeks株式会社",
-      "lat": "35.689951900000",
-      "lon": "139.686396200000",
-      "accepted": 6,
-      "waiting": 0,
-      "updated_at": "2026-12-14T11:19:10+09:00"
-    },
-    {
       "id": 416473,
       "title": "AI Agent Night (論文読み会) vol.1 @燈株式会社",
       "catch": "燈（あかり）株式会社では、隔週で社内エンジニアによるライトニングトークを開催しています。",
@@ -5417,6 +5417,34 @@
       "accepted": 5,
       "waiting": 0,
       "updated_at": "2026-12-21T14:37:32+09:00"
+    },
+    {
+      "id": 416206,
+      "title": "別班緊急招集「AI禁止令、発令!!」~AI全盛期に、AI以外を語ろう~ #2",
+      "catch": "初登壇、初学者の登壇大歓迎！スライド1枚からOKです！",
+      "description": "<h2>📌 イベント概要</h2>\n<h3>🚫 本日、AIの話は禁止です。</h3>\n<p>最近、LT会に参加するとAIの話。</p>\n<p>勉強会でもAIの話。</p>\n<p>懇親会で技術の話をしていても、気づけばAIの話。</p>\n<p>生成AI、LLM、AIエージェント、RAG、AIコーディング……</p>\n<p>もちろん、AIは面白い。</p>\n<p>でも、</p>\n<p><strong>「最近、AI以外の技術の話してますか？」</strong></p>\n<p>ということで今回は、</p>\n<p><strong>「AIの話を禁止するLT会」</strong></p>\n<p>を開催します！🎤</p>\n<p>今回のテーマは、</p>\n<p><strong>「AI全盛期に、AI以外を語ろう」</strong></p>\n<p>です！</p>\n<p>フロントエンド、バックエンド、インフラ、クラウド、ネットワーク、データベース、セキュリティ、設計、テスト、開発ツール、個人開発、キャリア、失敗談……</p>\n<p>AI以外にも、エンジニアが語れる面白いテーマはたくさんあります。</p>\n<p><strong>AI全盛期の今だからこそ、今日はあえてAI以外の話をしませんか？</strong></p>\n<h3>⚠️ ただし、AIを「使う」のはOKです！</h3>\n<p>今回禁止するのは、<strong>AIをテーマにして発表すること</strong>です。</p>\n<p>AIを使うこと自体は禁止しません。</p>\n<ul>\n<li>AIを使ってLT資料を作る → <strong>OK！</strong></li>\n<li>AIと壁打ちしながらLTテーマを考える → <strong>OK！</strong></li>\n<li>「生成AIについて調べてみた」を発表する → <strong>NG！</strong></li>\n<li>「最近使っているAIツール5選」を発表する → <strong>NG！</strong></li>\n</ul>\n<p>つまり、</p>\n<p><strong>AIを使うのはOK。AIの話をするのは禁止。</strong></p>\n<p>AIアンチのイベントではありません！</p>\n<p>むしろ、普段AIを使っている方も大歓迎です。</p>\n<h2>🎤 LTテーマ</h2>\n<p>今回の登壇テーマは、<strong>AI以外のエンジニア・ITに関することであれば基本的に自由</strong>です！</p>\n<p>例えば、</p>\n<ul>\n<li>最近使ってよかったライブラリ</li>\n<li>React / Vue / Rails / Laravelなどの技術ネタ</li>\n<li>AWSでハマった話</li>\n<li>Dockerをちゃんと理解してみた</li>\n<li>ネットワークについて勉強してみた</li>\n<li>DB・SQLについての話</li>\n<li>Git / GitHubの便利機能</li>\n<li>セキュリティについて学んだこと</li>\n<li>テストを書いてみて気づいたこと</li>\n<li>最近仕事で学んだこと</li>\n<li>新人時代に苦労したこと</li>\n<li>仕事でやらかしてしまった話</li>\n<li>エンジニアとしてのキャリア</li>\n<li>勉強を続けるためにやっていること</li>\n</ul>\n<p>などなど！</p>\n<p><strong>「こんな話でもLTになるのかな？」</strong></p>\n<p>という内容でも大丈夫です！</p>\n<p>すごい実績や高度な技術は必要ありません。</p>\n<p><strong>スライド1枚からでもOK！</strong></p>\n<p>短い発表でも、ちょっとした経験談でも大歓迎です。</p>\n<p>ただし……</p>\n<p><strong>AIの話だけは禁止です！🤖🚫</strong></p>\n<h2>🏢 開催概要</h2>\n<p><strong>開催日</strong>：2026年1月19日（火）</p>\n<p><strong>時間</strong>：19:30 ～ 21:30</p>\n<p><strong>定員</strong>：16名（参加者＋登壇者）</p>\n<p>場所がわからない場合は管理者宛にメール、XのDM等を送っていただけると助かります。</p>\n<h2>🗓️ タイムスケジュール</h2>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n<th>登壇者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>19:00〜</td>\n<td>開場・受付</td>\n<td></td>\n</tr>\n<tr>\n<td>19:30〜19:35</td>\n<td>オープニング・AI禁止令発令 🚨</td>\n<td>主催</td>\n</tr>\n<tr>\n<td>19:35〜20:35</td>\n<td>AI禁止LTタイム 🤖🚫</td>\n<td>主催含む最大5名</td>\n</tr>\n<tr>\n<td>20:35〜20:40</td>\n<td>クロージング</td>\n<td></td>\n</tr>\n<tr>\n<td>20:40〜21:30</td>\n<td>懇親会・交流企画</td>\n<td></td>\n</tr>\n<tr>\n<td>21:30</td>\n<td>終了</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>🎤 LT 発表について</h2>\n<p><strong>登壇枠：最大5名</strong></p>\n<p>今回のLTは、<strong>初めての方でも気軽に登壇できる形式</strong>にしています。</p>\n<p><strong>スライド1枚からOK！</strong></p>\n<p>発表時間、Q&amp;A時間も設定しません。\n※人数次第ですが最大時間は10分を目安にお願いします。</p>\n<p>「ちょっと話してみたい」\n「短い時間なら発表できそう」\n「AI以外ならこんな話をしてみたい」</p>\n<p>という方も気軽にご参加ください！</p>\n<p>登壇内容についても気軽にご相談ください。</p>\n<p>※登壇順番に関しましては申込順になりますので、ご容赦ください。</p>\n<p><strong>初登壇の方も大歓迎です！</strong></p>\n<h2>📌 発表方法</h2>\n<p><strong>資料として見せられる形式であれば自由です。</strong></p>\n<ul>\n<li>Canva</li>\n<li>Gamma</li>\n<li>Googleスライド</li>\n<li>PowerPoint</li>\n<li>Notion</li>\n<li>Claudecode</li>\n<li>その他のスライドツール</li>\n</ul>\n<p>など。</p>\n<h2>✔️ こんな人におすすめ！</h2>\n<ul>\n<li>最近AIの話ばかりしている気がする方</li>\n<li>AI以外の技術についても話したい方</li>\n<li>普段あまり聞かない技術の話を聞いてみたい方</li>\n<li>最近勉強した技術をアウトプットしたい方</li>\n<li>自分が好きな技術について語りたい方</li>\n<li>エンジニアとしてアウトプットしてみたい方</li>\n<li>LTに興味がある方</li>\n<li>今まで登壇したことがない方</li>\n<li>初めての登壇経験を作りたい方</li>\n<li>登壇実績を作ってみたい方</li>\n<li>他のエンジニアが何を勉強しているのか知りたい方</li>\n<li><strong>「AI禁止」という言葉につられてここまで読んでしまった方</strong></li>\n</ul>\n<p>経験年数に関係なく参加・登壇お待ちしております！</p>\n<h2>🍻 懇親会</h2>\n<p>LT発表後は懇親会を予定しています！</p>\n<p>発表した内容について話したり、</p>\n<ul>\n<li>最近勉強している技術</li>\n<li>仕事での経験</li>\n<li>個人開発</li>\n<li>エンジニアのキャリア</li>\n<li>最近ハマっている技術</li>\n<li>登壇してみてどうだったか</li>\n</ul>\n<p>など、ゆるく交流しましょう！</p>\n<p><strong>AIの話をしないからこそ生まれる、普段とはちょっと違った技術交流を楽しみましょう！</strong></p>\n<p>飲み物・軽食をご用意します。</p>\n<h2>📸 会場の雰囲気</h2>\n<table>\n<thead>\n<tr>\n<th>会場</th>\n<th>懇親会</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><a href=\"https://gyazo.com/ffb3b40881c280eb5b68b5fcab461040\" rel=\"nofollow\"><img src=\"https://i.gyazo.com/ffb3b40881c280eb5b68b5fcab461040.jpg\" width=\"300\"></a></td>\n<td><a href=\"https://gyazo.com/53ae965c77bbe33f9c9534d644a1f95a\" rel=\"nofollow\"><img src=\"https://i.gyazo.com/53ae965c77bbe33f9c9534d644a1f95a.jpg\" width=\"300\"></a></td>\n</tr>\n<tr>\n<td><a href=\"https://gyazo.com/584764defa4897c7ed64ed5e88e2c28b\" rel=\"nofollow\"><img src=\"https://gyazo.com/584764defa4897c7ed64ed5e88e2c28b.png\" width=\"300\"></a></td>\n<td><a href=\"https://gyazo.com/6a2254e64c38ad2b84f44152e1a8be69\" rel=\"nofollow\"><img src=\"https://i.gyazo.com/6a2254e64c38ad2b84f44152e1a8be69.png\" width=\"300\"></a></td>\n</tr>\n</tbody>\n</table>\n<h2>⚠️ 注意事項</h2>\n<ul>\n<li>エンジニアの技術や知識を軸にした交流が主目的です。営業や勧誘目的の方はご遠慮ください。</li>\n<li>キャンセルは<strong>当日17:00までにconnpass上で</strong>行ってください。</li>\n<li>交流会や飲食のみを目的とする方はご遠慮ください。</li>\n<li>当日はイベントの様子を撮影し、SNSやブログで公開する可能性があります。写真NGの方は事前に主催者までお知らせください。（モザイク処理や写らないよう配慮します）。</li>\n<li>セキュリティ管理のため、当日は氏名（カタカナ）とconnpassのニックネームを控えさせていただきます。</li>\n<li>イベントで知り得た参加者情報は、<a href=\"https://www.alleeks.com/privacy-policy\" rel=\"nofollow\">Alleeks株式会社プライバシーポリシー</a>に基づき適切に管理します。</li>\n</ul>",
+      "url": "https://alleeks.connpass.com/event/416206/",
+      "image_url": "https://media.connpass.com/thumbs/65/4a/654aa76d81c3af6dfc32792ef70703d0.png",
+      "hash_tag": "",
+      "started_at": "2027-01-19T19:30:00+09:00",
+      "ended_at": "2027-01-19T21:30:00+09:00",
+      "published_at": "2026-12-14T11:19:10+09:00",
+      "limit": 20,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 16473,
+        "subdomain": "alleeks",
+        "title": "Alleeks株式会社",
+        "url": "https://alleeks.connpass.com/"
+      },
+      "address": "東京都新宿区西新宿４丁目１１−２１ ホルス西新宿 2F",
+      "place": "Alleeks株式会社",
+      "lat": "35.689951900000",
+      "lon": "139.686396200000",
+      "accepted": 8,
+      "waiting": 0,
+      "updated_at": "2026-12-30T02:11:52+09:00"
     },
     {
       "id": 387264,
@@ -5475,6 +5503,34 @@
       "updated_at": "2026-12-28T22:30:27+09:00"
     },
     {
+      "id": 413947,
+      "title": "【FDEの最前線】新年AI駆動開発大勉強会2027",
+      "catch": "新年最初に2027年の最新動向を一気にキャッチアップ",
+      "description": "<h1>🌅 FDEの最前線を学ぶ「新年AI駆動開発勉強会&amp;交流会」</h1>\n<h2>有識者が語る新年の夜。2027年最新のAI駆動開発戦略・FDE・AI駆動経営を一夜でキャッチアップ</h2>\n<p>AI駆動開発が「当たり前」となった今、私たちはツールの使いこなしから、AIとどう「共存」し、<strong>FDE（Forward Deployed Engineer：顧客の現場に入り込み、AIを実装して成果まで届けるエンジニア）</strong>として新しい価値を創造するかという、より高度なフェーズに足を踏み入れています。</p>\n<p>Claude CodeやCodexといったツールを使いこなす段階は過ぎ、今私たちが直面しているのは、<strong>「2027年のAI駆動開発戦略をどう描くか」「自律型エージェントをどうワークフローに組み込むか」「AIが生成するコードの品質とアーキテクチャをどう担保するか」</strong>という、より実践的で本質的な問いです。</p>\n<p>さらに、AIの活用範囲は開発現場を越え、意思決定や組織運営までAIを組み込む<strong>「AI駆動経営」</strong>へと広がり始めています。</p>\n<p>本イベントでは、単なるツールの紹介に留まらず、この1年で蓄積された<strong>現場の生々しい試行錯誤と、2027年のエンジニアの生存戦略</strong>を、有識者とともに深く掘り下げます。</p>\n<hr>\n<h3>📆 開催概要</h3>\n<ul>\n<li><strong>日時</strong>：2027年1月19日（火）19:00〜21:00</li>\n<li><strong>会場</strong>：ニューロハブ（渋谷駅 徒歩30秒）</li>\n<li><strong>形式</strong>：オフライン（現地開催）</li>\n<li><strong>対象</strong>：エンジニア／開発リーダー／経営者・マネージャー／AI駆動開発にこれから取り組みたい方</li>\n</ul>\n<hr>\n<h3>📝 学べる内容とセッション構成（予定）</h3>\n<ul>\n<li>\n<p><strong>【セッション例：実務に直結！明日から自分のチームで真似できるAI活用ハック】</strong></p>\n<ul>\n<li>現場で培われたAI活用テクニックを具体的に紹介。</li>\n<li>「Claude Code」等のツールを用いた最新事例の共有。</li>\n<li>自律型エージェントに「どの範囲を任せ、どこで人間が介入すべきか」の最適解を探る、開発フローの再構築。</li>\n</ul>\n</li>\n<li>\n<p><strong>【セッション例：AI開発の「失敗談」や「成功談」から学ぶ、FDEとしての働き方】</strong></p>\n<ul>\n<li>「生成されたコードのアーキテクチャが破綻した」「技術負債が増えた」といった、現場の生々しい試行錯誤を共有。</li>\n<li>顧客の現場に入り込んでAIを実装するFDEは、何を見て、どう動いているのか。</li>\n<li>AI Nativeな設計とメンテナンスをどう実現するか、2027年流のコードレビューとリファクタリングの実践。</li>\n</ul>\n</li>\n<li>\n<p><strong>【セッション例：コード生成だけじゃない。工数◯◯％削減を実現した具体策とキャリア戦略】</strong></p>\n<ul>\n<li>実装の多くが自動化される中で、価値を出し続けるエンジニアのスキルセットを言語化。</li>\n<li>工数を大幅に削減し、より高付加価値な仕事（意思決定、ドメイン知識、システム設計能力）に集中するための方法論。</li>\n<li>AI駆動開発時代のエンジニアの役割を再定義し、キャリア戦略を議論する。</li>\n</ul>\n</li>\n<li>\n<p><strong>【セッション例：開発の外へ。2027年のAI駆動経営】</strong></p>\n<ul>\n<li>経営判断・組織運営にAIをどう組み込むか。</li>\n<li>経営層と開発現場の温度差を埋める、AI導入の進め方。</li>\n</ul>\n</li>\n</ul>\n<hr>\n<h3>🚀 イベントのポイント</h3>\n<ul>\n<li><strong>明日から実践できるAI活用術を学ぶ</strong> — 現場で使われているテクニックをそのまま持ち帰れる。</li>\n<li><strong>AI駆動開発時代の最新トレンドを知る</strong> — 2027年のAI駆動開発戦略とFDEの最前線を総まとめ。</li>\n<li><strong>現場の成功事例・失敗事例を知る</strong> — 最前線で活躍するエンジニア・経営者のリアルな試行錯誤。</li>\n<li><strong>横の繋がりを広げ、交流を深める</strong> — 勉強会後の交流会で、多様な参加者と繋がれる。</li>\n</ul>\n<h2>💻 ゲスト</h2>\n<h3><a href=\"https://x.com/MacopeninSUTABA\" rel=\"nofollow\">かずなり</a>（Xフォロワー: 11万人）</h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1871687946988060673/xDsh_ngS_400x400.jpg\" alt=\"\" width=\"200px\" height=\"200px\"></p>\n<p>株式会社サードスコープ 取締役 COO</p>\n<p>X（旧Twitter）にて11万人のフォロワーを抱える生成AI系インフルエンサーとしても活動。エンジニア向け技術情報共有サービス「Qiita」（ユーザー数120万人）では年間1位を獲得し、商業出版した著書『AI一行プロンプト100』は多数の重版を重ねるなど、AIの知見を広く発信している。</p>\n<p>その専門性の高さから、国会にて自民党大臣と「生成AIの社会実装」についてディスカッションを行ったほか、Microsoft主催の1,700人規模のイベントでは「AI駆動開発」をテーマに登壇するなど、産官学問わず多方面でAIの普及に貢献。</p>\n<p>現在は「AI時代だからこそリアルな繋がりが重要である」という信念のもと、企業へのAI導入支援を強力に推し進めるとともに、経営者同士の繋がりを創出するリアルイベントを多数手掛けている。</p>\n<h3>渡會 拓馬（株式会社ウリドキ 取締役CTO）</h3>\n<p><img src=\"https://uridoki.co.jp/wp-content/uploads/2025/02/togo2025.jpg\" alt=\"\" width=\"200px\" height=\"200px\"></p>\n<p>慶應義塾大学卒。2006年に株式会社カカクコムでインフラエンジニアとして入社。</p>\n<p>2008年に日本マイクロソフト株式会社に移り、官公庁やメガバンクを中心としたミッションクリティカル領域においてWindowsNetworkスタックの技術サポートに従事。その後、株式会社DeNAや法律事務所Authense、株式会社デジタルハーツのIT部門責任者として、パブリッククラウドへの基盤移行やCRM基盤の構築などのプロジェクトを手がける。2018年に独立し複数の事業会社にて社外CIOとしてDX戦略の立案推進に関与。2024年当社CTOに就任。2025年当社取締役に就任。</p>\n<p>そのほか豪華ゲストも続々登場予定。<br>\n定員になり次第締め切ります。お申し込みはお早めに。</p>\n<hr>\n<h3>🚀 本イベントで学べること（一例）</h3>\n<ul>\n<li><strong>2027年のAI駆動開発戦略：</strong> 主要AI開発ツール＆自律型エージェント基盤の最前線  </li>\n<li><strong>FDEという働き方：</strong> 現場に入り込み、AI実装を成果まで届けるエンジニアの役割と実例  </li>\n<li><strong>次世代ワークフロー：</strong> AIエージェントと協働する「要件定義〜実装〜運用」の自動化設計  </li>\n<li><strong>実践テンプレート：</strong> チーム開発やMVP開発を爆速化させるAI導入のベストプラクティス  </li>\n<li><strong>守りのAI活用：</strong> エンジニアが直面する<strong>AIセキュリティ・ガバナンス・著作権</strong>の最新知識  </li>\n<li><strong>AI駆動経営：</strong> 開発の外まで広げた、経営・業務へのAI実装の考え方  </li>\n<li><strong>キャリア戦略：</strong> AIに代替されず、AIを使いこなして<strong>市場価値を最大化させる</strong>方法  </li>\n</ul>\n<hr>\n<h3>🌱 こんな方におすすめ</h3>\n<ul>\n<li><strong>2027年のAI駆動開発戦略を年始に押さえておきたいエンジニア・開発リーダー</strong>  </li>\n<li><strong>FDE（Forward Deployed Engineer）というキャリアに関心がある方</strong>  </li>\n<li><strong>AI駆動開発を実務で導入したいエンジニア・開発リーダー</strong>  </li>\n<li><strong>AI時代にキャリアを再設計したい若手・中堅エンジニア</strong>  </li>\n<li><strong>自社開発チームにAIを活かしたい経営者・マネージャー層</strong>  </li>\n<li><strong>AI駆動経営について学びたいエンジニア・経営者</strong></li>\n</ul>\n<h3>🤝 交流会も開催！</h3>\n<p>勉強会の後にはネットワーキングを実施。<br>\n経営者、エンジニア、PM、マーケター、人事など多様な参加者と交流し、<strong>新しいアイデアやコラボ</strong>のきっかけを生み出します。</p>\n<p>新年のスタートに、AI駆動開発の「今」をまとめて学び、2027年にどう活用するかを考える場として、<br>\nぜひご参加ください！</p>\n<h2>📷 前回のイベントの様子（雰囲気の参考）</h2>\n<h3>2026年4月開催「生成AI最新トレンド勉強会」</h3>\n<p><img src=\"https://pbs.twimg.com/media/GpoRaqvb0AA91mA?format=jpg&amp;name=4096x4096\" alt=\"\" width=\"500px\" height=\"350px\"></p>\n<h3>2026年5月開催 GMOコラボ「春の生成AI大感謝祭」</h3>\n<p><img src=\"https://i.imgur.com/VvAPVqv.jpeg\" alt=\"\" width=\"500px\" height=\"350px\"></p>\n<h3>2026年8月開催 「AIエージェント2026年勉強会&amp;交流会」</h3>\n<p><img src=\"https://pbs.twimg.com/media/GpoRc-0aMAA90uC?format=jpg&amp;name=4096x4096\" alt=\"\" width=\"500px\" height=\"350px\"></p>\n<h2>🕰️ タイムスケジュール</h2>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:50~19:10</td>\n<td>開場+受付</td>\n</tr>\n<tr>\n<td>19:10~19:50</td>\n<td>勉強会</td>\n</tr>\n<tr>\n<td>19:50~20:00</td>\n<td>集合写真</td>\n</tr>\n<tr>\n<td>20:00~21:00</td>\n<td>交流会</td>\n</tr>\n</tbody>\n</table>\n<h3>🤝 初参加の人でも交流しやすい雰囲気</h3>\n<p>勉強会の後にはネットワーキングを実施。\n初参加や交流会に慣れていない人からも満足度が高い「シャッフルトーク」形式です。\nグループ形式で時間ごとに交流できるので、数多くの人と一晩でたくさん繋がれます！</p>\n<p>経営者、エンジニア、PM、マーケター、人事など多様な参加者と交流し、<strong>新しいアイデアやコラボ</strong>のきっかけを生み出します。</p>\n<p>お一人での参加も、AI駆動開発がはじめての方も大歓迎です。\n「まだ Claude Code を触ったことがない」という方こそ、ぜひお越しください。</p>\n<p><img src=\"https://i.ibb.co/LXXSWmLS/PHO-3933.jpg\" alt=\"\" width=\"500px\" height=\"350px\"></p>\n<p>新年のスタートに、AI駆動開発の「今」をまとめて学び、2027年にどう活用するかを考える場として、\nぜひご参加ください！</p>\n<h2>📝 主催</h2>\n<h3>伊東 和成（いとう かずなり）</h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1871687946988060673/xDsh_ngS_400x400.jpg\" alt=\"KNRアイコン\" width=\"150px\" height=\"150px\"></p>\n<p>株式会社サードスコープ 取締役 COO</p>\n<p>X（旧Twitter）にて11万人のフォロワーを抱える生成AI系インフルエンサーとしても活動。エンジニア向け技術情報共有サービス「Qiita」（ユーザー数120万人）では年間1位を獲得し、商業出版した著書『AI一行プロンプト100』は多数の重版を重ねるなど、AIの知見を広く発信している。</p>\n<p>その専門性の高さから、国会にて自民党大臣と「生成AIの社会実装」についてディスカッションを行ったほか、Microsoft主催の1,700人規模のイベントでは「AI駆動開発」をテーマに登壇するなど、産官学問わず多方面でAIの普及に貢献。</p>\n<p>現在は「AI時代だからこそリアルな繋がりが重要である」という信念のもと、企業へのAI導入支援を強力に推し進めるとともに、経営者同士の繋がりを創出するリアルイベントを多数手掛けている。</p>\n<p><a href=\"https://twitter.com/MacopeninSUTABA\" rel=\"nofollow\">X</a> ／ <a href=\"https://qiita.com/KNR109\" rel=\"nofollow\">Qiita</a> ／ <a href=\"https://zenn.dev/sutamac\" rel=\"nofollow\">Zenn</a></p>\n<h3><a href=\"https://dxhr.inc/\" rel=\"nofollow\">AXR社</a>（会場提供）</h3>\n<p><img src=\"https://prcdn.freetls.fastly.net/release_image/73863/71/73863-71-51c5eec8c2a20e9f4a4674f24a453c0a-2148x1348.jpg?width=1950&amp;height=1350&amp;quality=85%2C65&amp;format=jpeg&amp;auto=webp&amp;fit=bounds&amp;bg-color=fff\" alt=\"\" width=\"500px\" height=\"350px\"></p>\n<h4>AIトランスフォーメーション（AX）サービス：</h4>\n<p>企業の経営課題や目的に合わせ、AX戦略（AI活用戦略）の立案から最適なソリューションの導入、専門人材の育成・リソース提供（AXエンジニアやコンサルタントの提供）までを総合的に支援します。</p>\n<h4>業種別・職種別 AI・DX研修（リスキリング）：</h4>\n<p>日本初の「生成AI専門教室（デジタルトレーニングセンター）」としてのノウハウを活かし、大企業から中小企業まで、各業界や職種に特化した実践的なAI・DX研修を提供しています。これにより、社員全体のAIリテラシーの底上げを図ります。</p>\n<h2>⚠️ 連絡事項・諸注意</h2>\n<ul>\n<li>connpass 上でお申し込みの上、ご参加をお願いします。</li>\n<li>当日/直前の不参加の場合でも、必ず connpass 上でキャンセルをお願いします。</li>\n<li>開始時刻までに間に合わない場合は運営までご連絡をお願いします。</li>\n<li>個人情報・機密情報の取り扱いにはご注意ください。こちらでは一切責任を負いません。</li>\n</ul>\n<h2>🈲 禁止事項</h2>\n<p>下記ルールをお守りいただけない方は、参加をお断りさせていただきます。(当日でも途中退出をしていただきます。)</p>\n<ul>\n<li>技術マウント</li>\n<li>高額商材などの販売や営業</li>\n<li>宗教やマルチへの勧誘</li>\n<li>誹謗中傷やハラスメント行為</li>\n<li>他者への迷惑行為</li>\n<li>当日キャンセル (くり上がりを除く)</li>\n<li>無断キャンセル</li>\n</ul>\n<h2>個人情報の取扱について</h2>\n<p>・サードスコープ <a href=\"https://third-scope.com/privacy/\" rel=\"nofollow\">プライバシーポリシー</a> <br>\n・AXR <a href=\"https://axr.inc/privacy\" rel=\"nofollow\">プライバシーポリシー</a><br></p>",
+      "url": "https://creator-square.connpass.com/event/413947/",
+      "image_url": "https://media.connpass.com/thumbs/9b/b4/9bb401b68fdf5e1e2f1cf1bd3b657408.png",
+      "hash_tag": "生成AI",
+      "started_at": "2027-01-19T19:00:00+09:00",
+      "ended_at": "2027-01-19T21:30:00+09:00",
+      "published_at": "2026-11-21T20:04:41+09:00",
+      "limit": 83,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 13827,
+        "subdomain": "creator-square",
+        "title": "クリエイター広場（AI駆動開発研究所）",
+        "url": "https://creator-square.connpass.com/"
+      },
+      "address": "東京都渋谷区渋谷２丁目２０−１１ 渋谷協和ビル 10階",
+      "place": "ニューロハブ",
+      "lat": "35.659257700000",
+      "lon": "139.702850700000",
+      "accepted": 83,
+      "waiting": 0,
+      "updated_at": "2026-12-29T17:22:01+09:00"
+    },
+    {
       "id": 415819,
       "title": "OCIjp #77 Oracle Cloud Infrastructure ユーザーグループ",
       "catch": "新年会",
@@ -5531,34 +5587,6 @@
       "updated_at": "2026-12-22T07:01:39+09:00"
     },
     {
-      "id": 413947,
-      "title": "【FDEの最前線】新年AI駆動開発大勉強会2027",
-      "catch": "新年最初に2027年の最新動向を一気にキャッチアップ",
-      "description": "<h1>🌅 FDEの最前線を学ぶ「新年AI駆動開発勉強会&amp;交流会」</h1>\n<h2>有識者が語る新年の夜。2027年最新のAI駆動開発戦略・FDE・AI駆動経営を一夜でキャッチアップ</h2>\n<p>AI駆動開発が「当たり前」となった今、私たちはツールの使いこなしから、AIとどう「共存」し、<strong>FDE（Forward Deployed Engineer：顧客の現場に入り込み、AIを実装して成果まで届けるエンジニア）</strong>として新しい価値を創造するかという、より高度なフェーズに足を踏み入れています。</p>\n<p>Claude CodeやCodexといったツールを使いこなす段階は過ぎ、今私たちが直面しているのは、<strong>「2027年のAI駆動開発戦略をどう描くか」「自律型エージェントをどうワークフローに組み込むか」「AIが生成するコードの品質とアーキテクチャをどう担保するか」</strong>という、より実践的で本質的な問いです。</p>\n<p>さらに、AIの活用範囲は開発現場を越え、意思決定や組織運営までAIを組み込む<strong>「AI駆動経営」</strong>へと広がり始めています。</p>\n<p>本イベントでは、単なるツールの紹介に留まらず、この1年で蓄積された<strong>現場の生々しい試行錯誤と、2027年のエンジニアの生存戦略</strong>を、有識者とともに深く掘り下げます。</p>\n<hr>\n<h3>📆 開催概要</h3>\n<ul>\n<li><strong>日時</strong>：2027年1月19日（火）19:00〜21:00</li>\n<li><strong>会場</strong>：ニューロハブ（渋谷駅 徒歩30秒）</li>\n<li><strong>形式</strong>：オフライン（現地開催）</li>\n<li><strong>対象</strong>：エンジニア／開発リーダー／経営者・マネージャー／AI駆動開発にこれから取り組みたい方</li>\n</ul>\n<hr>\n<h3>📝 学べる内容とセッション構成（予定）</h3>\n<ul>\n<li>\n<p><strong>【セッション例：実務に直結！明日から自分のチームで真似できるAI活用ハック】</strong></p>\n<ul>\n<li>現場で培われたAI活用テクニックを具体的に紹介。</li>\n<li>「Claude Code」等のツールを用いた最新事例の共有。</li>\n<li>自律型エージェントに「どの範囲を任せ、どこで人間が介入すべきか」の最適解を探る、開発フローの再構築。</li>\n</ul>\n</li>\n<li>\n<p><strong>【セッション例：AI開発の「失敗談」や「成功談」から学ぶ、FDEとしての働き方】</strong></p>\n<ul>\n<li>「生成されたコードのアーキテクチャが破綻した」「技術負債が増えた」といった、現場の生々しい試行錯誤を共有。</li>\n<li>顧客の現場に入り込んでAIを実装するFDEは、何を見て、どう動いているのか。</li>\n<li>AI Nativeな設計とメンテナンスをどう実現するか、2027年流のコードレビューとリファクタリングの実践。</li>\n</ul>\n</li>\n<li>\n<p><strong>【セッション例：コード生成だけじゃない。工数◯◯％削減を実現した具体策とキャリア戦略】</strong></p>\n<ul>\n<li>実装の多くが自動化される中で、価値を出し続けるエンジニアのスキルセットを言語化。</li>\n<li>工数を大幅に削減し、より高付加価値な仕事（意思決定、ドメイン知識、システム設計能力）に集中するための方法論。</li>\n<li>AI駆動開発時代のエンジニアの役割を再定義し、キャリア戦略を議論する。</li>\n</ul>\n</li>\n<li>\n<p><strong>【セッション例：開発の外へ。2027年のAI駆動経営】</strong></p>\n<ul>\n<li>経営判断・組織運営にAIをどう組み込むか。</li>\n<li>経営層と開発現場の温度差を埋める、AI導入の進め方。</li>\n</ul>\n</li>\n</ul>\n<hr>\n<h3>🚀 イベントのポイント</h3>\n<ul>\n<li><strong>明日から実践できるAI活用術を学ぶ</strong> — 現場で使われているテクニックをそのまま持ち帰れる。</li>\n<li><strong>AI駆動開発時代の最新トレンドを知る</strong> — 2027年のAI駆動開発戦略とFDEの最前線を総まとめ。</li>\n<li><strong>現場の成功事例・失敗事例を知る</strong> — 最前線で活躍するエンジニア・経営者のリアルな試行錯誤。</li>\n<li><strong>横の繋がりを広げ、交流を深める</strong> — 勉強会後の交流会で、多様な参加者と繋がれる。</li>\n</ul>\n<h2>💻 ゲスト</h2>\n<h3><a href=\"https://x.com/MacopeninSUTABA\" rel=\"nofollow\">かずなり</a>（Xフォロワー: 11万人）</h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1871687946988060673/xDsh_ngS_400x400.jpg\" alt=\"\" width=\"200px\" height=\"200px\"></p>\n<p>株式会社サードスコープ 取締役 COO</p>\n<p>X（旧Twitter）にて11万人のフォロワーを抱える生成AI系インフルエンサーとしても活動。エンジニア向け技術情報共有サービス「Qiita」（ユーザー数120万人）では年間1位を獲得し、商業出版した著書『AI一行プロンプト100』は多数の重版を重ねるなど、AIの知見を広く発信している。</p>\n<p>その専門性の高さから、国会にて自民党大臣と「生成AIの社会実装」についてディスカッションを行ったほか、Microsoft主催の1,700人規模のイベントでは「AI駆動開発」をテーマに登壇するなど、産官学問わず多方面でAIの普及に貢献。</p>\n<p>現在は「AI時代だからこそリアルな繋がりが重要である」という信念のもと、企業へのAI導入支援を強力に推し進めるとともに、経営者同士の繋がりを創出するリアルイベントを多数手掛けている。</p>\n<h3>渡會 拓馬（株式会社ウリドキ 取締役CTO）</h3>\n<p><img src=\"https://uridoki.co.jp/wp-content/uploads/2025/02/togo2025.jpg\" alt=\"\" width=\"200px\" height=\"200px\"></p>\n<p>慶應義塾大学卒。2006年に株式会社カカクコムでインフラエンジニアとして入社。</p>\n<p>2008年に日本マイクロソフト株式会社に移り、官公庁やメガバンクを中心としたミッションクリティカル領域においてWindowsNetworkスタックの技術サポートに従事。その後、株式会社DeNAや法律事務所Authense、株式会社デジタルハーツのIT部門責任者として、パブリッククラウドへの基盤移行やCRM基盤の構築などのプロジェクトを手がける。2018年に独立し複数の事業会社にて社外CIOとしてDX戦略の立案推進に関与。2024年当社CTOに就任。2025年当社取締役に就任。</p>\n<p>そのほか豪華ゲストも続々登場予定。<br>\n定員になり次第締め切ります。お申し込みはお早めに。</p>\n<hr>\n<h3>🚀 本イベントで学べること（一例）</h3>\n<ul>\n<li><strong>2027年のAI駆動開発戦略：</strong> 主要AI開発ツール＆自律型エージェント基盤の最前線  </li>\n<li><strong>FDEという働き方：</strong> 現場に入り込み、AI実装を成果まで届けるエンジニアの役割と実例  </li>\n<li><strong>次世代ワークフロー：</strong> AIエージェントと協働する「要件定義〜実装〜運用」の自動化設計  </li>\n<li><strong>実践テンプレート：</strong> チーム開発やMVP開発を爆速化させるAI導入のベストプラクティス  </li>\n<li><strong>守りのAI活用：</strong> エンジニアが直面する<strong>AIセキュリティ・ガバナンス・著作権</strong>の最新知識  </li>\n<li><strong>AI駆動経営：</strong> 開発の外まで広げた、経営・業務へのAI実装の考え方  </li>\n<li><strong>キャリア戦略：</strong> AIに代替されず、AIを使いこなして<strong>市場価値を最大化させる</strong>方法  </li>\n</ul>\n<hr>\n<h3>🌱 こんな方におすすめ</h3>\n<ul>\n<li><strong>2027年のAI駆動開発戦略を年始に押さえておきたいエンジニア・開発リーダー</strong>  </li>\n<li><strong>FDE（Forward Deployed Engineer）というキャリアに関心がある方</strong>  </li>\n<li><strong>AI駆動開発を実務で導入したいエンジニア・開発リーダー</strong>  </li>\n<li><strong>AI時代にキャリアを再設計したい若手・中堅エンジニア</strong>  </li>\n<li><strong>自社開発チームにAIを活かしたい経営者・マネージャー層</strong>  </li>\n<li><strong>AI駆動経営について学びたいエンジニア・経営者</strong></li>\n</ul>\n<h3>🤝 交流会も開催！</h3>\n<p>勉強会の後にはネットワーキングを実施。<br>\n経営者、エンジニア、PM、マーケター、人事など多様な参加者と交流し、<strong>新しいアイデアやコラボ</strong>のきっかけを生み出します。</p>\n<p>新年のスタートに、AI駆動開発の「今」をまとめて学び、2027年にどう活用するかを考える場として、<br>\nぜひご参加ください！</p>\n<h2>📷 前回のイベントの様子（雰囲気の参考）</h2>\n<h3>2026年4月開催「生成AI最新トレンド勉強会」</h3>\n<p><img src=\"https://pbs.twimg.com/media/GpoRaqvb0AA91mA?format=jpg&amp;name=4096x4096\" alt=\"\" width=\"500px\" height=\"350px\"></p>\n<h3>2026年5月開催 GMOコラボ「春の生成AI大感謝祭」</h3>\n<p><img src=\"https://i.imgur.com/VvAPVqv.jpeg\" alt=\"\" width=\"500px\" height=\"350px\"></p>\n<h3>2026年8月開催 「AIエージェント2026年勉強会&amp;交流会」</h3>\n<p><img src=\"https://pbs.twimg.com/media/GpoRc-0aMAA90uC?format=jpg&amp;name=4096x4096\" alt=\"\" width=\"500px\" height=\"350px\"></p>\n<h2>🕰️ タイムスケジュール</h2>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:50~19:10</td>\n<td>開場+受付</td>\n</tr>\n<tr>\n<td>19:10~19:50</td>\n<td>勉強会</td>\n</tr>\n<tr>\n<td>19:50~20:00</td>\n<td>集合写真</td>\n</tr>\n<tr>\n<td>20:00~21:00</td>\n<td>交流会</td>\n</tr>\n</tbody>\n</table>\n<h3>🤝 初参加の人でも交流しやすい雰囲気</h3>\n<p>勉強会の後にはネットワーキングを実施。\n初参加や交流会に慣れていない人からも満足度が高い「シャッフルトーク」形式です。\nグループ形式で時間ごとに交流できるので、数多くの人と一晩でたくさん繋がれます！</p>\n<p>経営者、エンジニア、PM、マーケター、人事など多様な参加者と交流し、<strong>新しいアイデアやコラボ</strong>のきっかけを生み出します。</p>\n<p>お一人での参加も、AI駆動開発がはじめての方も大歓迎です。\n「まだ Claude Code を触ったことがない」という方こそ、ぜひお越しください。</p>\n<p><img src=\"https://i.ibb.co/LXXSWmLS/PHO-3933.jpg\" alt=\"\" width=\"500px\" height=\"350px\"></p>\n<p>新年のスタートに、AI駆動開発の「今」をまとめて学び、2027年にどう活用するかを考える場として、\nぜひご参加ください！</p>\n<h2>📝 主催</h2>\n<h3>伊東 和成（いとう かずなり）</h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1871687946988060673/xDsh_ngS_400x400.jpg\" alt=\"KNRアイコン\" width=\"150px\" height=\"150px\"></p>\n<p>株式会社サードスコープ 取締役 COO</p>\n<p>X（旧Twitter）にて11万人のフォロワーを抱える生成AI系インフルエンサーとしても活動。エンジニア向け技術情報共有サービス「Qiita」（ユーザー数120万人）では年間1位を獲得し、商業出版した著書『AI一行プロンプト100』は多数の重版を重ねるなど、AIの知見を広く発信している。</p>\n<p>その専門性の高さから、国会にて自民党大臣と「生成AIの社会実装」についてディスカッションを行ったほか、Microsoft主催の1,700人規模のイベントでは「AI駆動開発」をテーマに登壇するなど、産官学問わず多方面でAIの普及に貢献。</p>\n<p>現在は「AI時代だからこそリアルな繋がりが重要である」という信念のもと、企業へのAI導入支援を強力に推し進めるとともに、経営者同士の繋がりを創出するリアルイベントを多数手掛けている。</p>\n<p><a href=\"https://twitter.com/MacopeninSUTABA\" rel=\"nofollow\">X</a> ／ <a href=\"https://qiita.com/KNR109\" rel=\"nofollow\">Qiita</a> ／ <a href=\"https://zenn.dev/sutamac\" rel=\"nofollow\">Zenn</a></p>\n<h3><a href=\"https://dxhr.inc/\" rel=\"nofollow\">AXR社</a>（会場提供）</h3>\n<p><img src=\"https://prcdn.freetls.fastly.net/release_image/73863/71/73863-71-51c5eec8c2a20e9f4a4674f24a453c0a-2148x1348.jpg?width=1950&amp;height=1350&amp;quality=85%2C65&amp;format=jpeg&amp;auto=webp&amp;fit=bounds&amp;bg-color=fff\" alt=\"\" width=\"500px\" height=\"350px\"></p>\n<h4>AIトランスフォーメーション（AX）サービス：</h4>\n<p>企業の経営課題や目的に合わせ、AX戦略（AI活用戦略）の立案から最適なソリューションの導入、専門人材の育成・リソース提供（AXエンジニアやコンサルタントの提供）までを総合的に支援します。</p>\n<h4>業種別・職種別 AI・DX研修（リスキリング）：</h4>\n<p>日本初の「生成AI専門教室（デジタルトレーニングセンター）」としてのノウハウを活かし、大企業から中小企業まで、各業界や職種に特化した実践的なAI・DX研修を提供しています。これにより、社員全体のAIリテラシーの底上げを図ります。</p>\n<h2>⚠️ 連絡事項・諸注意</h2>\n<ul>\n<li>connpass 上でお申し込みの上、ご参加をお願いします。</li>\n<li>当日/直前の不参加の場合でも、必ず connpass 上でキャンセルをお願いします。</li>\n<li>開始時刻までに間に合わない場合は運営までご連絡をお願いします。</li>\n<li>個人情報・機密情報の取り扱いにはご注意ください。こちらでは一切責任を負いません。</li>\n</ul>\n<h2>🈲 禁止事項</h2>\n<p>下記ルールをお守りいただけない方は、参加をお断りさせていただきます。(当日でも途中退出をしていただきます。)</p>\n<ul>\n<li>技術マウント</li>\n<li>高額商材などの販売や営業</li>\n<li>宗教やマルチへの勧誘</li>\n<li>誹謗中傷やハラスメント行為</li>\n<li>他者への迷惑行為</li>\n<li>当日キャンセル (くり上がりを除く)</li>\n<li>無断キャンセル</li>\n</ul>\n<h2>個人情報の取扱について</h2>\n<p>・サードスコープ <a href=\"https://third-scope.com/privacy/\" rel=\"nofollow\">プライバシーポリシー</a> <br>\n・AXR <a href=\"https://axr.inc/privacy\" rel=\"nofollow\">プライバシーポリシー</a><br></p>",
-      "url": "https://creator-square.connpass.com/event/413947/",
-      "image_url": "https://media.connpass.com/thumbs/9b/b4/9bb401b68fdf5e1e2f1cf1bd3b657408.png",
-      "hash_tag": "生成AI",
-      "started_at": "2027-01-19T19:00:00+09:00",
-      "ended_at": "2027-01-19T21:30:00+09:00",
-      "published_at": "2026-11-21T20:04:41+09:00",
-      "limit": 75,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 13827,
-        "subdomain": "creator-square",
-        "title": "クリエイター広場（AI駆動開発研究所）",
-        "url": "https://creator-square.connpass.com/"
-      },
-      "address": "東京都渋谷区渋谷２丁目２０−１１ 渋谷協和ビル 10階",
-      "place": "ニューロハブ",
-      "lat": "35.659257700000",
-      "lon": "139.702850700000",
-      "accepted": 75,
-      "waiting": 2,
-      "updated_at": "2026-12-27T08:54:24+09:00"
-    },
-    {
       "id": 413624,
       "title": "【虎ノ門】AWS re:Invent 2026 re:Cap ～AWSの熱を語る夜～",
       "catch": "ラスベガスの熱気を、虎ノ門へ！reinvent recap会",
@@ -5610,8 +5638,8 @@
       "place": "LODGE（LINEヤフー株式会社　紀尾井町オフィス）",
       "lat": "35.679690500000",
       "lon": "139.736971900000",
-      "accepted": 99,
-      "waiting": 0,
+      "accepted": 103,
+      "waiting": 1,
       "updated_at": "2026-12-25T12:46:11+09:00"
     },
     {
@@ -5722,7 +5750,7 @@
       "place": "AWS 麻布台オフィス（アマゾン ウェブ サービス ジャパン）",
       "lat": "35.661215500000",
       "lon": "139.740616000000",
-      "accepted": 42,
+      "accepted": 43,
       "waiting": 0,
       "updated_at": "2026-12-14T17:31:44+09:00"
     },
@@ -5918,7 +5946,7 @@
       "place": "サイボウズ株式会社のオフィス",
       "lat": "35.681912200000",
       "lon": "139.774237400000",
-      "accepted": 27,
+      "accepted": 28,
       "waiting": 0,
       "updated_at": "2026-12-09T08:26:23+09:00"
     },
@@ -5946,7 +5974,7 @@
       "place": "株式会社創夢",
       "lat": "35.676672100000",
       "lon": "139.677339300000",
-      "accepted": 2,
+      "accepted": 3,
       "waiting": 0,
       "updated_at": "2026-12-17T23:56:31+09:00"
     },
@@ -6081,7 +6109,7 @@
       "place": "地域支援センター",
       "lat": "35.790752800000",
       "lon": "139.279435300000",
-      "accepted": 16,
+      "accepted": 18,
       "waiting": 0,
       "updated_at": "2026-12-21T21:40:47+09:00"
     },
@@ -6089,7 +6117,7 @@
       "id": 417433,
       "title": "【OPENクラス】テスト設計コンテスト'26 決勝戦開催直前！～予選_振り返りスペシャル！",
       "catch": "",
-      "description": "<h1>イベント概要</h1>\n<p>テスト設計コンテスト'26 決勝戦開催直前！～OPENクラスの予選振り返ります。\n予選結果はこちら。<br>\n<a href=\"https://www.aster.or.jp/testcontest/open/#qualifying-results&lt;br />\" rel=\"nofollow\">https://www.aster.or.jp/testcontest/open/#qualifying-results<br></a></p>\n<h1>タイムテーブル(予定)</h1>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">時間</th>\n<th style=\"text-align: center;\">時間配分</th>\n<th style=\"text-align: left;\">プログラム</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">19:15-19:30</td>\n<td style=\"text-align: center;\">15分</td>\n<td style=\"text-align: left;\">受付・開場</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:30-20:55</td>\n<td style=\"text-align: center;\">85分</td>\n<td style=\"text-align: left;\">振り返り</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">20:55-21:00</td>\n<td style=\"text-align: center;\">5分</td>\n<td style=\"text-align: left;\">クロージング</td>\n</tr>\n</tbody>\n</table>\n<p>※運営の都合上、時間は前後する可能性があります。<br>\nイベントの性質上、場合によっては21:00を回る可能性もございますが、ご容赦ください。<br></p>\n<h1>注意事項</h1>\n<ul>\n<li>参加できなくなった場合はキャンセルをお願い致します。<br></li>\n<li>当日の録画・録音はオンライン参加・会場参加ともにご遠慮ください。写真撮影は一部許可しております。<br></li>\n</ul>\n<h1>テスト設計コンテストとは</h1>\n<p>テスト設計コンテストはソフトウェアテスト技術の向上と促進の機会を提供する場として、 JaSST‘11 Tokyoより開催しています。<br>\nテスト設計コンテストでは、指定のテストベースに対してテスト設計を行い、その優劣を競います。 <br>\n決勝戦ではU-30クラス、OPENクラスにおける予選を勝ち進んだチームで行います。<br>\n詳しくは以下のサイトをご覧下さい。<br>\n<a href=\"https://www.aster.or.jp/testcontest/\" rel=\"nofollow\">https://www.aster.or.jp/testcontest/</a></p>\n<p>※テスト設計コンテストの参加チーム受付は終了しています。</p>\n<h1>問い合わせ</h1>\n<p>お問い合わせの際は、以下のサイトの最下部お問い合わせ欄をご参照ください。<br>\n<a href=\"https://www.aster.or.jp/testcontest/\" rel=\"nofollow\">https://www.aster.or.jp/testcontest/</a></p>",
+      "description": "<h1>イベント概要</h1>\n<p>テスト設計コンテスト'26 決勝戦開催直前！～OPENクラスの予選を振り返ります。\n予選結果はこちら。<br>\n<a href=\"https://www.aster.or.jp/testcontest/open/#qualifying-results&lt;br />\" rel=\"nofollow\">https://www.aster.or.jp/testcontest/open/#qualifying-results<br></a></p>\n<h1>タイムテーブル(予定)</h1>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">時間</th>\n<th style=\"text-align: center;\">時間配分</th>\n<th style=\"text-align: left;\">プログラム</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">19:15-19:30</td>\n<td style=\"text-align: center;\">15分</td>\n<td style=\"text-align: left;\">受付・開場</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:30-20:55</td>\n<td style=\"text-align: center;\">85分</td>\n<td style=\"text-align: left;\">振り返り</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">20:55-21:00</td>\n<td style=\"text-align: center;\">5分</td>\n<td style=\"text-align: left;\">クロージング</td>\n</tr>\n</tbody>\n</table>\n<p>※運営の都合上、時間は前後する可能性があります。<br>\nイベントの性質上、場合によっては21:00を回る可能性もございますが、ご容赦ください。<br></p>\n<h1>注意事項</h1>\n<ul>\n<li>参加できなくなった場合はキャンセルをお願い致します。<br></li>\n<li>当日の録画・録音はオンライン参加・会場参加ともにご遠慮ください。写真撮影は一部許可しております。<br></li>\n</ul>\n<h1>テスト設計コンテストとは</h1>\n<p>テスト設計コンテストはソフトウェアテスト技術の向上と促進の機会を提供する場として、 JaSST‘11 Tokyoより開催しています。<br>\nテスト設計コンテストでは、指定のテストベースに対してテスト設計を行い、その優劣を競います。 <br>\n決勝戦ではU-30クラス、OPENクラスにおける予選を勝ち進んだチームで行います。<br>\n詳しくは以下のサイトをご覧下さい。<br>\n<a href=\"https://www.aster.or.jp/testcontest/\" rel=\"nofollow\">https://www.aster.or.jp/testcontest/</a></p>\n<p>※テスト設計コンテストの参加チーム受付は終了しています。</p>\n<h1>問い合わせ</h1>\n<p>お問い合わせの際は、以下のサイトの最下部お問い合わせ欄をご参照ください。<br>\n<a href=\"https://www.aster.or.jp/testcontest/\" rel=\"nofollow\">https://www.aster.or.jp/testcontest/</a></p>",
       "url": "https://aster.connpass.com/event/417433/",
       "image_url": "https://media.connpass.com/thumbs/c8/a3/c8a399e62d75f2055956abb7846ca5ab.png",
       "hash_tag": "テスコン",
@@ -6109,9 +6137,9 @@
       "place": "オンライン",
       "lat": "35.626845800000",
       "lon": "139.721575400000",
-      "accepted": 8,
+      "accepted": 10,
       "waiting": 0,
-      "updated_at": "2026-12-26T20:48:13+09:00"
+      "updated_at": "2026-12-29T14:52:52+09:00"
     },
     {
       "id": 415835,
@@ -6165,7 +6193,7 @@
       "place": "台湾小皿料理 阿里城 JR川崎タワー店",
       "lat": "35.530334900000",
       "lon": "139.694685500000",
-      "accepted": 8,
+      "accepted": 10,
       "waiting": 0,
       "updated_at": "2026-12-28T23:28:12+09:00"
     },
@@ -6361,7 +6389,7 @@
       "place": "WeWork 日比谷FORT TOWER",
       "lat": "35.670153600000",
       "lon": "139.752929000000",
-      "accepted": 8,
+      "accepted": 10,
       "waiting": 0,
       "updated_at": "2026-12-28T09:04:17+09:00"
     },
@@ -6473,7 +6501,7 @@
       "place": "データミックス",
       "lat": "35.698162700000",
       "lon": "139.756086100000",
-      "accepted": 17,
+      "accepted": 18,
       "waiting": 0,
       "updated_at": "2026-11-09T18:37:29+09:00"
     },
@@ -6692,7 +6720,7 @@
       "place": "株式会社トリビュー オフィス",
       "lat": "35.647122700000",
       "lon": "139.712832000000",
-      "accepted": 1,
+      "accepted": 3,
       "waiting": 0,
       "updated_at": "2026-12-24T12:00:11+09:00"
     },
@@ -6916,7 +6944,7 @@
       "place": "株式会社viviON",
       "lat": "35.699923200000",
       "lon": "139.774652600000",
-      "accepted": 26,
+      "accepted": 27,
       "waiting": 0,
       "updated_at": "2026-12-22T10:29:21+09:00"
     },
@@ -7000,7 +7028,7 @@
       "place": "麻布台ヒルズ森JPタワー（受付: 36階 / 会場: 35階）",
       "lat": "35.661264400000",
       "lon": "139.740643100000",
-      "accepted": 35,
+      "accepted": 36,
       "waiting": 0,
       "updated_at": "2026-12-21T22:37:02+09:00"
     },
@@ -7023,7 +7051,7 @@
       "place": "エス・エー・エス株式会社",
       "lat": "35.646941900000",
       "lon": "139.743855500000",
-      "accepted": 8,
+      "accepted": 9,
       "waiting": 0,
       "updated_at": "2026-12-03T21:03:52+09:00"
     },
@@ -7265,7 +7293,7 @@
       "place": "町田市民フォーラム",
       "lat": "35.541807000000",
       "lon": "139.449882000000",
-      "accepted": 1,
+      "accepted": 2,
       "waiting": 0,
       "updated_at": "2026-11-25T12:49:03+09:00"
     },
@@ -7433,7 +7461,7 @@
       "place": "横浜デジタルアーツ専門学校",
       "lat": "35.512562500000",
       "lon": "139.618583300000",
-      "accepted": 3,
+      "accepted": 5,
       "waiting": 0,
       "updated_at": "2026-12-27T13:58:10+09:00"
     },
@@ -7606,6 +7634,34 @@
       "updated_at": "2026-12-20T12:35:47+09:00"
     },
     {
+      "id": 417610,
+      "title": "はじめてのDockerコンテナ入門！EC2でNginxを動かし、自作イメージを公開するハン",
+      "catch": "",
+      "description": "<h2>ハンズオンへようこそ！</h2>\n<p>「コンテナってよく聞くけど、実際にさわったことがない」「Dockerは名前だけ知っている」——そんな方のための、<strong>未経験OK</strong>の入門ハンズオンです。</p>\n<p>このハンズオンでは、AWS EC2 の上で Docker を使って、</p>\n<ul>\n<li><strong>実践1</strong>：Nginx公式イメージを動かして、ブラウザにWebページを表示する</li>\n<li><strong>実践2</strong>：自分だけのHTMLから <strong>Dockerイメージをビルドして公開</strong>する</li>\n</ul>\n<p>までを、手を動かしながら体験します。</p>\n<p>環境は <strong>CloudFormationで自動構築</strong>、接続は <strong>SSM Session Manager（SSH・キーペア不要）</strong>。難しい準備はいりません。</p>\n<h2>得られるモノ（3つ）</h2>\n<ol>\n<li><strong>コンテナの基本概念</strong> — イメージ／コンテナ／Dockerfile の関係を、手を動かして理解できる</li>\n<li><strong>Dockerの基本コマンド</strong> — docker pull / run / build / ps などを一通り使えるようになる</li>\n<li><strong>「Dockerfile → イメージ → コンテナ」の流れ</strong> — 自作アプリをコンテナで公開する一連を体験</li>\n</ol>\n<h2>こんな感じで進めます</h2>\n<p>合計 <strong>45分</strong> を予定しています。</p>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>5分</td>\n<td>事前準備（CloudFormationでEC2を構築開始）</td>\n</tr>\n<tr>\n<td>約7分</td>\n<td>座学（コンテナとは／Dockerの3ステップ）</td>\n</tr>\n<tr>\n<td>10分</td>\n<td>実践1：Nginx公式イメージを動かす</td>\n</tr>\n<tr>\n<td>15分</td>\n<td>実践2：自分だけのWebページをDockerで公開</td>\n</tr>\n<tr>\n<td>5分</td>\n<td>まとめ・片付け</td>\n</tr>\n</tbody>\n</table>\n<p>※開始から5分以上遅れる方は不参加として進行しますので、参加時間をお守りください。</p>\n<h2>当日ご準備いただくもの（2つ）</h2>\n<ol>\n<li><strong>PC</strong>（Webブラウザが使えるもの）</li>\n<li><strong>リソース作成が可能なAWSアカウント</strong>（事前登録が必要）</li>\n</ol>\n<p>※お持ちでない方は事前に作成をお願いします → <a href=\"https://aws.amazon.com/jp/register-flow/\" rel=\"nofollow\">https://aws.amazon.com/jp/register-flow/</a>\n　アカウント作成時の電話番号認証に失敗してその場で作れない場合があるため、<strong>必ず事前にご準備ください。</strong></p>\n<h2>対象 ─ こんな人におすすめ</h2>\n<ul>\n<li>Docker・コンテナが<strong>未経験</strong>で、これから触ってみたい方</li>\n<li>AWS EC2 を少し触ったことがある方（必須ではありません）</li>\n<li>インフラ・運用監視の経験があり、コンテナの考え方を掴みたい方</li>\n<li>IT経験1〜3年目で、実践的にスキルを伸ばしたい方</li>\n</ul>\n<h2>参加者特典</h2>\n<p>参加者全員に、当日使用する以下の資料を差し上げます。</p>\n<ol>\n<li><strong>ハンズオン全体像のスライド</strong></li>\n<li><strong>構築手順書</strong>（環境構築〜リソース削除まで）</li>\n<li><strong>アーキテクチャ構成図</strong></li>\n</ol>\n<p>ハンズオン後も、何度でも自分で復習・再構築できます。</p>\n<h2>主催者</h2>\n<p><strong>ワタル（フリーランス インフラエンジニア / 業界10年目）</strong></p>\n<p>経歴: 監視オペレーター時代、膨大な手作業をExcelとマクロで自動化した経験を持つ。現在はAWSアーキテクトとして活動中。</p>\n<h2>Handson Lab について</h2>\n<p>Handson Lab では部活動を行っています。部活メンバーを募集しており、詳しくはハンズオン終了時にご案内しています！</p>\n<h2>補足</h2>\n<ul>\n<li>初級・未経験者向けのハンズオンです。より高度な技術を求める方は他のハンズオンへお願いします。</li>\n<li>余った時間に懇親会がございますので、同じ目標を持った仲間も探せます。</li>\n</ul>\n<h2>運営メンバー募集中</h2>\n<p>今後、会場を借りてのイベント企画を打つため、関東近辺でコミュニケーションが取れる運営メンバーを募集中です。詳しくはお声がけください。</p>\n<h2>禁止事項</h2>\n<ul>\n<li>マウント発言等、人を見下す言動</li>\n<li>誹謗中傷や荒らし行為、威圧的な言動等</li>\n<li>営業活動、マルチ勧誘、プログラミングスクールの勧誘等</li>\n<li>当日の無断キャンセル（他の参加希望の方にご迷惑が掛かるため、2回以上行った場合は次回以降の参加をお断りする場合がございます）</li>\n</ul>\n<p>相手を不快にさせる行為は厳禁です。受け身ではなく、積極的に関わる姿勢でご参加いただければと思っております。</p>",
+      "url": "https://zeki-chan-lab.connpass.com/event/417610/",
+      "image_url": "https://media.connpass.com/thumbs/cd/6f/cd6fd4b39c3bef89a16fe054b518ea04.png",
+      "hash_tag": "AWS,Docker,EC2,コンテナ,東京",
+      "started_at": "2027-01-09T14:00:00+09:00",
+      "ended_at": "2027-01-09T14:50:00+09:00",
+      "published_at": "2026-12-29T12:28:43+09:00",
+      "limit": 8,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 10492,
+        "subdomain": "zeki-chan-lab",
+        "title": "HandsonLab",
+        "url": "https://zeki-chan-lab.connpass.com/"
+      },
+      "address": "東京都港区赤坂５丁目２−３３",
+      "place": "IsaI AkasakA",
+      "lat": "35.672286300000",
+      "lon": "139.732379700000",
+      "accepted": 2,
+      "waiting": 0,
+      "updated_at": "2026-12-29T12:28:43+09:00"
+    },
+    {
       "id": 417515,
       "title": "【データサイエンスonly】もくもく会",
       "catch": "作業もデータサイエンス限定のもくもく会です！※「【データサイエンス好き】～」とは区別してます。",
@@ -7718,6 +7774,62 @@
       "updated_at": "2026-12-26T18:13:15+09:00"
     },
     {
+      "id": 417611,
+      "title": "【AWS 入門ハンズオン】EC2でWEBサーバを作る",
+      "catch": "",
+      "description": "<p>【イベントタイトル】AWSを触ったことない人向け｜「サーバーを1台用意しといて」を50分で自分の手でやってみる体験会</p>\n<hr>\n<p>どうも！えむです。</p>\n<p>「社内のお知らせページを出したいから、サーバーを1台用意しておいて」。もし明日こう頼まれたら、何から始めるか思いつきますか？</p>\n<p>「サーバーって、そもそも何？」で止まってしまっても大丈夫です。私と一緒に、1台立ててみましょう。50分後には、<strong>自分で立てたサーバーのページを、ブラウザで見せられます。</strong></p>\n<h2>こんな方にぴったりです</h2>\n<ul>\n<li>ITに興味はあるけど、何から始めていいか分からない方</li>\n<li>AWS（ネット越しにサーバーなどを借りられるサービス）の名前は聞くけど、まだ触ったことがない方</li>\n<li>動画や本でサーバーの説明を見たけど、いまいちピンとこなかった方</li>\n</ul>\n<h2>このイベントで体験できること</h2>\n<p>講座名：<strong>【EC2】Webサーバーを立てる</strong></p>\n<ul>\n<li>✅ サーバーを置く、自分専用のネットワークを作る</li>\n<li>✅ 必要な通信だけを通す設定をする</li>\n<li>✅ サーバーを1台立てて、自分のページをインターネットに公開する</li>\n<li>✅ お金がかかり続けないように、最後まで片付ける</li>\n</ul>\n<p>プログラミングの知識はいりません。サーバーへの命令は、配布するファイルの中身をコピーして貼り付けるだけです。「わかった気がする」ではなく、「できた！」を体験してもらうことにこだわっています。</p>\n<h2>参加する前と、した後</h2>\n<table>\n<thead>\n<tr>\n<th>参加前</th>\n<th>参加後</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>サーバーが何をしているのか、よく分からない</td>\n<td>「ブラウザに頼まれて、ページを返すコンピューター」と自分の言葉で言える</td>\n</tr>\n<tr>\n<td>「サーバーを立てて」と言われたら固まる</td>\n<td>手順書を見ながら、自分で1台立てて片付けられる</td>\n</tr>\n</tbody>\n</table>\n<h2>出てくる言葉の一言説明</h2>\n<ul>\n<li><strong>Webサーバー</strong>：ブラウザの「見せて」に、ページを返すコンピューター</li>\n<li><strong>EC2</strong>：AWSで借りられるサーバーのこと</li>\n<li><strong>VPC</strong>：AWSの中に作る、自分専用のネットワーク</li>\n<li><strong>セキュリティグループ</strong>：許可した通信だけを通す、サーバーの入口の見張り役</li>\n</ul>\n<h2>当日の流れ（50分）</h2>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>00分〜05分</td>\n<td>はじめに・今日のゴール</td>\n</tr>\n<tr>\n<td>05分〜15分</td>\n<td>サーバーって何？を、身近なたとえで知る</td>\n</tr>\n<tr>\n<td>15分〜25分</td>\n<td>【実践1】ネットワークと、入口の見張り役を作る</td>\n</tr>\n<tr>\n<td>25分〜42分</td>\n<td>【実践2】サーバーを立てて、ページを表示する</td>\n</tr>\n<tr>\n<td>42分〜50分</td>\n<td>片付け・まとめ</td>\n</tr>\n</tbody>\n</table>\n<h2>参加に必要なもの</h2>\n<ul>\n<li><strong>ノートPC</strong>（スマートフォンだけでは参加できません）</li>\n<li><strong>AWSアカウント</strong>（作成済みであること。お持ちでない方は <a href=\"https://aws.amazon.com/jp/register-flow/\" rel=\"nofollow\">AWSアカウント作成手順</a> へ）</li>\n<li><strong>Excelファイルを開けること</strong>（手順書がExcelです）</li>\n</ul>\n<p>AWSアカウントの登録には、クレジットカードなどが必要です。前日までに作って、ログインできるか確かめておくと安心です。作業は全部ブラウザの中でできるので、ソフトのインストールはいりません。</p>\n<h2>📍 会場・参加費</h2>\n<ul>\n<li><strong>会場</strong>：申し込み後の「参加者への情報」欄をご確認ください。</li>\n<li><strong>参加費</strong>：会場払い ＋ リソース利用料（概算3円程度。ご自身のAWSアカウントにかかる料金です）</li>\n</ul>\n<p>会場費は当日の受付にてお支払いをお願いします。サーバーの片付けを忘れると料金がかかり続けるので、当日は最後に全員で片付けまで行います。</p>\n<h2>🎁 持って帰れるもの</h2>\n<ul>\n<li>当日の手順書（家でも、同じ流れでもう一度できます）</li>\n<li>サーバーを立てるときの確認リスト</li>\n<li>そのまま使える報告文のひな形</li>\n</ul>\n<h2>講師紹介</h2>\n<p><strong>えむ</strong>：2020年1月からITエンジニアとして働きながら、Qiita・noteで技術の話を発信しています。</p>\n<p>私も転職したてのころ、一人で勉強していて、分からない所で止まってしまったことがあります。先輩に聞いたら、5分で解決しました。だから、その場で聞ける時間を大事にしています。</p>\n<h2>安心して参加できる場にしたいこと</h2>\n<ul>\n<li>初心者大歓迎です。「わからない」は、その場で一緒に解決しましょう。</li>\n<li>お互いを尊重し合える場にしたいと思っています。</li>\n<li>急な欠席のときは、早めにキャンセルをお願いします。キャンセル待ちの方に枠を回せます。</li>\n</ul>\n<h2>最後に</h2>\n<p>自分で立てたサーバーのページが画面に出ると、「サーバーって、こういうことか」が見えてきます。最初の1台を、一緒に立ててみませんか？当日お会いできるのを楽しみにしています！</p>\n<h2>主催：ハンズオンラボ</h2>\n<p>IT未経験の方が「自分にもできる」と感じられる、ハンズオン型のIT学習コミュニティです。</p>\n<p><a href=\"https://zeki-chan-lab.connpass.com/\" rel=\"nofollow\">connpassグループ</a>をフォローすると、次回イベントの案内が届きます。</p>",
+      "url": "https://zeki-chan-lab.connpass.com/event/417611/",
+      "image_url": "https://media.connpass.com/thumbs/27/18/2718337ef76da06ceb7320dab7ca6f40.png",
+      "hash_tag": "AWS,EC2,東京",
+      "started_at": "2027-01-09T13:00:00+09:00",
+      "ended_at": "2027-01-09T13:50:00+09:00",
+      "published_at": "2026-12-29T12:34:19+09:00",
+      "limit": 8,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 10492,
+        "subdomain": "zeki-chan-lab",
+        "title": "HandsonLab",
+        "url": "https://zeki-chan-lab.connpass.com/"
+      },
+      "address": "東京都港区赤坂５丁目２−３３",
+      "place": "IsaI AkasakA",
+      "lat": "35.672286300000",
+      "lon": "139.732379700000",
+      "accepted": 2,
+      "waiting": 0,
+      "updated_at": "2026-12-29T12:34:19+09:00"
+    },
+    {
+      "id": 417612,
+      "title": "【AWS×SQL入門】RDSを実際に触って学ぶ！インフラエンジニアのためのDB・SQLハン",
+      "catch": "",
+      "description": "<h2>イベント概要</h2>\n<p>「インフラエンジニアだけど、DBやSQLはあまり触ったことがない…」\nそんな方に向けた、AWS×SQLのハンズオンです。</p>\n<p>SQLを勉強したことはあっても、「実際の現場ではどこで使うの？」と感じたことはありませんか？\nこのハンズオンでは、実際のAWS環境でデータベースに接続し、SQLを使ってデータを操作します。</p>\n<p>テーブルの作成から、データの登録・検索・更新・削除まで、基本的なSQL操作を実際に手を動かして体験します。</p>\n<p>AWSやSQLの経験が少ない方でも、「知識として知っている」から「実際にDBへ接続してSQLを実行したことがある」へ、一歩進むことができます。</p>\n<p>インフラエンジニアとして、サーバーだけでなくDB・SQLにも触れてみたい方や、これからDB運用・クラウド領域に挑戦したい方におすすめです。</p>\n<hr>\n<h2>こんな方におすすめ</h2>\n<p>✅ インフラエンジニアだけど、DB・SQLをほとんど触ったことがない方</p>\n<p>✅ SQLを勉強したことはあるけれど、実際の現場でどこで使うのか分からない方</p>\n<p>✅ EC2やVPCなどAWSの基本は分かるけれど、RDSを使ったことがない方</p>\n<p>✅ 実際のAWS環境でデータベースに接続してみたい方</p>\n<p>✅ インフラエンジニアとしてスキルアップしたい方</p>\n<p>✅ SQL・DBの基本を実際に手を動かして学びたい方</p>\n<p>✅ 今後、DB運用・監視やクラウド領域に挑戦したい方</p>\n<hr>\n<h2>タイムライン</h2>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>0:00〜0:10</td>\n<td>CloudFormationで環境構築</td>\n</tr>\n<tr>\n<td>0:10〜0:20</td>\n<td>RDS・SQLの基礎について学ぶ（座学）</td>\n</tr>\n<tr>\n<td>0:20〜0:40</td>\n<td>RDSを用いてSQLの基本操作を実践</td>\n</tr>\n<tr>\n<td>0:40〜0:50</td>\n<td>振り返り・後片付け</td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h2>ハンズオンで習得する3つのポイント</h2>\n<h3>1. RDSの基礎を理解する</h3>\n<p>AWSのマネージドデータベースサービス「RDS」の役割や、インフラエンジニアがRDSを利用するメリットを学びます。</p>\n<h3>2. データベースの基本を理解する</h3>\n<p>データベース・テーブル・レコードなど、DBを操作するために必要な基本的な考え方を学びます。</p>\n<h3>3. DB・SQLを実際に操作する</h3>\n<p>実際のAWS環境でDBに接続し、CREATE TABLE、INSERT、SELECT、UPDATE、DELETEなどの基本的なSQLを使ってデータを操作します。</p>\n<hr>\n<h2>事前に準備するもの</h2>\n<ul>\n<li><strong>AWSアカウント</strong>（無料で作れます）</li>\n</ul>\n<p>お持ちでない方はこちらの手順で作成をお願いします：AWSアカウント作成手順</p>\n<p>※参加者への情報から確認できます</p>\n<ul>\n<li><strong>PC</strong>（Windows / Mac どちらでも可）</li>\n<li><strong>ブラウザ</strong>（Chrome 推奨）</li>\n</ul>\n<p>AWSアカウントをまだお持ちでない方は、イベント前日までに作成をお願いします。</p>\n<hr>\n<h2>主催</h2>\n<p><strong>ハンズオンラボ</strong></p>\n<p>「作って覚える」をモットーに、ITの基礎をハンズオン形式で学ぶイベントを定期開催しています。\n初心者の方が「はじめて触れる日」を大切にしています。</p>\n<p>👉 グループページ：<a href=\"https://zeki-chan-lab.connpass.com/\" rel=\"nofollow\">https://zeki-chan-lab.connpass.com/</a></p>\n<hr>\n<h3>🚫 禁止事項</h3>\n<p>安心・安全な場を作るため、以下はご遠慮ください。</p>\n<ul>\n<li>営業、勧誘、採用活動</li>\n<li>他の参加者へのマウント行為、威圧的な発言</li>\n<li><strong>無断キャンセル</strong>（定員が限られています。欠席の場合は必ずキャンセル処理をお願いします）</li>\n</ul>",
+      "url": "https://zeki-chan-lab.connpass.com/event/417612/",
+      "image_url": "https://media.connpass.com/thumbs/d0/c0/d0c05cd6dd40176e48883549e8bd9cd9.png",
+      "hash_tag": "",
+      "started_at": "2027-01-09T11:00:00+09:00",
+      "ended_at": "2027-01-09T11:50:00+09:00",
+      "published_at": "2026-12-29T12:35:51+09:00",
+      "limit": 10,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 10492,
+        "subdomain": "zeki-chan-lab",
+        "title": "HandsonLab",
+        "url": "https://zeki-chan-lab.connpass.com/"
+      },
+      "address": "東京都港区赤坂５丁目２−３３",
+      "place": "IsaI AkasakA",
+      "lat": "35.672286300000",
+      "lon": "139.732379700000",
+      "accepted": 2,
+      "waiting": 0,
+      "updated_at": "2026-12-29T12:35:51+09:00"
+    },
+    {
       "id": 414182,
       "title": "第1回 上野インディゲームもくもく会 | 協賛：東京藝術大学 ゲーム・インタラクティブアート専攻",
       "catch": "参加費無料！みんなでもくもくゲーム開発しよう！",
@@ -7742,8 +7854,36 @@
       "lat": "35.720373900000",
       "lon": "139.773139500000",
       "accepted": 30,
-      "waiting": 23,
+      "waiting": 25,
       "updated_at": "2026-12-28T12:01:40+09:00"
+    },
+    {
+      "id": 417613,
+      "title": "【脱・自己流】現場で評価される「データ集計・関数」テクニック！業務レベルのExcel術",
+      "catch": "現役エンジニアと学ぶ",
+      "description": "<h1>📊【脱・自己流】現場で評価される「データ集計・関数」テクニック！業務レベルのExcel術</h1>\n<h2>💻 エンジニアの必須スキル、実は「Excel」なんです。</h2>\n<p>「エンジニアならコードを書くんでしょ？ Excelなんて事務職の仕事では？」\nそう思っていませんか？</p>\n<p>実は、インフラエンジニア（特に運用保守の現場）では、<strong>Excelが最強の武器</strong>になります。  </p>\n<ul>\n<li>膨大なシステムログの整形・分析  </li>\n<li>テスト結果のエビデンス（証跡）作成  </li>\n<li>IPアドレス管理表のメンテナンス  </li>\n<li>WBS（進捗管理表）の作成  </li>\n</ul>\n<p>しかし、多くの現場では「Excelくらい使えて当たり前」と思われており、誰も教えてくれません。</p>\n<p>このハンズオンでは、<strong>「なんとなく使える」状態から、運用の現場で「できる」といわれる状態へ</strong>アップデートします。  現役インフラエンジニアが、現場で本当に使っている関数とテクニックだけを厳選して伝授します！</p>\n<hr>\n<h2>🎯 学べること・ハンズオン内容</h2>\n<p>教科書的な使い方は教えません。あくまで「現場の実務」にフォーカスします。</p>\n<ul>\n<li><strong>「あのデータどこ？」を瞬時に解決:</strong>\n     関数を使ったデータ結合・検索テクニック</li>\n<li><strong>ログ整形を爆速化:</strong>\n    関数を使った文字列操作（ログの日時抽出など）</li>\n<li><strong>条件分岐でミスを減らす:</strong>\n    見やすく壊れにくい管理表の作り方</li>\n<li><strong>ショートカット活用:</strong>\n    マウスを使わずに作業する「神速」ショートカットキー</li>\n</ul>\n<hr>\n<h2>🙋‍♀️ こんな方におすすめ</h2>\n<ul>\n<li><strong>これから運用保守（オペレーター）業務に就く方</strong></li>\n<li>「ExcelはSUM関数くらいしか使ったことがない」という方</li>\n<li>先輩から渡されたExcelファイルの数式が読めなくて困っている方</li>\n<li><strong>コピペ作業の繰り返しで消耗している方</strong></li>\n</ul>\n<p>※ Excel初心者大歓迎！関数を一度も書いたことがない方でも大丈夫です。</p>\n<hr>\n<h2>⏱️ タイムテーブル（50分）</h2>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">時間</th>\n<th style=\"text-align: left;\">内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">10分</td>\n<td style=\"text-align: left;\"><strong>アイスブレイク</strong><br>自己紹介。赤坂のオフィスでリラックスして始めましょう。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">30分</td>\n<td style=\"text-align: left;\"><strong>実践ハンズオン</strong><br>実際にPCを操作して、課題シートを完成させます。<br>分からないところは、その場で手取り足取り教えます！</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">10分</td>\n<td style=\"text-align: left;\"><strong>質疑応答・懇親</strong><br>現場でのExcel活用事例など、リアルな話もシェアします。</td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h2>🛠️ 準備するもの</h2>\n<ol>\n<li><strong>ノートPC</strong><ul>\n<li><strong>Microsoft Excel</strong> がインストールされていること</li>\n<li>（または WPS Office などの互換ソフトでも可ですが、一部挙動が異なる場合があります）</li>\n</ul>\n</li>\n<li><strong>筆記用具</strong>（メモを取りたい方）</li>\n</ol>\n<hr>\n<h2>📍 会場（オフライン開催です！）</h2>\n<ul>\n<li><strong>場所:</strong> シェアステート株式会社 オフィス（予定）</li>\n<li><strong>アクセス:</strong> 東京メトロ「赤坂駅」より徒歩約7分<ul>\n<li>※詳細な住所と地図は、参加申し込み後の「参加者への情報」欄に表示されます。</li>\n</ul>\n</li>\n</ul>\n<p><strong>【対面ならではのメリット】</strong>\n画面越しでは伝わりにくい細かい操作感や、ショートカットの手元の動きまで直接レクチャーできます。また、終了後の雑談タイムで、エンジニア仲間を作るのにも最適です！</p>\n<hr>\n<h2>👨‍🏫 メンター紹介</h2>\n<p><strong>ワタル</strong>（フリーランス インフラエンジニア / 業界10年目）  </p>\n<ul>\n<li>\n<p><strong>経歴:</strong> 監視オペレーター時代、膨大な手作業をExcelとマクロで自動化した経験を持つ。現在はAWSアーキテクトとして活動中。</p>\n</li>\n<li>\n<p><strong>メッセージ:</strong> 「たかがExcel」と侮るなかれ。このスキルは、あなたの残業時間を劇的に減らし、現場での評価を確実に上げてくれます。一緒に武器を磨きましょう！  </p>\n</li>\n</ul>\n<hr>\n<h2>⚠️ 注意事項・禁止事項</h2>\n<ul>\n<li><strong>遅刻について:</strong> 開始時間に遅れる場合は、参加者専用LINE（申し込み後に表示）へ一報をお願いします。</li>\n<li><strong>キャンセル規定:</strong> <ul>\n<li>定員が限られたオフライン開催のため、<strong>無断キャンセルは厳禁</strong>です。</li>\n<li>万が一参加できなくなった場合は、必ずConnpass上でキャンセル処理を行ってください。</li>\n<li>（無断キャンセルが続く場合、今後の参加をお断りする可能性があります）</li>\n</ul>\n</li>\n<li><strong>禁止行為:</strong> 勧誘、営業、ハラスメント行為は固くお断りします。</li>\n</ul>\n<hr>\n<h2>🚀 ネクストステップ（告知）</h2>\n<p>本ハンズオンは、未経験から半年で現場レベルを目指す<strong>「インフラエンジニア育成ロードマップ」</strong>の一部です。\n今回の内容が楽しかった方は、ぜひ継続してご参加ください！</p>\n<p><strong>▼ 「ハンズオンラボ メンバー」も募集中</strong>\n詳細やロードマップの全貌は、勉強会の最後にご紹介します。まずは気軽に参加してみてくださいね。</p>\n<p>午後はもくもく会を開催していますのでイベントページをご確認ください。</p>\n<ul>\n<li><a href=\"https://zeki-chan-lab.connpass.com/event/\" rel=\"nofollow\">ハンズオンラボイベントページはこちら</a></li>\n</ul>\n<p>運営メンバーのXはこちら</p>\n<p><a href=\"https://x.com/emu_0705\" rel=\"nofollow\">えむ</a> / <a href=\"https://x.com/buu_SESengineer\" rel=\"nofollow\">わたる</a></p>\n<p><a href=\"https://qiita.com/handson-lab\" rel=\"nofollow\">Qiita</a></p>\n<hr>\n<p><code>#Excel</code> <code>#業務効率化</code> <code>#初心者歓迎</code> <code>#ハンズオン</code> <code>#駆け出しエンジニアと繋がりたい</code></p>",
+      "url": "https://zeki-chan-lab.connpass.com/event/417613/",
+      "image_url": "https://media.connpass.com/thumbs/d8/09/d809a8d5517bb80322188f9ed9cdcfe4.png",
+      "hash_tag": "VBA,プログラミング",
+      "started_at": "2027-01-09T10:00:00+09:00",
+      "ended_at": "2027-01-09T10:50:00+09:00",
+      "published_at": "2026-12-29T12:37:01+09:00",
+      "limit": 7,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 10492,
+        "subdomain": "zeki-chan-lab",
+        "title": "HandsonLab",
+        "url": "https://zeki-chan-lab.connpass.com/"
+      },
+      "address": "赤坂",
+      "place": "参加者情報へ記載",
+      "lat": "35.671040300000",
+      "lon": "139.734546900000",
+      "accepted": 1,
+      "waiting": 0,
+      "updated_at": "2026-12-29T12:37:01+09:00"
     },
     {
       "id": 416731,
@@ -7917,7 +8057,7 @@
       "place": "神田KS10会議室",
       "lat": "35.690835600000",
       "lon": "139.767806400000",
-      "accepted": 3,
+      "accepted": 4,
       "waiting": 0,
       "updated_at": "2026-12-02T08:01:04+09:00"
     },
@@ -7945,7 +8085,7 @@
       "place": "株式会社mov",
       "lat": "35.653863400000",
       "lon": "139.706059800000",
-      "accepted": 11,
+      "accepted": 12,
       "waiting": 0,
       "updated_at": "2026-12-15T12:11:09+09:00"
     },
@@ -7973,7 +8113,7 @@
       "place": "株式会社タイミー東京本社",
       "lat": "35.665497200000",
       "lon": "139.760880600000",
-      "accepted": 51,
+      "accepted": 55,
       "waiting": 0,
       "updated_at": "2026-12-28T13:02:24+09:00"
     },
@@ -8057,7 +8197,7 @@
       "place": "Tatami Works イベントスペース",
       "lat": "35.647334100000",
       "lon": "139.622931900000",
-      "accepted": 2,
+      "accepted": 3,
       "waiting": 0,
       "updated_at": "2026-12-10T16:40:48+09:00"
     },
@@ -8205,7 +8345,7 @@
       "id": 414326,
       "title": "すごい広島 with Python[117] オンライン",
       "catch": "すごい広島で楽しくプログラミングなどを学ぼう",
-      "description": "<h2>すごい広島 with Python</h2>\n<ul>\n<li>プログラミング言語Pythonについて話し合う広島のコミュニティ「すごい広島 with Python」です。</li>\n<li>通常、開催方法はオンラインと会場のハイブリッドです。</li>\n<li>12月はオンラインで朝9時から11時の開催です。以下の説明は、一部、通常の開催の内容に基づいています。</li>\n</ul>\n<p><img alt=\"イベント画像\" src=\"https://media.connpass.com/thumbs/c3/ca/c3caa260e3b3841c6c1d07edf779b08e.png\"></p>\n<h2>進め方</h2>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:45</td>\n<td>現地開場</td>\n</tr>\n<tr>\n<td>19:00</td>\n<td>会場説明、自己紹介</td>\n</tr>\n<tr>\n<td>19:10</td>\n<td>参加者の話題提供</td>\n</tr>\n<tr>\n<td>21:00</td>\n<td>終了</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>会場（広島市内）＋リモートのハイブリッドで開催します。</li>\n<li>参加者の話題提供がないときは、その場で話題やテーマを提供して勉強したり話し合ったりします。</li>\n<li>話題提供は LT (5分) を想定しています。時間がたくさん欲しい場合は事前にご連絡ください。</li>\n<li>終了後に希望者で食事に行くことが多いです。</li>\n</ul>\n<h3>会場</h3>\n<p>会場はサイボウズ広島オフィスです。</p>\n<p>会場への道順</p>\n<ul>\n<li>広島JPビルディング2階エントランスからビルへ入り、エレベーターで12階に上がります。</li>\n<li>正面廊下を左に曲がり、1206の扉が会場となります。</li>\n</ul>\n<p><a href=\"https://lh3.googleusercontent.com/pw/AIL4fc8k4-2PX5ovRV67DqVGH1jJka5i-dFTRYz0FFceB-9SoqhEtZ4TxXYJODooOTL7TdCPi9dKlHcGR7XLlVYL7P6h-2nT_2wmXiLvfVVk6Imbp1V8QcNgnE3m8_Q_AgMTqovUc3hBKan4jCLAQzt1CYT4=w4000-h728-s-no?authuser=0\" rel=\"nofollow\">\n  <img src=\"https://lh3.googleusercontent.com/pw/AIL4fc8k4-2PX5ovRV67DqVGH1jJka5i-dFTRYz0FFceB-9SoqhEtZ4TxXYJODooOTL7TdCPi9dKlHcGR7XLlVYL7P6h-2nT_2wmXiLvfVVk6Imbp1V8QcNgnE3m8_Q_AgMTqovUc3hBKan4jCLAQzt1CYT4=w1179-h216-s-no?authuser=0\" width=\"600\" alt=\"会場への道順\">\n</a></p>\n<p>発表と発言について</p>\n<ul>\n<li>発表するときは、ご自分のコンピュータを施設の機器に接続してください。施設の WiFi がご利用いただけます。</li>\n<li>発言するときは、リモート参加者に聞き取りやすいように、マイクのご利用などご配慮ください。</li>\n</ul>\n<h3>リモート</h3>\n<ul>\n<li>Zoom を使います。参加方法と接続URLは「参加者への情報」でお知らせします。</li>\n<li>最初の自己紹介のあとは、希望される方だけマイクやカメラをお使いください。</li>\n<li>オンラインで音声や画像が聞きづらい、見づらいという場合は、チャット等でお知らせください。</li>\n<li>他の参加者の妨げになる場合はマイクやカメラの利用を控えていただく場合があります。ご了承ください。</li>\n</ul>\n<h3>補足</h3>\n<ul>\n<li>過去のイベントの「発表資料」で記録をご確認いただけます。</li>\n<li>PyCon Hiroshima Slack もご利用ください。利用方法はイベント参加者にお知らせします。</li>\n</ul>\n<h2>管理者より</h2>\n<p>以下、ご理解・ご協力をお願いします。</p>\n<ul>\n<li>PyCon mini Hiroshima の <a href=\"https://hiroshima.pycon.jp/2020/policy\" rel=\"nofollow\">行動規範</a> を踏まえて運営します。</li>\n<li>初心者の方を不快にする行為や発言もご遠慮ください。</li>\n<li>随時 X(Twitter) で中継しながら進めます。オフレコの話題は事前にお知らせください。</li>\n</ul>\n<h2>この会について</h2>\n<ul>\n<li>他の回の「すごい広島」は<a href=\"https://great-h.connpass.com/event/\" rel=\"nofollow\">すごい広島グループ</a>でご確認ください。</li>\n<li>すごい広島 with Python は2017年に Python 初心者向け勉強会のフォローアップイベントとして開始しました。開催回数はこのときからカウントしています。</li>\n<li>毎月、月末の水曜日の夜に開催しています。</li>\n<li>第40回より PyCon mini Hiroshima グループのイベントとして告知しています。</li>\n<li>2022年12月から2023年7月まで広島の Ruby コミュニティ <a href=\"https://hiroshimarb.connpass.com/\" rel=\"nofollow\">Hiroshima.rb</a> とコラボして「すごい広島 .rb with Python」として開催しました。</li>\n<li>2023年8月から2024年9月までは「すごい広島 IT初心者の会」として開催しました。</li>\n</ul>",
+      "description": "<h2>すごい広島 with Python</h2>\n<ul>\n<li>プログラミング言語Pythonについて話し合う広島のコミュニティ「すごい広島 with Python」です。</li>\n<li>通常、開催方法はオンラインと会場のハイブリッドです。</li>\n<li><strong>12月はオンラインで朝9時から11時の開催です。</strong></li>\n</ul>\n<p><img alt=\"イベント画像\" src=\"https://media.connpass.com/thumbs/c3/ca/c3caa260e3b3841c6c1d07edf779b08e.png\"></p>\n<h2>進め方</h2>\n<ul>\n<li>参加者の話題提供がないときは、その場で話題やテーマを提供して勉強したり話し合ったりします。</li>\n<li>話題提供は LT (5分) を想定しています。時間がたくさん欲しい場合は事前にご連絡ください。</li>\n</ul>\n<h3>リモート</h3>\n<ul>\n<li>Zoom を使います。参加方法と接続URLは「参加者への情報」でお知らせします。</li>\n<li>最初の自己紹介のあとは、希望される方だけマイクやカメラをお使いください。</li>\n<li>オンラインで音声や画像が聞きづらい、見づらいという場合は、チャット等でお知らせください。</li>\n<li>他の参加者の妨げになる場合はマイクやカメラの利用を控えていただく場合があります。ご了承ください。</li>\n</ul>\n<h3>補足</h3>\n<ul>\n<li>過去のイベントの「発表資料」で記録をご確認いただけます。</li>\n<li>PyCon Hiroshima Slack もご利用ください。利用方法はイベント参加者にお知らせします。</li>\n</ul>\n<h2>管理者より</h2>\n<p>以下、ご理解・ご協力をお願いします。</p>\n<ul>\n<li>PyCon mini Hiroshima の <a href=\"https://hiroshima.pycon.jp/2020/policy\" rel=\"nofollow\">行動規範</a> を踏まえて運営します。</li>\n<li>初心者の方を不快にする行為や発言もご遠慮ください。</li>\n<li>随時 X(Twitter) で中継しながら進めます。オフレコの話題は事前にお知らせください。</li>\n</ul>\n<h2>この会について</h2>\n<ul>\n<li>他の回の「すごい広島」は<a href=\"https://great-h.connpass.com/event/\" rel=\"nofollow\">すごい広島グループ</a>でご確認ください。</li>\n<li>すごい広島 with Python は2017年に Python 初心者向け勉強会のフォローアップイベントとして開始しました。開催回数はこのときからカウントしています。</li>\n<li>毎月、月末の水曜日の夜に開催しています。</li>\n<li>第40回より PyCon mini Hiroshima グループのイベントとして告知しています。</li>\n<li>2022年12月から2023年7月まで広島の Ruby コミュニティ <a href=\"https://hiroshimarb.connpass.com/\" rel=\"nofollow\">Hiroshima.rb</a> とコラボして「すごい広島 .rb with Python」として開催しました。</li>\n<li>2023年8月から2024年9月までは「すごい広島 IT初心者の会」として開催しました。</li>\n</ul>",
       "url": "https://pycon-hiroshima.connpass.com/event/414326/",
       "image_url": "https://media.connpass.com/thumbs/70/55/7055c040a2d40e6d6ce48c6093a376f8.png",
       "hash_tag": "すごい広島",
@@ -8225,9 +8365,9 @@
       "place": "オンライン",
       "lat": "35.648145400000",
       "lon": "139.707104100000",
-      "accepted": 4,
+      "accepted": 5,
       "waiting": 0,
-      "updated_at": "2026-11-26T09:31:55+09:00"
+      "updated_at": "2026-12-29T18:00:01+09:00"
     },
     {
       "id": 416344,
@@ -8242,7 +8382,7 @@
       "published_at": "2026-12-15T15:31:13+09:00",
       "limit": null,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 8615,
         "subdomain": "mysql",
@@ -8298,7 +8438,7 @@
       "published_at": "2026-12-16T16:06:46+09:00",
       "limit": null,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 14632,
         "subdomain": "artifactnoise",
@@ -8309,7 +8449,7 @@
       "place": "ロボット☆スタディオン",
       "lat": "35.703893800000",
       "lon": "139.771148400000",
-      "accepted": 10,
+      "accepted": 11,
       "waiting": 0,
       "updated_at": "2026-12-17T19:41:43+09:00"
     },
@@ -8326,7 +8466,7 @@
       "published_at": "2026-12-01T18:42:17+09:00",
       "limit": null,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 8615,
         "subdomain": "mysql",
@@ -8337,7 +8477,7 @@
       "place": "日本オラクル 13F セミナールーム",
       "lat": "35.671246100000",
       "lon": "139.718562900000",
-      "accepted": 55,
+      "accepted": 56,
       "waiting": 0,
       "updated_at": "2026-12-28T19:02:03+09:00"
     },
@@ -8380,17 +8520,17 @@
       "started_at": "2026-12-29T13:00:00+09:00",
       "ended_at": "2026-12-29T16:00:00+09:00",
       "published_at": "2026-12-16T17:36:22+09:00",
-      "limit": 10,
+      "limit": 5,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": null,
       "address": "東京都新宿区四谷本塩町2-8",
       "place": "Tokyo Bitcoin Base",
       "lat": "35.688972400000",
       "lon": "139.728538200000",
-      "accepted": 3,
+      "accepted": 5,
       "waiting": 0,
-      "updated_at": "2026-12-16T17:36:22+09:00"
+      "updated_at": "2026-12-29T10:18:11+09:00"
     },
     {
       "id": 413524,
@@ -8405,7 +8545,7 @@
       "published_at": "2026-12-28T08:56:57+09:00",
       "limit": 1,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 16634,
         "subdomain": "kintech",
@@ -8433,7 +8573,7 @@
       "published_at": "2026-12-23T09:48:47+09:00",
       "limit": 10,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 16464,
         "subdomain": "tlug",
