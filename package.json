@@ -8,9 +8,9 @@
     "overrides": {
       "cross-spawn": ">=7.1.0 <8",
       "fast-uri": ">=3.1.9 <4",
-      "minimatch": ">=11.0.8 <12",
-      "minimatch@10": "^11.0.8",
-      "minimatch@3": "^11.0.8",
+      "minimatch": ">=11.0.25 <12",
+      "minimatch@10": "^11.0.25",
+      "minimatch@3": "^11.0.25",
       "parse5": ">=8.1.1 <9",
       "sharp": ">=0.35.5",
       "source-map-js": ">=1.2.2",
