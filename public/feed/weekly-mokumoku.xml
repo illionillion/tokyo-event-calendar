@@ -6,7 +6,7 @@
     <atom:link href="https://tokyo-event-calendar.illionillion.workers.dev/feed/weekly-mokumoku.xml" rel="self" type="application/rss+xml" />
     <description>&#x6771;&#x4eac;&#x8fd1;&#x90ca; connpass &#x306e;&#x3082;&#x304f;&#x3082;&#x304f;&#x30a4;&#x30d9;&#x30f3;&#x30c8;&#x3092;&#x3001;&#x9031;&#x5358;&#x4f4d;&#x3067;&#x307e;&#x3068;&#x3081;&#x307e;&#x3059;&#x3002;</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 19:09:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:19:02 GMT</lastBuildDate>
     <item>
       <title>&#x4eca;&#x9031;&#x306e;&#x3082;&#x304f;&#x3082;&#x304f;&#xff08;11/1&#x301c;7&#xff09;18&#x4ef6;</title>
       <link>https://tokyo-event-calendar.illionillion.workers.dev/?view=week&amp;keyword=%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F&amp;date=2026-11-01&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_content=mokumoku</link>
@@ -258,6 +258,23 @@
 &lt;li&gt;12&amp;#x6708;31&amp;#x65e5;&amp;#xff08;&amp;#x6728;&amp;#xff09; &lt;a href=&quot;https://megurovim.connpass.com/event/416421/&quot;&gt;Meguro.vim 2026 &amp;#x5e74;&amp;#x672b;&amp;#x7279;&amp;#x5225;&amp;#x56de;&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&quot;https://tokyo-event-calendar.illionillion.workers.dev/?view=week&amp;amp;keyword=%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F&amp;amp;date=2026-12-27&amp;amp;utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_content=mokumoku&quot;&gt;&#x5168;&#x4ef6;&#x306f;&#x3053;&#x3061;&#x3089;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>&#x4eca;&#x9031;&#x306e;&#x3082;&#x304f;&#x3082;&#x304f;&#xff08;1/3&#x301c;9&#xff09;8&#x4ef6;</title>
+      <link>https://tokyo-event-calendar.illionillion.workers.dev/?view=week&amp;keyword=%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F&amp;date=2027-01-03&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_content=mokumoku</link>
+      <guid isPermaLink="false">https://tokyo-event-calendar.illionillion.workers.dev/feed/weekly-mokumoku.xml#2027-01-03</guid>
+      <pubDate>Fri, 01 Jan 2027 23:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;1&amp;#x6708;5&amp;#x65e5;&amp;#xff08;&amp;#x706b;&amp;#xff09; &lt;a href=&quot;https://hfs.connpass.com/event/414139/&quot;&gt;&amp;#x6bce;&amp;#x9031;&amp;#x706b;&amp;#x66dc;&amp;#x306b;&amp;#x3084;&amp;#x3063;&amp;#x3066;&amp;#x308b;&amp;#xff01;&amp;#x30d7;&amp;#x30ed;&amp;#x30b0;&amp;#x30e9;&amp;#x30df;&amp;#x30f3;&amp;#x30b0;&amp;amp;IT&amp;#x306a;&amp;#x3093;&amp;#x3067;&amp;#x3082;&amp;#x52c9;&amp;#x5f37;&amp;#x90e8;&amp;#x5c4b;&amp;#xff08;1&amp;#x6708;&amp;#x7b2c;1&amp;#x9031;&amp;#xff09;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;1&amp;#x6708;7&amp;#x65e5;&amp;#xff08;&amp;#x6728;&amp;#xff09; &lt;a href=&quot;https://fffff.connpass.com/event/416664/&quot;&gt;&amp;#x3010;&amp;#x30c6;&amp;#x30fc;&amp;#x30de;&amp;#x81ea;&amp;#x7531;&amp;#x3011;&amp;#x3082;&amp;#x304f;&amp;#x3082;&amp;#x304f;&amp;#x4f1a;&amp;#x3010;&amp;#x79cb;&amp;#x8449;&amp;#x539f;&amp;#x3011;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;1&amp;#x6708;7&amp;#x65e5;&amp;#xff08;&amp;#x6728;&amp;#xff09; &lt;a href=&quot;https://phper-oop.connpass.com/event/414780/&quot;&gt;&amp;#x3010;&amp;#x30da;&amp;#x30c1;&amp;#x30aa;&amp;#x30d6;&amp;#x3011;2027&amp;#x5e74; &amp;#x65b0;&amp;#x5e74;&amp;#x4f1a; &amp;#x66f8;&amp;#x304d;&amp;#x521d;&amp;#x3081;LT&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;1&amp;#x6708;9&amp;#x65e5;&amp;#xff08;&amp;#x571f;&amp;#xff09; &lt;a href=&quot;https://zeki-chan-lab.connpass.com/event/417613/&quot;&gt;&amp;#x3010;&amp;#x8131;&amp;#x30fb;&amp;#x81ea;&amp;#x5df1;&amp;#x6d41;&amp;#x3011;&amp;#x73fe;&amp;#x5834;&amp;#x3067;&amp;#x8a55;&amp;#x4fa1;&amp;#x3055;&amp;#x308c;&amp;#x308b;&amp;#x300c;&amp;#x30c7;&amp;#x30fc;&amp;#x30bf;&amp;#x96c6;&amp;#x8a08;&amp;#x30fb;&amp;#x95a2;&amp;#x6570;&amp;#x300d;&amp;#x30c6;&amp;#x30af;&amp;#x30cb;&amp;#x30c3;&amp;#x30af;&amp;#xff01;&amp;#x696d;&amp;#x52d9;&amp;#x30ec;&amp;#x30d9;&amp;#x30eb;&amp;#x306e;Excel&amp;#x8853;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;1&amp;#x6708;9&amp;#x65e5;&amp;#xff08;&amp;#x571f;&amp;#xff09; &lt;a href=&quot;https://indiegame.connpass.com/event/414182/&quot;&gt;&amp;#x7b2c;1&amp;#x56de; &amp;#x4e0a;&amp;#x91ce;&amp;#x30a4;&amp;#x30f3;&amp;#x30c7;&amp;#x30a3;&amp;#x30b2;&amp;#x30fc;&amp;#x30e0;&amp;#x3082;&amp;#x304f;&amp;#x3082;&amp;#x304f;&amp;#x4f1a; | &amp;#x5354;&amp;#x8cdb;&amp;#xff1a;&amp;#x6771;&amp;#x4eac;&amp;#x85dd;&amp;#x8853;&amp;#x5927;&amp;#x5b66; &amp;#x30b2;&amp;#x30fc;&amp;#x30e0;&amp;#x30fb;&amp;#x30a4;&amp;#x30f3;&amp;#x30bf;&amp;#x30e9;&amp;#x30af;&amp;#x30c6;&amp;#x30a3;&amp;#x30d6;&amp;#x30a2;&amp;#x30fc;&amp;#x30c8;&amp;#x5c02;&amp;#x653b;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;1&amp;#x6708;9&amp;#x65e5;&amp;#xff08;&amp;#x571f;&amp;#xff09; &lt;a href=&quot;https://creatorscafe.connpass.com/event/414617/&quot;&gt;&amp;#x3010;&amp;#x73fe;11&amp;#x540d;&amp;#x3011;&amp;#x30af;&amp;#x30ea;&amp;#x30a8;&amp;#x30a4;&amp;#x30bf;&amp;#x30fc;&amp;#x4f5c;&amp;#x696d;&amp;#x4ea4;&amp;#x6d41;&amp;#x4f1a;@&amp;#x9ad8;&amp;#x5186;&amp;#x5bfa;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;1&amp;#x6708;9&amp;#x65e5;&amp;#xff08;&amp;#x571f;&amp;#xff09; &lt;a href=&quot;https://techbooklibrary.connpass.com/event/416645/&quot;&gt;&amp;#x7a4d;&amp;#x3093;&amp;#x8aad;&amp;#x30ea;&amp;#x30fc;&amp;#x30c7;&amp;#x30a3;&amp;#x30f3;&amp;#x30b0;#12&amp;#xff08;&amp;#x8aad;&amp;#x66f8;&amp;#x4f1a;&amp;#xff09;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;1&amp;#x6708;9&amp;#x65e5;&amp;#xff08;&amp;#x571f;&amp;#xff09; &lt;a href=&quot;https://datamoku.connpass.com/event/417515/&quot;&gt;&amp;#x3010;&amp;#x30c7;&amp;#x30fc;&amp;#x30bf;&amp;#x30b5;&amp;#x30a4;&amp;#x30a8;&amp;#x30f3;&amp;#x30b9;only&amp;#x3011;&amp;#x3082;&amp;#x304f;&amp;#x3082;&amp;#x304f;&amp;#x4f1a;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://tokyo-event-calendar.illionillion.workers.dev/?view=week&amp;amp;keyword=%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F&amp;amp;date=2027-01-03&amp;amp;utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_content=mokumoku&quot;&gt;&#x5168;&#x4ef6;&#x306f;&#x3053;&#x3061;&#x3089;&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
